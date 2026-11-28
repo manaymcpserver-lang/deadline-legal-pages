@@ -17,6 +17,7 @@
   "support": [
     "add-canvas-to-google-calendar",
     "add-blackboard-calendar-to-apple-google-calendar",
-    "sync-brightspace-calendar-to-outlook-google"
+    "sync-brightspace-calendar-to-outlook-google",
+    "add-moodle-calendar-to-google-calendar-outlook"
   ]
 }
