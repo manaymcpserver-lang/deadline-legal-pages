@@ -5,7 +5,8 @@
     "canvas-assignment-planner",
     "add-blackboard-calendar-to-apple-google-calendar",
     "sync-brightspace-calendar-to-outlook-google",
-    "block-apps-while-studying"
+    "block-apps-while-studying",
+    "add-moodle-calendar-to-google-calendar-outlook"
   ],
   "sources": [
     {

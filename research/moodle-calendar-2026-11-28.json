@@ -1,0 +1,32 @@
+{
+  "researched": "2026-11-28",
+  "method": "Google Autocomplete, multilingual web searches and primary help documentation",
+  "volume_data": null,
+  "observations": [
+    {
+      "market": "en-US",
+      "input": "how to add moodle calendar to",
+      "suggestions": [
+        "how to add moodle calendar to google calendar",
+        "how to add moodle calendar to outlook",
+        "how to add moodle calendar to apple calendar",
+        "how to add moodle calendar to iphone calendar"
+      ]
+    },
+    {
+      "markets": ["es-ES", "fr-FR", "de-DE"],
+      "inputs": ["calendario moodle a google", "calendrier moodle google", "moodle kalender google"],
+      "observation": "No suggestions returned for these inputs. Spanish and French Moodle documentation confirmed the export terminology in web results."
+    }
+  ],
+  "page": "/guides/add-moodle-calendar-to-google-calendar-outlook/",
+  "scope": "A single guide for the two researched calendar setup paths, with Moodle export range troubleshooting and file import versus subscription behavior.",
+  "sources": [
+    "https://docs.moodle.org/502/en/Using_Calendar#Calendar_export",
+    "https://docs.moodle.org/all/es/Usando_Calendario",
+    "https://docs.moodle.org/3x/fr/Utiliser_le_Calendrier",
+    "https://support.google.com/calendar/answer/37100?hl=en",
+    "https://support.microsoft.com/en-us/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web"
+  ],
+  "translation_review": "Machine-assisted translations checked through back-translation, terminology review and targeted edits."
+}

@@ -1,0 +1,1999 @@
+{
+  "slug": "add-moodle-calendar-to-google-calendar-outlook",
+  "published": "2026-11-28",
+  "related": [
+    "add-canvas-to-google-calendar",
+    "sync-brightspace-calendar-to-outlook-google",
+    "how-to-keep-track-of-college-assignments"
+  ],
+  "sources": [
+    {
+      "label": "MoodleDocs: export and subscribe to a calendar",
+      "url": "https://docs.moodle.org/502/en/Using_Calendar#Calendar_export"
+    },
+    {
+      "label": "Google Calendar Help: add a calendar from a URL",
+      "url": "https://support.google.com/calendar/answer/37100?hl=en"
+    },
+    {
+      "label": "Microsoft Support: subscribe to a calendar in Outlook on the web",
+      "url": "https://support.microsoft.com/en-us/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "How to add your Moodle calendar to Google Calendar or Outlook",
+      "description": "Export a Moodle calendar link, choose the course events and date range, and subscribe in Google Calendar or Outlook on the web.",
+      "intro": "A Moodle calendar subscription lets you see course dates in the calendar you already check. The event types and date range you choose in Moodle determine what appears.",
+      "answer": "In Moodle, open Calendar and choose Export calendar. Pick the events and dates you need, then select Get URL address. Add that link through From URL in Google Calendar or Subscribe from web in Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copy your Moodle calendar link",
+          "paragraphs": [
+            "Keep the generated link private. Anyone with it may be able to see the events it contains."
+          ],
+          "steps": [
+            "Open your school's Moodle calendar in a browser and look for Export calendar.",
+            "Choose course events or all events, then select a date range. A one-week range won't show deadlines later in the term.",
+            "Choose Get URL address and copy the calendar link."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subscribe in Google Calendar or Outlook",
+          "paragraphs": [
+            "On a computer, open Google Calendar. Select the plus next to Other calendars, choose From URL, paste the link and add the calendar.",
+            "In Outlook on the web, open Calendar. Choose Add calendar, then Subscribe from web. Paste the link and confirm."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Check missing or outdated dates",
+          "paragraphs": [
+            "Check that the event appears in Moodle and fits the event type and date range you chose. If the export settings are too narrow, make a new link with the options you need.",
+            "Calendar subscriptions can take time to refresh. If an assignment is due soon, check its exact deadline in Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will a downloaded .ics file stay in sync?",
+          "answer": "A downloaded file contains the events at the time of export. Use the subscription link to receive later updates."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo añadir el calendario de Moodle a Google Calendar u Outlook",
+      "description": "Exporte un enlace de calendario Moodle, elija los eventos del curso y el rango de fechas y suscríbase en Google Calendar o Outlook en la web.",
+      "intro": "Una suscripción al calendario Moodle le permite ver las fechas de los cursos en el calendario que ya consulta. Los tipos de eventos y el rango de fechas que elija en Moodle determinan lo que aparece.",
+      "answer": "En Moodle, abre el calendario y selecciona Exportar calendario. Elige los eventos y el intervalo que necesitas y obtén la dirección URL. Añade el enlace con Desde URL en Google Calendar o Suscribirse desde la web en Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copie el enlace de su calendario Moodle",
+          "paragraphs": [
+            "Mantenga privado el enlace generado. Cualquiera que lo tenga podrá ver los eventos que contiene."
+          ],
+          "steps": [
+            "Abra el calendario Moodle de su escuela en un navegador y busque Exportar calendario.",
+            "Elija eventos del curso o todos los eventos, luego seleccione un rango de fechas. Un rango de una semana no mostrará fechas límite más adelante en el plazo.",
+            "Elija Obtener dirección URL y copie el enlace del calendario."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Suscríbete en Google Calendar o Outlook",
+          "paragraphs": [
+            "En una computadora, abra Google Calendar. Seleccione el signo más junto a Otros calendarios, elija Desde URL, pegue el enlace y agregue el calendario.",
+            "En Outlook en la web, abra Calendario. Elija Agregar calendario y luego Suscribirse desde la web. Pega el enlace y confirma."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Comprobar fechas faltantes o desactualizadas",
+          "paragraphs": [
+            "Verifique que el evento aparezca en Moodle y se ajuste al tipo de evento y rango de fechas que eligió. Si la configuración de exportación es demasiado limitada, cree un nuevo enlace con las opciones que necesita.",
+            "Las suscripciones al calendario pueden tardar en actualizarse. Si una tarea vence pronto, verifique su fecha límite exacta en Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Permanecerá sincronizado un archivo .ics descargado?",
+          "answer": "Un archivo descargado contiene los eventos en el momento de la exportación. Utilice el enlace de suscripción para recibir actualizaciones posteriores."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Comment ajouter le calendrier Moodle à Google Agenda ou Outlook",
+      "description": "Exportez un lien de calendrier Moodle, choisissez les événements du cours et la plage de dates, et abonnez-vous dans Google Calendar ou Outlook sur le Web.",
+      "intro": "Un abonnement au calendrier Moodle vous permet de voir les dates de cours dans le calendrier que vous consultez déjà. Les types d'événements et la plage de dates que vous choisissez dans Moodle déterminent ce qui apparaît.",
+      "answer": "Dans Moodle, ouvrez le calendrier et choisissez Exporter le calendrier. Sélectionnez les événements et la période, puis récupérez l’adresse URL. Ajoutez ce lien avec À partir de l’URL dans Google Agenda ou S’abonner à partir du web dans Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copiez le lien de votre calendrier Moodle",
+          "paragraphs": [
+            "Gardez le lien généré privé. Toute personne possédant ce fichier peut voir les événements qu'il contient."
+          ],
+          "steps": [
+            "Ouvrez le calendrier Moodle de votre école dans un navigateur et recherchez Exporter le calendrier.",
+            "Choisissez les événements du cours ou tous les événements, puis sélectionnez une plage de dates. Une plage d'une semaine n'affichera pas les délais plus tard dans le trimestre.",
+            "Choisissez Obtenir l'adresse URL et copiez le lien du calendrier."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonnez-vous dans Google Agenda ou Outlook",
+          "paragraphs": [
+            "Sur un ordinateur, ouvrez Google Agenda. Sélectionnez le plus à côté de Autres calendriers, choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
+            "Dans Outlook sur le Web, ouvrez Calendrier. Choisissez Ajouter un calendrier, puis Abonnez-vous depuis le Web. Collez le lien et confirmez."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Vérifier les dates manquantes ou obsolètes",
+          "paragraphs": [
+            "Vérifiez que l'événement apparaît dans Moodle et correspond au type d'événement et à la plage de dates que vous avez choisis. Si les paramètres d'exportation sont trop étroits, créez un nouveau lien avec les options dont vous avez besoin.",
+            "L'actualisation des abonnements au calendrier peut prendre du temps. Si un devoir doit être rendu prochainement, vérifiez sa date limite exacte dans Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un fichier .ics téléchargé restera-t-il synchronisé ?",
+          "answer": "Un fichier téléchargé contient les événements au moment de l'export. Utilisez le lien d'abonnement pour recevoir des mises à jour ultérieures."
+        }
+      ]
+    },
+    "hi": {
+      "title": "अपने Moodle कैलेंडर को Google कैलेंडर या Outlook में कैसे जोड़ें",
+      "description": "एक Moodle कैलेंडर लिंक निर्यात करें, पाठ्यक्रम कार्यक्रम और तिथि सीमा चुनें, और वेब पर Google कैलेंडर या Outlook में सदस्यता लें।",
+      "intro": "Moodle कैलेंडर सदस्यता आपको पहले से जांचे गए कैलेंडर में पाठ्यक्रम की तारीखें देखने की सुविधा देती है। Moodle में आपके द्वारा चुने गए ईवेंट प्रकार और दिनांक सीमा निर्धारित करती है कि क्या दिखाई देगा।",
+      "answer": "Moodle में, कैलेंडर खोलें और निर्यात कैलेंडर चुनें। अपने लिए आवश्यक ईवेंट और दिनांक चुनें, फिर URL पता प्राप्त करें चुनें। Google कैलेंडर में URL से उस लिंक को जोड़ें या Outlook में वेब से सदस्यता लें।",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "अपना Moodle कैलेंडर लिंक कॉपी करें",
+          "paragraphs": [
+            "जेनरेट किए गए लिंक को निजी रखें. इसके साथ कोई भी व्यक्ति इसमें शामिल घटनाओं को देख सकता है।"
+          ],
+          "steps": [
+            "ब्राउज़र में अपने स्कूल का Moodle कैलेंडर खोलें और निर्यात कैलेंडर देखें।",
+            "पाठ्यक्रम कार्यक्रम या सभी कार्यक्रम चुनें, फिर एक तिथि सीमा चुनें। एक सप्ताह की सीमा अवधि के बाद की समय सीमा नहीं दिखाएगी।",
+            "URL पता प्राप्त करें चुनें और कैलेंडर लिंक कॉपी करें।"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google कैलेंडर या Outlook में सदस्यता लें",
+          "paragraphs": [
+            "कंप्यूटर पर Google कैलेंडर खोलें. अन्य कैलेंडर के आगे प्लस का चयन करें, URL से चुनें, लिंक पेस्ट करें और कैलेंडर जोड़ें।",
+            "वेब पर Outlook में, कैलेंडर खोलें। कैलेंडर जोड़ें चुनें, फिर वेब से सदस्यता लें चुनें। लिंक पेस्ट करें और पुष्टि करें."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "गुम या पुरानी तिथियों की जाँच करें",
+          "paragraphs": [
+            "जांचें कि ईवेंट Moodle में दिखाई देता है और आपके द्वारा चुने गए ईवेंट प्रकार और दिनांक सीमा में फिट बैठता है। यदि निर्यात सेटिंग्स बहुत संकीर्ण हैं, तो अपने आवश्यक विकल्पों के साथ एक नया लिंक बनाएं।",
+            "कैलेंडर सदस्यताओं को ताज़ा होने में समय लग सकता है. यदि कोई असाइनमेंट जल्द ही देय है, तो Moodle में इसकी सटीक समय सीमा जांचें।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "क्या डाउनलोड की गई .ics फ़ाइल सिंक में रहेगी?",
+          "answer": "डाउनलोड की गई फ़ाइल में निर्यात के समय की घटनाएँ शामिल हैं। बाद में अपडेट प्राप्त करने के लिए सदस्यता लिंक का उपयोग करें।"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيفية إضافة تقويم Moodle إلى تقويم Google أو Outlook",
+      "description": "قم بتصدير رابط تقويم Moodle، واختر أحداث الدورة ونطاق التاريخ، واشترك في تقويم Google أو Outlook على الويب.",
+      "intro": "يتيح لك اشتراك تقويم Moodle رؤية تواريخ الدورة التدريبية في التقويم الذي قمت بمراجعته بالفعل. تحدد أنواع الأحداث ونطاق التاريخ الذي تختاره في Moodle ما يظهر.",
+      "answer": "في Moodle، افتح التقويم واختر تصدير التقويم. اختر الأحداث والتواريخ التي تحتاجها، ثم حدد الحصول على عنوان URL. أضف هذا الرابط من خلال عنوان URL في تقويم Google أو اشترك من الويب في Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "انسخ رابط تقويم Moodle الخاص بك",
+          "paragraphs": [
+            "حافظ على خصوصية الرابط الذي تم إنشاؤه. قد يتمكن أي شخص لديه من رؤية الأحداث التي يحتوي عليها."
+          ],
+          "steps": [
+            "افتح تقويم Moodle الخاص بمدرستك في المتصفح وابحث عن تصدير التقويم.",
+            "اختر أحداث المقرر الدراسي أو جميع الأحداث، ثم حدد نطاق التاريخ. لن يُظهر نطاق الأسبوع الواحد المواعيد النهائية في وقت لاحق من الفصل الدراسي.",
+            "اختر الحصول على عنوان URL وانسخ رابط التقويم."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "اشترك في تقويم Google أو Outlook",
+          "paragraphs": [
+            "على جهاز الكمبيوتر، افتح تقويم Google. حدد علامة الجمع الموجودة بجوار تقاويم أخرى، واختر من URL، والصق الرابط وأضف التقويم.",
+            "في Outlook على الويب، افتح التقويم. اختر إضافة تقويم، ثم الاشتراك من الويب. الصق الرابط وأكد."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "تحقق من التواريخ المفقودة أو القديمة",
+          "paragraphs": [
+            "تأكد من ظهور الحدث في Moodle وملاءمته لنوع الحدث ونطاق التاريخ الذي اخترته. إذا كانت إعدادات التصدير ضيقة للغاية، فقم بإنشاء رابط جديد بالخيارات التي تحتاجها.",
+            "يمكن أن تستغرق اشتراكات التقويم بعض الوقت للتحديث. إذا كان الواجب مستحقًا قريبًا، فتحقق من الموعد النهائي المحدد له في Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "هل سيظل ملف .ics الذي تم تنزيله متزامنًا؟",
+          "answer": "يحتوي الملف الذي تم تنزيله على الأحداث وقت التصدير. استخدم رابط الاشتراك لتلقي التحديثات اللاحقة."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何将您的 Moodle 日历添加到 Google 日历或 Outlook",
+      "description": "导出 Moodle 日历链接，选择课程活动和日期范围，然后在 Google 日历或网络上的 Outlook 中订阅。",
+      "intro": "Moodle 日历订阅可让您在已查看的日历中查看课程日期。您在 Moodle 中选择的事件类型和日期范围决定了显示的内容。",
+      "answer": "在 Moodle 中，打开日历并选择导出日历。选择您需要的事件和日期，然后选择获取 URL 地址。通过 Google 日历中的“发件人 URL”或 Outlook 中的“从网络订阅”添加该链接。",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "复制您的 Moodle 日历链接",
+          "paragraphs": [
+            "将生成的链接设为私有。拥有它的任何人都可以看到其中包含的事件。"
+          ],
+          "steps": [
+            "在浏览器中打开学校的 Moodle 日历并查找导出日历。",
+            "选择课程活动或所有活动，然后选择日期范围。一周范围不会显示学期后期的截止日期。",
+            "选择获取 URL 地址并复制日历链接。"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "在 Google 日历或 Outlook 中订阅",
+          "paragraphs": [
+            "在计算机上，打开 Google 日历。选择其他日历旁边的加号，选择来自 URL，粘贴链接并添加日历。",
+            "在网页版 Outlook 中，打开“日历”。选择“添加日历”，然后选择“从网络订阅”。粘贴链接并确认。"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "检查缺失或过时的日期",
+          "paragraphs": [
+            "检查事件是否显示在 Moodle 中并符合您选择的事件类型和日期范围。如果导出设置太窄，请使用您需要的选项创建一个新链接。",
+            "日历订阅可能需要一些时间才能刷新。如果作业即将到期，请在 Moodle 中查看其确切的截止日期。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "下载的 .ics 文件会保持同步吗？",
+          "answer": "下载的文件包含导出时的事件。使用订阅链接接收后续更新。"
+        }
+      ]
+    },
+    "pt-BR": {
+      "title": "Como adicionar o calendário do Moodle ao Google Agenda ou Outlook",
+      "description": "Exporte um link de calendário Moodle, escolha os eventos do curso e o intervalo de datas e inscreva-se no Google Calendar ou Outlook na web.",
+      "intro": "Uma assinatura do calendário Moodle permite que você veja as datas dos cursos no calendário que você já verifica. Os tipos de eventos e o intervalo de datas escolhidos em Moodle determinam o que aparece.",
+      "answer": "Em Moodle, abra Calendário e escolha Exportar calendário. Escolha os eventos e datas necessários e selecione Obter endereço URL. Adicione esse link por meio do URL do Google Agenda ou inscreva-se na web em Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copie o link do seu calendário Moodle",
+          "paragraphs": [
+            "Mantenha o link gerado privado. Qualquer pessoa com ele poderá ver os eventos que ele contém."
+          ],
+          "steps": [
+            "Abra o calendário Moodle da sua escola em um navegador e procure Exportar calendário.",
+            "Escolha os eventos do curso ou todos os eventos e selecione um intervalo de datas. Um intervalo de uma semana não mostrará prazos posteriores no período.",
+            "Escolha Obter endereço URL e copie o link do calendário."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Inscreva-se no Google Calendar ou Outlook",
+          "paragraphs": [
+            "Em um computador, abra o Google Agenda. Selecione o sinal de adição ao lado de Outros calendários, escolha Do URL, cole o link e adicione o calendário.",
+            "Em Outlook na web, abra Calendário. Escolha Adicionar calendário e, em seguida, Inscrever-se na web. Cole o link e confirme."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Verifique datas ausentes ou desatualizadas",
+          "paragraphs": [
+            "Verifique se o evento aparece em Moodle e se ajusta ao tipo de evento e ao intervalo de datas que você escolheu. Se as configurações de exportação forem muito restritas, crie um novo link com as opções necessárias.",
+            "As assinaturas do calendário podem levar algum tempo para serem atualizadas. Se uma tarefa for entregue em breve, verifique o prazo exato em Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Um arquivo .ics baixado permanecerá sincronizado?",
+          "answer": "Um arquivo baixado contém os eventos no momento da exportação. Use o link de assinatura para receber atualizações posteriores."
+        }
+      ]
+    },
+    "pt-PT": {
+      "title": "Como adicionar o calendário do Moodle ao Google Calendar ou ao Outlook",
+      "description": "Exporte um link de calendário Moodle, escolha os eventos do curso e o intervalo de datas e inscreva-se no Google Calendar ou Outlook na web.",
+      "intro": "Uma subscrição do calendário Moodle permite-lhe ver as datas dos cursos no calendário que já verifica. Os tipos de eventos e o intervalo de datas escolhidos em Moodle determinam o que aparece.",
+      "answer": "Em Moodle, abra o Calendário e escolha Exportar Calendário. Escolha os eventos e datas necessários e selecione Obter endereço URL. Adicione esse link através do URL do Google Calendar ou inscreva-se na web em Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copie o link do seu calendário Moodle",
+          "paragraphs": [
+            "Mantenha o link gerado privado. Qualquer pessoa com ele poderá ver os eventos que contém."
+          ],
+          "steps": [
+            "Abra o calendário Moodle da sua escola num browser e procure Exportar calendário.",
+            "Escolha os eventos do curso ou todos os eventos e selecione um intervalo de datas. Um intervalo de uma semana não mostrará prazos posteriores no período.",
+            "Escolha Obter endereço URL e copie o link do calendário."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Registe-se no Google Calendar ou Outlook",
+          "paragraphs": [
+            "Num computador, abra o Google Agenda. Selecione o sinal de adição ao lado de Outros calendários, escolha A partir do URL, cole a ligação e adicione o calendário.",
+            "Em Outlook na Web, abra o Calendário. Escolha Adicionar calendário e, em seguida, Inscrever-se na Web. Cole o link e confirme."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Verifique datas em falta ou desatualizadas",
+          "paragraphs": [
+            "Verifique se o evento aparece em Moodle e se se ajusta ao tipo de evento e ao intervalo de datas que escolheu. Se as definições de exportação forem demasiado restritas, crie um novo link com as opções necessárias.",
+            "As assinaturas do calendário podem demorar algum tempo a serem atualizadas. Se uma tarefa for entregue em breve, verifique o prazo exato em Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Um ficheiro . ics descarregado permanecerá sincronizado?",
+          "answer": "Um ficheiro descarregado contém os eventos no momento da exportação. Utilize o link de subscrição para receber atualizações posteriores."
+        }
+      ]
+    },
+    "de": {
+      "title": "So fügen Sie Ihren Moodle-Kalender zu Google Kalender oder Outlook hinzu",
+      "description": "Exportieren Sie einen Moodle-Kalenderlink, wählen Sie die Kursveranstaltungen und den Datumsbereich aus und abonnieren Sie ihn in Google Kalender oder Outlook im Web.",
+      "intro": "Mit einem Moodle-Kalenderabonnement können Sie Kurstermine in dem Kalender sehen, den Sie bereits überprüfen. Die Ereignistypen und der Datumsbereich, die Sie in Moodle auswählen, bestimmen, was angezeigt wird.",
+      "answer": "Öffnen Sie in Moodle den Kalender und wählen Sie Kalender exportieren. Wählen Sie die gewünschten Ereignisse und Daten aus und wählen Sie dann URL-Adresse abrufen. Fügen Sie diesen Link über „Von URL“ in Google Kalender hinzu oder „Über das Web abonnieren“ in Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopieren Sie Ihren Moodle-Kalenderlink",
+          "paragraphs": [
+            "Halten Sie den generierten Link privat. Jeder, der es besitzt, kann möglicherweise die darin enthaltenen Ereignisse sehen."
+          ],
+          "steps": [
+            "Öffnen Sie den Moodle-Kalender Ihrer Schule in einem Browser und suchen Sie nach Kalender exportieren.",
+            "Wählen Sie Kursveranstaltungen oder alle Veranstaltungen aus und wählen Sie dann einen Datumsbereich aus. Bei einem einwöchigen Zeitraum werden später im Semester keine Fristen angezeigt.",
+            "Wählen Sie URL-Adresse abrufen und kopieren Sie den Kalenderlink."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonnieren Sie in Google Kalender oder Outlook",
+          "paragraphs": [
+            "Öffnen Sie auf einem Computer Google Kalender. Wählen Sie das Pluszeichen neben „Andere Kalender“, wählen Sie „Von URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
+            "Öffnen Sie in Outlook im Web den Kalender. Wählen Sie „Kalender hinzufügen“ und dann „Über das Web abonnieren“. Fügen Sie den Link ein und bestätigen Sie."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Überprüfen Sie fehlende oder veraltete Daten",
+          "paragraphs": [
+            "Überprüfen Sie, ob die Veranstaltung in Moodle angezeigt wird und zum von Ihnen gewählten Veranstaltungstyp und Datumsbereich passt. Wenn die Exporteinstellungen zu eng sind, erstellen Sie einen neuen Link mit den benötigten Optionen.",
+            "Die Aktualisierung von Kalenderabonnements kann einige Zeit dauern. Wenn eine Aufgabe bald fällig ist, überprüfen Sie die genaue Frist in Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Bleibt eine heruntergeladene ICS-Datei synchron?",
+          "answer": "Eine heruntergeladene Datei enthält die Ereignisse zum Zeitpunkt des Exports. Verwenden Sie den Abonnementlink, um spätere Updates zu erhalten."
+        }
+      ]
+    },
+    "ja": {
+      "title": "MoodleのカレンダーをGoogleカレンダーやOutlookに追加する方法",
+      "description": "Moodle カレンダー リンクをエクスポートし、コース イベントと日付範囲を選択し、Web 上の Google カレンダーまたは Outlook で購読します。",
+      "intro": "Moodle カレンダーを購読すると、すでにチェックしたカレンダーでコースの日付を確認できます。 Moodle で選択したイベント タイプと日付範囲によって、表示される内容が決まります。",
+      "answer": "Moodle で、カレンダーを開き、カレンダーのエクスポートを選択します。必要なイベントと日付を選択し、[URL アドレスを取得] を選択します。 Google カレンダーの URL から、または Outlook のウェブから購読を通じてそのリンクを追加します。",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Moodle カレンダーのリンクをコピーします",
+          "paragraphs": [
+            "生成されたリンクは非公開にしてください。これを持っている人は誰でも、それに含まれるイベントを表示できる可能性があります。"
+          ],
+          "steps": [
+            "ブラウザで学校の Moodle カレンダーを開き、[カレンダーのエクスポート] を探します。",
+            "コース イベントまたはすべてのイベントを選択し、日付範囲を選択します。 1 週間の範囲では、学期後半の期限は表示されません。",
+            "[URL アドレスを取得] を選択し、カレンダーのリンクをコピーします。"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google カレンダーまたは Outlook で購読する",
+          "paragraphs": [
+            "パソコンでGoogleカレンダーを開きます。 [その他のカレンダー] の横にあるプラスを選択し、[URL から] を選択してリンクを貼り付け、カレンダーを追加します。",
+            "ウェブ上の Outlook で、カレンダーを開きます。 [カレンダーの追加]、[Web から購読] の順に選択します。リンクを貼り付けて確認します。"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "欠落している日付または古い日付を確認する",
+          "paragraphs": [
+            "イベントが Moodle に表示され、選択したイベント タイプと日付範囲に適合していることを確認します。エクスポート設定が狭すぎる場合は、必要なオプションを指定して新しいリンクを作成します。",
+            "カレンダーの購読は更新に時間がかかる場合があります。課題の期限が近い場合は、Moodle で正確な期限を確認してください。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ダウンロードした .ics ファイルは同期されたままになりますか?",
+          "answer": "ダウンロードされたファイルには、エクスポート時のイベントが含まれています。今後の更新を受信するには、サブスクリプション リンクを使用してください。"
+        }
+      ]
+    },
+    "id": {
+      "title": "Bagaimana cara menambahkan kalender Moodle Anda ke Google Kalender atau Outlook",
+      "description": "Ekspor tautan kalender Moodle, pilih acara kursus dan rentang tanggal, dan berlangganan di Google Kalender atau Outlook di web.",
+      "intro": "Langganan kalender Moodle memungkinkan Anda melihat tanggal kursus di kalender yang sudah Anda periksa. Jenis acara dan rentang tanggal yang Anda pilih di Moodle menentukan apa yang akan muncul.",
+      "answer": "Di Moodle, buka Kalender dan pilih Ekspor kalender. Pilih acara dan tanggal yang Anda perlukan, lalu pilih Dapatkan alamat URL. Tambahkan tautan itu melalui URL Dari di Google Kalender atau Berlangganan dari web di Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Salin tautan kalender Moodle Anda",
+          "paragraphs": [
+            "Jaga kerahasiaan tautan yang dihasilkan. Siapa pun yang memilikinya mungkin dapat melihat peristiwa yang dikandungnya."
+          ],
+          "steps": [
+            "Buka kalender Moodle sekolah Anda di browser dan cari Ekspor kalender.",
+            "Pilih acara kursus atau semua acara, lalu pilih rentang tanggal. Rentang satu minggu tidak akan menunjukkan tenggat waktu di akhir semester.",
+            "Pilih Dapatkan alamat URL dan salin tautan kalender."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Berlangganan di Google Kalender atau Outlook",
+          "paragraphs": [
+            "Di komputer, buka Google Kalender. Pilih tanda plus di samping Kalender lainnya, pilih Dari URL, tempelkan tautan dan tambahkan kalender.",
+            "Di Outlook di web, buka Kalender. Pilih Tambahkan kalender, lalu Berlangganan dari web. Tempel tautan dan konfirmasi."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Periksa tanggal yang hilang atau ketinggalan jaman",
+          "paragraphs": [
+            "Periksa apakah acara tersebut muncul di Moodle dan sesuai dengan jenis acara serta rentang tanggal yang Anda pilih. Jika pengaturan ekspor terlalu sempit, buat tautan baru dengan opsi yang Anda perlukan.",
+            "Langganan kalender memerlukan waktu untuk menyegarkan. Jika tugas akan segera jatuh tempo, periksa tenggat waktunya di Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apakah file .ics yang diunduh akan tetap sinkron?",
+          "answer": "File yang diunduh berisi peristiwa pada saat ekspor. Gunakan tautan berlangganan untuk menerima pembaruan selanjutnya."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как добавить календарь Moodle в Календарь Google или Outlook",
+      "description": "Экспортируйте ссылку на календарь Moodle, выберите мероприятия курса и диапазон дат и подпишитесь в Календаре Google или Outlook в Интернете.",
+      "intro": "Подписка на календарь Moodle позволяет вам видеть даты курсов в календаре, который вы уже проверили. Типы событий и диапазон дат, которые вы выбираете в Moodle, определяют то, что будет отображаться.",
+      "answer": "В Moodle откройте «Календарь» и выберите «Экспортировать календарь». Выберите нужные события и даты, затем выберите «Получить URL-адрес». Добавьте эту ссылку через URL-адрес в Календаре Google или Подпишитесь через Интернет в Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Скопируйте ссылку на календарь Moodle.",
+          "paragraphs": [
+            "Сохраните сгенерированную ссылку в тайне. Любой, у кого он есть, может видеть события, которые он содержит."
+          ],
+          "steps": [
+            "Откройте календарь Moodle вашей школы в браузере и найдите «Экспортировать календарь».",
+            "Выберите мероприятия курса или все мероприятия, затем выберите диапазон дат. В недельном диапазоне не будут отображаться сроки в более поздние сроки.",
+            "Выберите «Получить URL-адрес» и скопируйте ссылку на календарь."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Подпишитесь в Календаре Google или Outlook",
+          "paragraphs": [
+            "На компьютере откройте Календарь Google. Нажмите плюс рядом с надписью «Другие календари», выберите «По URL-адресу», вставьте ссылку и добавьте календарь.",
+            "В веб-версии Outlook откройте Календарь. Выберите «Добавить календарь», затем «Подписаться через Интернет». Вставьте ссылку и подтвердите."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Проверьте отсутствующие или устаревшие даты",
+          "paragraphs": [
+            "Убедитесь, что событие отображается в Moodle и соответствует выбранному вами типу события и диапазону дат. Если настройки экспорта слишком узкие, создайте новую ссылку с нужными вам параметрами.",
+            "Обновление подписок на календари может занять некоторое время. Если задание должно быть выполнено в ближайшее время, проверьте его точный срок в Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Будет ли загруженный файл .ics синхронизироваться?",
+          "answer": "Загруженный файл содержит события на момент экспорта. Используйте ссылку на подписку, чтобы получать последующие обновления."
+        }
+      ]
+    },
+    "ko": {
+      "title": "Moodle 캘린더를 Google 캘린더 또는 Outlook에 추가하는 방법",
+      "description": "Moodle 캘린더 링크를 내보내고, 코스 이벤트와 날짜 범위를 선택하고, 웹에서 Google 캘린더 또는 Outlook를 구독하세요.",
+      "intro": "Moodle 캘린더를 구독하면 이미 확인하고 있는 캘린더에서 강좌 날짜를 볼 수 있습니다. Moodle에서 선택한 이벤트 유형과 날짜 범위에 따라 표시되는 내용이 결정됩니다.",
+      "answer": "Moodle에서 캘린더를 열고 캘린더 내보내기를 선택합니다. 필요한 이벤트와 날짜를 선택한 다음 URL 주소 가져오기를 선택합니다. Google 캘린더의 URL에서 링크를 추가하거나 Outlook의 웹에서 구독하세요.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Moodle 캘린더 링크 복사",
+          "paragraphs": [
+            "생성된 링크를 비공개로 유지하세요. 이를 가진 사람은 누구나 여기에 포함된 이벤트를 볼 수 있습니다."
+          ],
+          "steps": [
+            "브라우저에서 학교의 Moodle 캘린더를 열고 캘린더 내보내기를 찾으세요.",
+            "강좌 이벤트 또는 모든 이벤트를 선택한 후 날짜 범위를 선택하세요. 1주 범위에는 해당 학기 후반의 마감일이 표시되지 않습니다.",
+            "URL 주소 받기를 선택하고 캘린더 링크를 복사합니다."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google 캘린더 또는 Outlook에서 구독하세요.",
+          "paragraphs": [
+            "컴퓨터에서 Google 캘린더를 엽니다. 다른 캘린더 옆에 있는 더하기 기호를 선택하고 URL에서를 선택한 다음 링크를 붙여넣고 캘린더를 추가하세요.",
+            "웹의 Outlook에서 캘린더를 엽니다. 캘린더 추가를 선택한 다음 웹에서 구독을 선택합니다. 링크를 붙여넣고 확인하세요."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "누락되었거나 오래된 날짜 확인",
+          "paragraphs": [
+            "이벤트가 Moodle에 표시되고 선택한 이벤트 유형 및 날짜 범위에 맞는지 확인하세요. 내보내기 설정이 너무 좁은 경우 필요한 옵션이 포함된 새 링크를 만드세요.",
+            "캘린더 구독을 새로 고치는 데 시간이 걸릴 수 있습니다. 과제 마감일이 곧 마감인 경우 Moodle에서 정확한 마감일을 확인하세요."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "다운로드한 .ics 파일은 동기화 상태를 유지합니까?",
+          "answer": "다운로드한 파일에는 내보내기 당시의 이벤트가 포함되어 있습니다. 최신 업데이트를 받으려면 구독 링크를 사용하세요."
+        }
+      ]
+    },
+    "it": {
+      "title": "Come aggiungere il tuo calendario Moodle a Google Calendar o Outlook",
+      "description": "Esporta un collegamento al calendario Moodle, scegli gli eventi del corso e l'intervallo di date e iscriviti a Google Calendar o Outlook sul Web.",
+      "intro": "Un abbonamento al calendario Moodle ti consente di vedere le date dei corsi nel calendario che già controlli. I tipi di eventi e l'intervallo di date che scegli in Moodle determinano ciò che appare.",
+      "answer": "In Moodle, apri Calendario e scegli Esporta calendario. Scegli gli eventi e le date di cui hai bisogno, quindi seleziona Ottieni indirizzo URL. Aggiungi il collegamento tramite l'URL Da in Google Calendar o Iscriviti dal Web in Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copia il collegamento del tuo calendario Moodle",
+          "paragraphs": [
+            "Mantieni privato il collegamento generato. Chiunque lo abbia potrebbe essere in grado di vedere gli eventi in esso contenuti."
+          ],
+          "steps": [
+            "Apri il calendario Moodle della tua scuola in un browser e cerca Esporta calendario.",
+            "Scegli gli eventi del corso o tutti gli eventi, quindi seleziona un intervallo di date. Un intervallo di una settimana non mostrerà le scadenze successive nel corso del periodo.",
+            "Scegli Ottieni indirizzo URL e copia il collegamento del calendario."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Iscriviti in Google Calendar o Outlook",
+          "paragraphs": [
+            "Su un computer, apri Google Calendar. Seleziona il segno più accanto ad Altri calendari, scegli Da URL, incolla il collegamento e aggiungi il calendario.",
+            "In Outlook sul Web, apri Calendario. Scegli Aggiungi calendario, quindi Iscriviti dal web. Incolla il link e conferma."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Controlla le date mancanti o obsolete",
+          "paragraphs": [
+            "Controlla che l’evento sia presente in Moodle e rientri nel tipo di evento e nell’intervallo di date selezionati. Se hai scelto opzioni troppo restrittive, genera un nuovo link con le impostazioni che ti servono.",
+            "L'aggiornamento delle iscrizioni al calendario può richiedere del tempo. Se la scadenza di un compito è imminente, controlla la scadenza esatta in Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un file .ics scaricato rimarrà sincronizzato?",
+          "answer": "Un file scaricato contiene gli eventi al momento dell'esportazione. Utilizza il collegamento di abbonamento per ricevere aggiornamenti successivi."
+        }
+      ]
+    },
+    "tr": {
+      "title": "Moodle takviminizi Google Takvim'e veya Outlook'ye nasıl eklenir?",
+      "description": "Bir Moodle takvim bağlantısını dışa aktarın, kurs etkinliklerini ve tarih aralığını seçin ve Google Takvim'e veya web üzerinde Outlook'ye abone olun.",
+      "intro": "Moodle takvim aboneliği, önceden kontrol ettiğiniz takvimdeki kurs tarihlerini görmenizi sağlar. Moodle'de seçtiğiniz etkinlik türleri ve tarih aralığı nelerin görüneceğini belirler.",
+      "answer": "Moodle'de Takvim'i açın ve Takvimi dışa aktar'ı seçin. İhtiyacınız olan etkinlikleri ve tarihleri ​​seçin, ardından URL adresini al'ı seçin. Bu bağlantıyı Google Takvim'deki URL'den veya Outlook'deki Web'den abone ol aracılığıyla ekleyin.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Moodle takvim bağlantınızı kopyalayın",
+          "paragraphs": [
+            "Oluşturulan bağlantıyı gizli tutun. Ona sahip olan herkes içerdiği olayları görebilir."
+          ],
+          "steps": [
+            "Okulunuzun Moodle takvimini bir tarayıcıda açın ve Takvimi dışa aktar'ı arayın.",
+            "Kurs etkinliklerini veya tüm etkinlikleri seçin, ardından bir tarih aralığı seçin. Bir haftalık aralık, dönemin sonraki son tarihlerini göstermez.",
+            "URL adresini al'ı seçin ve takvim bağlantısını kopyalayın."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Takvim'e veya Outlook'ye abone olun",
+          "paragraphs": [
+            "Bilgisayarda Google Takvim'i açın. Diğer takvimler'in yanındaki artı işaretini seçin, URL'den'i seçin, bağlantıyı yapıştırın ve takvimi ekleyin.",
+            "Web'deki Outlook'de Takvim'i açın. Takvim ekle'yi ve ardından Web'den abone ol'u seçin. Bağlantıyı yapıştırın ve onaylayın."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Eksik veya güncel olmayan tarihleri kontrol edin",
+          "paragraphs": [
+            "Etkinliğin Moodle’da göründüğünü ve seçtiğiniz etkinlik türüne ve tarih aralığına uyduğunu kontrol edin. Dışa aktarma ayarları çok darsa gereken seçeneklerle yeni bir bağlantı oluşturun.",
+            "Takvim aboneliklerinin yenilenmesi zaman alabilir. Bir ödevin son teslim tarihi yakınsa Moodle'den kesin son tarihini kontrol edin."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "İndirilen bir .ics dosyası senkronize halde kalır mı?",
+          "answer": "İndirilen bir dosya, dışa aktarma sırasındaki olayları içerir. Daha sonraki güncellemeleri almak için abonelik bağlantısını kullanın."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách thêm lịch Moodle của bạn vào Lịch Google hoặc Outlook",
+      "description": "Xuất liên kết lịch Moodle, chọn các sự kiện và phạm vi ngày của khóa học, đồng thời đăng ký Lịch Google hoặc Outlook trên web.",
+      "intro": "Đăng ký lịch Moodle cho phép bạn xem ngày khóa học trong lịch bạn đã kiểm tra. Loại sự kiện và phạm vi ngày bạn chọn trong Moodle sẽ xác định những gì sẽ xuất hiện.",
+      "answer": "Trong Moodle, mở Lịch và chọn Xuất lịch. Chọn sự kiện và ngày bạn cần, sau đó chọn Nhận địa chỉ URL. Thêm liên kết đó thông qua URL Từ trong Lịch Google hoặc Đăng ký từ web trong Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Sao chép liên kết lịch Moodle của bạn",
+          "paragraphs": [
+            "Giữ liên kết được tạo ở chế độ riêng tư. Bất cứ ai có nó đều có thể xem các sự kiện trong đó."
+          ],
+          "steps": [
+            "Mở lịch Moodle của trường bạn trong trình duyệt và tìm Lịch xuất.",
+            "Chọn sự kiện của khóa học hoặc tất cả sự kiện, sau đó chọn phạm vi ngày. Phạm vi một tuần sẽ không hiển thị thời hạn muộn hơn trong học kỳ.",
+            "Chọn Nhận địa chỉ URL và sao chép liên kết lịch."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Đăng ký trong Lịch Google hoặc Outlook",
+          "paragraphs": [
+            "Trên máy tính, hãy mở Lịch Google. Chọn dấu cộng bên cạnh Lịch khác, chọn Từ URL, dán liên kết và thêm lịch.",
+            "Trong Outlook trên web, hãy mở Lịch. Chọn Thêm lịch, sau đó Đăng ký từ web. Dán liên kết và xác nhận."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Kiểm tra ngày bị thiếu hoặc lỗi thời",
+          "paragraphs": [
+            "Kiểm tra xem sự kiện có xuất hiện trong Moodle và phù hợp với loại sự kiện cũng như phạm vi ngày bạn đã chọn hay không. Nếu cài đặt xuất quá hẹp, hãy tạo liên kết mới với các tùy chọn bạn cần.",
+            "Đăng ký lịch có thể mất thời gian để làm mới. Nếu bài tập sắp đến hạn, hãy kiểm tra thời hạn chính xác của nó trong Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Tệp .ics đã tải xuống có được đồng bộ hóa không?",
+          "answer": "Tệp đã tải xuống chứa các sự kiện tại thời điểm xuất. Sử dụng liên kết đăng ký để nhận các bản cập nhật sau."
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak dodać swój kalendarz Moodle do Kalendarza Google lub Outlook",
+      "description": "Wyeksportuj link do kalendarza Moodle, wybierz wydarzenia kursu i zakres dat, a następnie zasubskrybuj w Kalendarzu Google lub Outlook w Internecie.",
+      "intro": "Subskrypcja kalendarza Moodle pozwala zobaczyć daty kursów w kalendarzu, który już sprawdziłeś. Rodzaje wydarzeń i zakres dat wybrane w Moodle decydują o tym, co się pojawi.",
+      "answer": "W Moodle otwórz Kalendarz i wybierz Eksportuj kalendarz. Wybierz potrzebne wydarzenia i daty, a następnie wybierz opcję Uzyskaj adres URL. Dodaj ten link poprzez opcję Z adresu URL w Kalendarzu Google lub Subskrybuj z Internetu w Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Skopiuj link do kalendarza Moodle",
+          "paragraphs": [
+            "Zachowaj prywatność wygenerowanego linku. Każdy, kto ma tę funkcję, może zobaczyć zawarte w niej wydarzenia."
+          ],
+          "steps": [
+            "Otwórz kalendarz Moodle swojej szkoły w przeglądarce i poszukaj opcji Eksportuj kalendarz.",
+            "Wybierz wydarzenia związane z kursem lub wszystkie wydarzenia, a następnie wybierz zakres dat. W przypadku zakresu jednotygodniowego terminy w dalszej części semestru nie będą wyświetlane.",
+            "Wybierz Uzyskaj adres URL i skopiuj link do kalendarza."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subskrybuj w Kalendarzu Google lub Outlook",
+          "paragraphs": [
+            "Na komputerze otwórz Kalendarz Google. Wybierz plus obok Inne kalendarze, wybierz Z adresu URL, wklej link i dodaj kalendarz.",
+            "W Outlook w Internecie otwórz Kalendarz. Wybierz opcję Dodaj kalendarz, a następnie Subskrybuj z Internetu. Wklej link i potwierdź."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Sprawdź brakujące lub nieaktualne daty",
+          "paragraphs": [
+            "Sprawdź, czy wydarzenie pojawia się w Moodle i pasuje do wybranego typu wydarzenia i zakresu dat. Jeśli ustawienia eksportu są zbyt wąskie, utwórz nowe łącze z potrzebnymi opcjami.",
+            "Odświeżanie subskrypcji kalendarza może zająć trochę czasu. Jeżeli termin realizacji zadania zbliża się szybko, sprawdź jego dokładny termin w Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy pobrany plik .ics pozostanie zsynchronizowany?",
+          "answer": "Pobrany plik zawiera zdarzenia z chwili eksportu. Użyj linku do subskrypcji, aby otrzymywać późniejsze aktualizacje."
+        }
+      ]
+    },
+    "fa": {
+      "title": "چگونه تقویم Moodle خود را به تقویم گوگل یا Outlook اضافه کنیم",
+      "description": "پیوند تقویم Moodle را صادر کنید، رویدادهای دوره و محدوده تاریخ را انتخاب کنید و در تقویم Google یا Outlook در وب مشترک شوید.",
+      "intro": "اشتراک تقویم Moodle به شما امکان می دهد تاریخ دوره را در تقویمی که قبلاً بررسی کرده اید مشاهده کنید. انواع رویداد و محدوده تاریخی که در Moodle انتخاب می‌کنید تعیین می‌کنند که چه چیزی ظاهر می‌شود.",
+      "answer": "در Moodle، Calendar را باز کرده و Export calendar را انتخاب کنید. رویدادها و تاریخ های مورد نیاز خود را انتخاب کنید، سپس دریافت آدرس URL را انتخاب کنید. آن پیوند را از طریق از URL در تقویم Google یا اشتراک از وب در Outlook اضافه کنید.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "پیوند تقویم Moodle خود را کپی کنید",
+          "paragraphs": [
+            "لینک تولید شده را خصوصی نگه دارید. هر کسی که آن را داشته باشد ممکن است بتواند رویدادهایی را که در آن وجود دارد ببیند."
+          ],
+          "steps": [
+            "تقویم Moodle مدرسه خود را در یک مرورگر باز کنید و به دنبال تقویم صادرات باشید.",
+            "رویدادهای دوره یا همه رویدادها را انتخاب کنید، سپس یک محدوده تاریخ را انتخاب کنید. محدوده یک هفته ای مهلت های بعدی را در دوره نشان نمی دهد.",
+            "دریافت آدرس URL را انتخاب کنید و پیوند تقویم را کپی کنید."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "در Google Calendar یا Outlook مشترک شوید",
+          "paragraphs": [
+            "در رایانه، Google Calendar را باز کنید. علامت مثبت را در کنار سایر تقویم‌ها انتخاب کنید، از URL را انتخاب کنید، پیوند را جای‌گذاری کنید و تقویم را اضافه کنید.",
+            "در Outlook در وب، Calendar را باز کنید. افزودن تقویم و سپس اشتراک از وب را انتخاب کنید. لینک را بچسبانید و تایید کنید."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "تاریخ های گم شده یا قدیمی را بررسی کنید",
+          "paragraphs": [
+            "بررسی کنید که رویداد در Moodle ظاهر شود و با نوع رویداد و محدوده تاریخی که انتخاب کرده‌اید مطابقت داشته باشد. اگر تنظیمات صادرات خیلی باریک هستند، یک پیوند جدید با گزینه های مورد نیاز خود ایجاد کنید.",
+            "تازه کردن اشتراک‌های تقویم ممکن است زمان ببرد. اگر یک تکلیف به زودی موعد مقرر است، مهلت دقیق آن را در Moodle بررسی کنید."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "آیا یک فایل .ics دانلود شده همگام می ماند؟",
+          "answer": "یک فایل دانلود شده حاوی رویدادهای هنگام صادرات است. از پیوند اشتراک برای دریافت به‌روزرسانی‌های بعدی استفاده کنید."
+        }
+      ]
+    },
+    "th": {
+      "title": "วิธีเพิ่มปฏิทิน Moodle ของคุณไปยัง Google Calendar หรือ Outlook",
+      "description": "ส่งออกลิงก์ปฏิทิน Moodle เลือกกิจกรรมของหลักสูตรและช่วงวันที่ และสมัครรับข้อมูลใน Google Calendar หรือ Outlook บนเว็บ",
+      "intro": "การสมัครสมาชิกปฏิทิน Moodle ช่วยให้คุณเห็นวันที่ของหลักสูตรในปฏิทินที่คุณตรวจสอบแล้ว ประเภทเหตุการณ์และช่วงวันที่ที่คุณเลือกใน Moodle จะกำหนดสิ่งที่จะปรากฏ",
+      "answer": "ใน Moodle ให้เปิดปฏิทินแล้วเลือกส่งออกปฏิทิน เลือกกิจกรรมและวันที่ที่คุณต้องการ จากนั้นเลือกรับที่อยู่ URL เพิ่มลิงก์นั้นผ่านจาก URL ใน Google Calendar หรือสมัครจากเว็บใน Outlook",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "คัดลอกลิงก์ปฏิทิน Moodle ของคุณ",
+          "paragraphs": [
+            "เก็บลิงก์ที่สร้างขึ้นไว้เป็นส่วนตัว ใครก็ตามที่มีสิ่งนี้อาจสามารถเห็นเหตุการณ์ที่มีอยู่ได้"
+          ],
+          "steps": [
+            "เปิดปฏิทิน Moodle ของโรงเรียนในเบราว์เซอร์แล้วมองหาปฏิทินส่งออก",
+            "เลือกกิจกรรมของรายวิชาหรือกิจกรรมทั้งหมด แล้วเลือกช่วงวันที่ หากเลือกเพียงหนึ่งสัปดาห์ จะไม่เห็นกำหนดส่งงานในช่วงถัดไปของภาคเรียน",
+            "เลือกรับที่อยู่ URL และคัดลอกลิงก์ปฏิทิน"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "สมัครสมาชิกใน Google Calendar หรือ Outlook",
+          "paragraphs": [
+            "ในคอมพิวเตอร์ ให้เปิด Google ปฏิทิน เลือกเครื่องหมายบวกถัดจากปฏิทินอื่นๆ เลือกจาก URL วางลิงก์และเพิ่มปฏิทิน",
+            "ใน Outlook บนเว็บ ให้เปิดปฏิทิน เลือกเพิ่มปฏิทิน จากนั้นเลือกสมัครจากเว็บ วางลิงก์และยืนยัน"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ตรวจสอบวันที่หายไปหรือล้าสมัย",
+          "paragraphs": [
+            "ตรวจสอบว่ากิจกรรมปรากฏใน Moodle และตรงกับประเภทกิจกรรมและช่วงวันที่ที่คุณเลือก หากการตั้งค่าการส่งออกแคบเกินไป ให้สร้างลิงก์ใหม่พร้อมตัวเลือกที่คุณต้องการ",
+            "การสมัครรับข้อมูลปฏิทินอาจต้องใช้เวลาในการรีเฟรช หากงานถึงกำหนดส่งเร็วๆ นี้ ให้ตรวจสอบกำหนดเวลาที่แน่นอนใน Moodle"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ไฟล์ .ics ที่ดาวน์โหลดมาจะยังคงซิงค์อยู่หรือไม่",
+          "answer": "ไฟล์ที่ดาวน์โหลดประกอบด้วยเหตุการณ์ ณ เวลาที่ส่งออก ใช้ลิงก์สมัครสมาชิกเพื่อรับการอัปเดตในภายหลัง"
+        }
+      ]
+    },
+    "nl": {
+      "title": "Hoe u uw Moodle-agenda kunt toevoegen aan Google Agenda of Outlook",
+      "description": "Exporteer een Moodle-agendalink, kies de cursusevenementen en het datumbereik en abonneer u in Google Agenda of Outlook op internet.",
+      "intro": "Met een Moodle kalenderabonnement kun je de cursusdata zien in de kalender die je al bekijkt. De gebeurtenistypen en het datumbereik die u kiest in Moodle bepalen wat er verschijnt.",
+      "answer": "Open in Moodle Agenda en kies Agenda exporteren. Kies de evenementen en datums die u nodig heeft en selecteer vervolgens URL-adres ophalen. Voeg die link toe via Van URL in Google Agenda of Abonneer je via internet in Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopieer uw Moodle-agendalink",
+          "paragraphs": [
+            "Houd de gegenereerde link privé. Iedereen die dit heeft, kan mogelijk de gebeurtenissen zien die het bevat."
+          ],
+          "steps": [
+            "Open de Moodle-agenda van uw school in een browser en zoek naar Agenda exporteren.",
+            "Kies cursusevenementen of alle evenementen en selecteer vervolgens een datumbereik. Bij een bereik van één week worden later in de looptijd geen deadlines weergegeven.",
+            "Kies URL-adres ophalen en kopieer de agendalink."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonneer u in Google Agenda of Outlook",
+          "paragraphs": [
+            "Open Google Agenda op een computer. Selecteer het plusje naast Andere agenda's, kies Van URL, plak de link en voeg de agenda toe.",
+            "Open Agenda in Outlook op internet. Kies Agenda toevoegen en vervolgens Abonneren via internet. Plak de link en bevestig."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Controleer ontbrekende of verouderde datums",
+          "paragraphs": [
+            "Controleer of het evenement wordt weergegeven in Moodle en past bij het evenementtype en het datumbereik dat u hebt gekozen. Als de exportinstellingen te smal zijn, maak dan een nieuwe koppeling met de opties die je nodig hebt.",
+            "Het kan enige tijd duren voordat agendaabonnementen zijn vernieuwd. Als een opdracht binnenkort moet worden ingeleverd, controleer dan de exacte deadline in Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Blijft een gedownload .ics-bestand gesynchroniseerd?",
+          "answer": "Een gedownload bestand bevat de gebeurtenissen op het moment van exporteren. Gebruik de abonnementslink om latere updates te ontvangen."
+        }
+      ]
+    },
+    "uk": {
+      "title": "Як додати свій календар Moodle до Календаря Google або Outlook",
+      "description": "Експортуйте посилання календаря Moodle, виберіть події курсу та діапазон дат і підпишіться в Google Calendar або Outlook в Інтернеті.",
+      "intro": "Підписка на календар Moodle дає змогу переглядати дати курсів у календарі, який ви вже перевірили. Типи подій і діапазон дат, які ви вибираєте в Moodle, визначають, що з’явиться.",
+      "answer": "У Moodle відкрийте Календар і виберіть Експортувати календар. Виберіть потрібні події та дати, а потім виберіть Отримати URL-адресу. Додайте це посилання за допомогою URL-адреси From у Google Calendar або Subscribe через Інтернет у Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Скопіюйте посилання на свій календар Moodle",
+          "paragraphs": [
+            "Зберігайте згенероване посилання приватним. Будь-хто, хто має його, може бачити події, які він містить."
+          ],
+          "steps": [
+            "Відкрийте шкільний календар Moodle у браузері та знайдіть «Експортувати календар».",
+            "Виберіть події курсу або всі події, а потім виберіть діапазон дат. Тижневий діапазон не відображатиме кінцеві терміни пізніше семестру.",
+            "Виберіть Отримати URL-адресу та скопіюйте посилання на календар."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Підпишіться в Google Calendar або Outlook",
+          "paragraphs": [
+            "На комп’ютері відкрийте Календар Google. Виберіть плюс біля пункту «Інші календарі», виберіть «З URL-адреси», вставте посилання та додайте календар.",
+            "У Outlook в Інтернеті відкрийте Календар. Виберіть «Додати календар», а потім «Підписатися з Інтернету». Вставте посилання та підтвердьте."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Перевірте відсутні або застарілі дати",
+          "paragraphs": [
+            "Переконайтеся, що подія відображається в Moodle і відповідає типу події та діапазону дат, які ви вибрали. Якщо налаштування експорту занадто вузькі, створіть нове посилання з потрібними параметрами.",
+            "Для оновлення підписок на календар може знадобитися час. Якщо незабаром має бути виконане завдання, перевірте його точний крайній термін у Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Чи синхронізуватиметься завантажений файл .ics?",
+          "answer": "Завантажений файл містить події на момент експорту. Використовуйте посилання для підписки, щоб отримувати оновлення пізніше."
+        }
+      ]
+    },
+    "bn": {
+      "title": "কিভাবে আপনার Moodle ক্যালেন্ডার Google ক্যালেন্ডার বা Outlook এ যোগ করবেন",
+      "description": "একটি Moodle ক্যালেন্ডার লিঙ্ক রপ্তানি করুন, কোর্স ইভেন্ট এবং তারিখের সীমা বেছে নিন এবং ওয়েবে Google ক্যালেন্ডার বা Outlook-এ সদস্যতা নিন।",
+      "intro": "একটি Moodle ক্যালেন্ডার সদস্যতা আপনাকে ইতিমধ্যেই চেক করা ক্যালেন্ডারে কোর্সের তারিখগুলি দেখতে দেয়৷ Moodle-এ আপনি যে ইভেন্টের ধরন এবং তারিখের ব্যাপ্তি চয়ন করেন তা নির্ধারণ করে কী উপস্থিত হবে।",
+      "answer": "Moodle-এ, ক্যালেন্ডার খুলুন এবং এক্সপোর্ট ক্যালেন্ডার বেছে নিন। আপনার প্রয়োজনীয় ইভেন্ট এবং তারিখগুলি বেছে নিন, তারপর URL ঠিকানা পান নির্বাচন করুন৷ Google ক্যালেন্ডারে URL-এর মাধ্যমে সেই লিঙ্কটি যোগ করুন বা Outlook-এ ওয়েব থেকে সদস্যতা নিন।",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "আপনার Moodle ক্যালেন্ডার লিঙ্ক কপি করুন",
+          "paragraphs": [
+            "উত্পন্ন লিঙ্ক ব্যক্তিগত রাখুন. এটির সাথে যে কেউ এতে থাকা ইভেন্টগুলি দেখতে সক্ষম হতে পারে৷"
+          ],
+          "steps": [
+            "একটি ব্রাউজারে আপনার স্কুলের Moodle ক্যালেন্ডার খুলুন এবং এক্সপোর্ট ক্যালেন্ডার খুঁজুন।",
+            "কোর্সের ইভেন্ট বা সব ইভেন্ট বেছে নিন, তারপর তারিখের পরিসর ঠিক করুন। মাত্র এক সপ্তাহ বেছে নিলে সেমিস্টারের পরের দিকের জমা দেওয়ার সময়সীমা দেখা যাবে না।",
+            "URL ঠিকানা পান চয়ন করুন এবং ক্যালেন্ডার লিঙ্কটি অনুলিপি করুন৷"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google ক্যালেন্ডার বা Outlook-এ সদস্যতা নিন",
+          "paragraphs": [
+            "একটি কম্পিউটারে, Google ক্যালেন্ডার খুলুন। অন্যান্য ক্যালেন্ডারের পাশে প্লাস নির্বাচন করুন, URL থেকে নির্বাচন করুন, লিঙ্কটি আটকান এবং ক্যালেন্ডার যোগ করুন।",
+            "ওয়েবে Outlook-এ, ক্যালেন্ডার খুলুন। ক্যালেন্ডার যোগ করুন বেছে নিন, তারপর ওয়েব থেকে সাবস্ক্রাইব করুন। লিঙ্ক পেস্ট করুন এবং নিশ্চিত করুন।"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "অনুপস্থিত বা পুরানো তারিখ পরীক্ষা করুন",
+          "paragraphs": [
+            "পরীক্ষা করুন যে ইভেন্টটি Moodle-এ উপস্থিত হয় এবং আপনার বেছে নেওয়া ইভেন্টের ধরন এবং তারিখের সীমার সাথে খাপ খায়। এক্সপোর্ট সেটিংস খুব সংকীর্ণ হলে, আপনার প্রয়োজনীয় বিকল্পগুলির সাথে একটি নতুন লিঙ্ক তৈরি করুন৷",
+            "ক্যালেন্ডার সদস্যতা রিফ্রেশ হতে সময় নিতে পারে। যদি একটি অ্যাসাইনমেন্ট শীঘ্রই নির্ধারিত হয়, Moodle-এ তার সঠিক সময়সীমা পরীক্ষা করুন।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ডাউনলোড করা .ics ফাইল কি সিঙ্কে থাকবে?",
+          "answer": "একটি ডাউনলোড করা ফাইল এক্সপোর্টের সময় ইভেন্ট ধারণ করে। পরবর্তী আপডেট পেতে সদস্যতা লিঙ্ক ব্যবহার করুন."
+        }
+      ]
+    },
+    "ur": {
+      "title": "اپنے Moodle کیلنڈر کو گوگل کیلنڈر یا Outlook میں کیسے شامل کریں",
+      "description": "Moodle کیلنڈر لنک ایکسپورٹ کریں، کورس کے ایونٹس اور تاریخ کی حد کا انتخاب کریں، اور ویب پر گوگل کیلنڈر یا Outlook میں سبسکرائب کریں۔",
+      "intro": "Moodle کیلنڈر سبسکرپشن آپ کو اس کیلنڈر میں کورس کی تاریخیں دیکھنے دیتا ہے جسے آپ پہلے ہی چیک کرتے ہیں۔ ایونٹ کی اقسام اور تاریخ کی حد جو آپ Moodle میں منتخب کرتے ہیں اس کا تعین کرتے ہیں کہ کیا ظاہر ہوتا ہے۔",
+      "answer": "Moodle میں، کیلنڈر کھولیں اور ایکسپورٹ کیلنڈر کا انتخاب کریں۔ اپنی ضرورت کے واقعات اور تاریخوں کا انتخاب کریں، پھر یو آر ایل ایڈریس حاصل کریں کو منتخب کریں۔ Google کیلنڈر میں URL کے ذریعے اس لنک کو شامل کریں یا Outlook میں ویب سے سبسکرائب کریں۔",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "اپنے Moodle کیلنڈر کا لنک کاپی کریں۔",
+          "paragraphs": [
+            "تیار کردہ لنک کو نجی رکھیں۔ اس کے ساتھ کوئی بھی شخص اس میں شامل واقعات کو دیکھ سکتا ہے۔"
+          ],
+          "steps": [
+            "اپنے اسکول کے Moodle کیلنڈر کو براؤزر میں کھولیں اور ایکسپورٹ کیلنڈر تلاش کریں۔",
+            "کورس کے ایونٹس یا تمام ایونٹس منتخب کریں، پھر تاریخوں کی حد چنیں۔ اگر آپ صرف ایک ہفتہ منتخب کریں گے تو سمسٹر میں اس کے بعد کی آخری تاریخیں نظر نہیں آئیں گی۔",
+            "یو آر ایل ایڈریس حاصل کریں کو منتخب کریں اور کیلنڈر کا لنک کاپی کریں۔"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "گوگل کیلنڈر یا Outlook میں سبسکرائب کریں۔",
+          "paragraphs": [
+            "کمپیوٹر پر، گوگل کیلنڈر کھولیں۔ دوسرے کیلنڈرز کے آگے پلس کو منتخب کریں، URL سے منتخب کریں، لنک پیسٹ کریں اور کیلنڈر شامل کریں۔",
+            "ویب پر Outlook میں، کیلنڈر کھولیں۔ کیلنڈر شامل کریں کو منتخب کریں، پھر ویب سے سبسکرائب کریں۔ لنک پیسٹ کریں اور تصدیق کریں۔"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "گمشدہ یا پرانی تاریخیں چیک کریں۔",
+          "paragraphs": [
+            "چیک کریں کہ ایونٹ Moodle میں ظاہر ہوتا ہے اور آپ کے منتخب کردہ ایونٹ کی قسم اور تاریخ کی حد کے مطابق ہوتا ہے۔ اگر برآمد کی ترتیبات بہت تنگ ہیں تو، آپ کو مطلوبہ اختیارات کے ساتھ ایک نیا لنک بنائیں۔",
+            "کیلنڈر سبسکرپشنز کو ریفریش ہونے میں وقت لگ سکتا ہے۔ اگر کوئی اسائنمنٹ جلد ہی باقی ہے، تو Moodle میں اس کی صحیح آخری تاریخ چیک کریں۔"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "کیا ڈاؤن لوڈ کردہ .ics فائل مطابقت پذیر رہے گی؟",
+          "answer": "ڈاؤن لوڈ کی گئی فائل برآمد کے وقت کے واقعات پر مشتمل ہے۔ بعد میں اپ ڈیٹس حاصل کرنے کے لیے سبسکرپشن کا لنک استعمال کریں۔"
+        }
+      ]
+    },
+    "ta": {
+      "title": "உங்கள் Moodle காலெண்டரை Google Calendar அல்லது Outlook இல் எவ்வாறு சேர்ப்பது",
+      "description": "Moodle காலண்டர் இணைப்பை ஏற்றுமதி செய்து, பாடநெறி நிகழ்வுகள் மற்றும் தேதி வரம்பைத் தேர்வுசெய்து, இணையத்தில் Google Calendar அல்லது Outlook இல் குழுசேரவும்.",
+      "intro": "Moodle காலண்டர் சந்தா, நீங்கள் ஏற்கனவே சரிபார்த்த காலெண்டரில் பாடநெறி தேதிகளைப் பார்க்க அனுமதிக்கிறது. Moodle இல் நீங்கள் தேர்ந்தெடுக்கும் நிகழ்வு வகைகள் மற்றும் தேதி வரம்பு என்ன தோன்றும் என்பதை தீர்மானிக்கிறது.",
+      "answer": "Moodle இல், காலெண்டரைத் திறந்து ஏற்றுமதி காலெண்டரைத் தேர்ந்தெடுக்கவும். உங்களுக்குத் தேவையான நிகழ்வுகள் மற்றும் தேதிகளைத் தேர்ந்தெடுத்து, URL முகவரியைப் பெறு என்பதைத் தேர்ந்தெடுக்கவும். Google Calendar இல் இருந்து URL மூலம் அந்த இணைப்பைச் சேர்க்கவும் அல்லது Outlook இல் இணையத்திலிருந்து குழுசேரவும்.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "உங்கள் Moodle காலண்டர் இணைப்பை நகலெடுக்கவும்",
+          "paragraphs": [
+            "உருவாக்கப்பட்ட இணைப்பை தனிப்பட்டதாக வைத்திருங்கள். அதில் உள்ள நிகழ்வுகளை யாராலும் பார்க்க முடியும்."
+          ],
+          "steps": [
+            "உங்கள் பள்ளியின் Moodle காலெண்டரை உலாவியில் திறந்து, ஏற்றுமதி காலெண்டரைத் தேடுங்கள்.",
+            "பாடநெறி நிகழ்வுகள் அல்லது அனைத்து நிகழ்வுகளையும் தேர்வுசெய்து, தேதி வரம்பைத் தேர்ந்தெடுக்கவும். ஒரு வார வரம்பு காலக்கெடுவைக் காட்டாது.",
+            "URL முகவரியைப் பெறு என்பதைத் தேர்ந்தெடுத்து, காலெண்டர் இணைப்பை நகலெடுக்கவும்."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Calendar அல்லது Outlook இல் குழுசேரவும்",
+          "paragraphs": [
+            "கணினியில், Google Calendarஐத் திறக்கவும். பிற காலெண்டர்களுக்கு அடுத்துள்ள கூட்டலைத் தேர்ந்தெடுத்து, URL இல் இருந்து தேர்வு செய்து, இணைப்பை ஒட்டவும் மற்றும் காலெண்டரைச் சேர்க்கவும்.",
+            "இணையத்தில் Outlook இல், காலெண்டரைத் திறக்கவும். காலெண்டரைச் சேர் என்பதைத் தேர்வுசெய்து, இணையத்திலிருந்து குழுசேர். இணைப்பை ஒட்டவும் மற்றும் உறுதிப்படுத்தவும்."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "விடுபட்ட அல்லது காலாவதியான தேதிகளைச் சரிபார்க்கவும்",
+          "paragraphs": [
+            "நிகழ்வு Moodle இல் தோன்றுகிறதா மற்றும் நீங்கள் தேர்ந்தெடுத்த நிகழ்வு வகை மற்றும் தேதி வரம்பிற்கு பொருந்துகிறதா என்பதைச் சரிபார்க்கவும். ஏற்றுமதி அமைப்புகள் மிகவும் குறுகியதாக இருந்தால், உங்களுக்குத் தேவையான விருப்பங்களுடன் புதிய இணைப்பை உருவாக்கவும்.",
+            "காலெண்டர் சந்தாக்கள் புதுப்பிக்க நேரம் எடுக்கலாம். ஒரு பணி விரைவில் வரவிருந்தால், அதன் சரியான காலக்கெடுவை Moodle இல் சரிபார்க்கவும்."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "பதிவிறக்கம் செய்யப்பட்ட .ics கோப்பு ஒத்திசைவில் இருக்குமா?",
+          "answer": "பதிவிறக்கம் செய்யப்பட்ட கோப்பில் ஏற்றுமதி நேரத்தில் நிகழ்வுகள் உள்ளன. பின்னர் புதுப்பிப்புகளைப் பெற சந்தா இணைப்பைப் பயன்படுத்தவும்."
+        }
+      ]
+    },
+    "te": {
+      "title": "మీ Moodle క్యాలెండర్‌ను Google క్యాలెండర్ లేదా Outlookకి ఎలా జోడించాలి",
+      "description": "Moodle క్యాలెండర్ లింక్‌ను ఎగుమతి చేయండి, కోర్సు ఈవెంట్‌లు మరియు తేదీ పరిధిని ఎంచుకోండి మరియు వెబ్‌లో Google క్యాలెండర్ లేదా Outlookలో సభ్యత్వాన్ని పొందండి.",
+      "intro": "Moodle క్యాలెండర్ సభ్యత్వం మీరు ఇప్పటికే తనిఖీ చేసిన క్యాలెండర్‌లో కోర్సు తేదీలను చూడటానికి మిమ్మల్ని అనుమతిస్తుంది. Moodleలో మీరు ఎంచుకున్న ఈవెంట్ రకాలు మరియు తేదీ పరిధి ఏమి కనిపించాలో నిర్ణయిస్తాయి.",
+      "answer": "Moodleలో, క్యాలెండర్‌ని తెరిచి, ఎగుమతి క్యాలెండర్‌ని ఎంచుకోండి. మీకు అవసరమైన ఈవెంట్‌లు మరియు తేదీలను ఎంచుకుని, ఆపై URL చిరునామాను పొందండి ఎంచుకోండి. Google క్యాలెండర్‌లోని URL ద్వారా ఆ లింక్‌ని జోడించండి లేదా Outlookలో వెబ్ నుండి సబ్‌స్క్రైబ్ చేయండి.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "మీ Moodle క్యాలెండర్ లింక్‌ని కాపీ చేయండి",
+          "paragraphs": [
+            "రూపొందించబడిన లింక్‌ను ప్రైవేట్‌గా ఉంచండి. ఇది కలిగి ఉన్న ఎవరైనా ఈవెంట్‌లను చూడగలరు."
+          ],
+          "steps": [
+            "మీ పాఠశాల Moodle క్యాలెండర్‌ను బ్రౌజర్‌లో తెరిచి, ఎగుమతి క్యాలెండర్ కోసం చూడండి.",
+            "కోర్సు ఈవెంట్‌లను లేదా అన్ని ఈవెంట్‌లను ఎంచుకుని, తేదీల పరిధిని నిర్ణయించండి. ఒక వారాన్ని మాత్రమే ఎంచుకుంటే, సెమిస్టర్‌లో ఆ తర్వాత ఉన్న గడువులు కనిపించవు.",
+            "URL చిరునామాను పొందండి ఎంచుకోండి మరియు క్యాలెండర్ లింక్‌ను కాపీ చేయండి."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google క్యాలెండర్ లేదా Outlookలో సభ్యత్వం పొందండి",
+          "paragraphs": [
+            "కంప్యూటర్‌లో, Google క్యాలెండర్‌ని తెరవండి. ఇతర క్యాలెండర్‌ల పక్కన ఉన్న ప్లస్‌ని ఎంచుకోండి, URL నుండి ఎంచుకోండి, లింక్‌ను అతికించి, క్యాలెండర్‌ను జోడించండి.",
+            "వెబ్‌లో Outlookలో, క్యాలెండర్‌ని తెరవండి. క్యాలెండర్‌ను జోడించు ఎంచుకోండి, ఆపై వెబ్ నుండి సభ్యత్వాన్ని పొందండి. లింక్‌ను అతికించండి మరియు నిర్ధారించండి."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "తప్పిపోయిన లేదా పాత తేదీలను తనిఖీ చేయండి",
+          "paragraphs": [
+            "ఈవెంట్ Moodleలో కనిపిస్తుంది మరియు మీరు ఎంచుకున్న ఈవెంట్ రకం మరియు తేదీ పరిధికి సరిపోతుందో లేదో తనిఖీ చేయండి. ఎగుమతి సెట్టింగ్‌లు చాలా ఇరుకైనవి అయితే, మీకు అవసరమైన ఎంపికలతో కొత్త లింక్‌ను రూపొందించండి.",
+            "క్యాలెండర్ సభ్యత్వాలు రిఫ్రెష్ కావడానికి సమయం పట్టవచ్చు. ఒక అసైన్‌మెంట్ త్వరలో ముగుస్తుంటే, Moodleలో దాని ఖచ్చితమైన గడువును తనిఖీ చేయండి."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "డౌన్‌లోడ్ చేసిన .ics ఫైల్ సింక్‌లో ఉంటుందా?",
+          "answer": "డౌన్‌లోడ్ చేయబడిన ఫైల్ ఎగుమతి సమయంలో ఈవెంట్‌లను కలిగి ఉంటుంది. తర్వాత అప్‌డేట్‌లను స్వీకరించడానికి సబ్‌స్క్రిప్షన్ లింక్‌ని ఉపయోగించండి."
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何將您的 Moodle 行事曆新增至 Google 行事曆或 Outlook",
+      "description": "匯出 Moodle 日曆鏈接，選擇課程活動和日期範圍，然後在 Google 日曆或網路上的 Outlook 中訂閱。",
+      "intro": "Moodle 日曆訂閱可讓您在已查看的日曆中查看課程日期。您在 Moodle 中選擇的事件類型和日期範圍決定了顯示的內容。",
+      "answer": "在 Moodle 中，開啟行事曆並選擇匯出行事曆。選擇您需要的事件和日期，然後選擇取得 URL 位址。透過 Google 日曆中的「寄件者 URL」或 Outlook 中的「從網路訂閱」新增該連結。",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "複製您的 Moodle 日曆鏈接",
+          "paragraphs": [
+            "將產生的連結設為私有。擁有它的任何人都可以看到其中包含的事件。"
+          ],
+          "steps": [
+            "在瀏覽器中開啟學校的 Moodle 日曆並尋找匯出日曆。",
+            "選擇課程活動或所有活動，然後選擇日期範圍。一週範圍不會顯示學期後期的截止日期。",
+            "選擇取得 URL 位址並複製日曆連結。"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "在 Google 日曆或 Outlook 中訂閱",
+          "paragraphs": [
+            "在電腦上，開啟 Google 日曆。選擇其他日曆旁邊的加號，選擇來自 URL，貼上連結並新增日曆。",
+            "在網頁版 Outlook 中，開啟「行事曆」。選擇“新增日曆”，然後選擇“從網路訂閱”。貼上連結並確認。"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "檢查缺失或過時的日期",
+          "paragraphs": [
+            "檢查事件是否顯示在 Moodle 中並符合您選擇的事件類型和日期範圍。如果匯出設定太窄，請使用您需要的選項建立新連結。",
+            "日曆訂閱可能需要一些時間才能刷新。如果作業即將到期，請在 Moodle 中查看其確切的截止日期。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "下載的 .ics 檔案會保持同步嗎？",
+          "answer": "下載的檔案包含導出時的事件。使用訂閱連結接收後續更新。"
+        }
+      ]
+    },
+    "he": {
+      "title": "כיצד להוסיף את לוח השנה Moodle שלך ליומן Google או Outlook",
+      "description": "ייצא קישור ללוח השנה של Moodle, בחר את אירועי הקורס וטווח התאריכים והירשם ביומן Google או ב-Outlook באינטרנט.",
+      "intro": "מנוי ללוח השנה של Moodle מאפשר לך לראות את תאריכי הקורסים בלוח השנה שכבר בדקתם. סוגי האירועים וטווח התאריכים שתבחר ב-Moodle קובעים מה יופיע.",
+      "answer": "ב-Moodle, פתח את לוח השנה ובחר ייצא לוח שנה. בחר את האירועים והתאריכים שאתה צריך, ולאחר מכן בחר קבל כתובת URL. הוסף את הקישור הזה דרך מ-URL ביומן Google או הירשם מהאינטרנט ב-Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "העתק את הקישור ללוח השנה שלך ב-Moodle",
+          "paragraphs": [
+            "שמור על הקישור שנוצר פרטי. כל מי שיש לו אולי יוכל לראות את האירועים שהוא מכיל."
+          ],
+          "steps": [
+            "פתח את לוח השנה Moodle של בית הספר שלך בדפדפן וחפש ייצוא לוח שנה.",
+            "בחר אירועי קורס או כל האירועים ולאחר מכן בחר טווח תאריכים. טווח של שבוע לא יציג מועדים מאוחרים יותר בקדנציה.",
+            "בחר קבל כתובת URL והעתק את קישור היומן."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "הירשם ב-Google Calendar או Outlook",
+          "paragraphs": [
+            "במחשב, פתח את יומן Google. בחר את הפלוס לצד יומנים אחרים, בחר מתוך כתובת אתר, הדבק את הקישור והוסף את היומן.",
+            "ב-Outlook באינטרנט, פתח את לוח השנה. בחר הוסף יומן ולאחר מכן הירשם מהאינטרנט. הדבק את הקישור ואשר."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "בדוק תאריכים חסרים או מיושנים",
+          "paragraphs": [
+            "בדקו שהאירוע מופיע ב-Moodle ומתאים לסוג האירוע ולטווח התאריכים שבחרתם. אם הגדרות הייצוא צרות מדי, צור קישור חדש עם האפשרויות הדרושות לך.",
+            "רענון מנויי יומן עשוי לקחת זמן. אם משימה אמורה להגיע בקרוב, בדוק את המועד המדויק שלה ב-Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "האם קובץ .ics שהורד יישאר מסונכרן?",
+          "answer": "קובץ שהורד מכיל את האירועים בזמן הייצוא. השתמש בקישור המנוי כדי לקבל עדכונים מאוחרים יותר."
+        }
+      ]
+    },
+    "fil": {
+      "title": "Paano idagdag ang iyong Moodle na kalendaryo sa Google Calendar o Outlook",
+      "description": "Mag-export ng link sa kalendaryo ng Moodle, piliin ang mga kaganapan sa kurso at hanay ng petsa, at mag-subscribe sa Google Calendar o Outlook sa web.",
+      "intro": "Hinahayaan ka ng Moodle na subscription sa kalendaryo na makita ang mga petsa ng kurso sa kalendaryong nasuri mo na. Tinutukoy ng mga uri ng kaganapan at hanay ng petsa na pipiliin mo sa Moodle kung ano ang lalabas.",
+      "answer": "Sa Moodle, buksan ang Calendar at piliin ang I-export ang kalendaryo. Piliin ang mga kaganapan at petsa na kailangan mo, pagkatapos ay piliin ang Kunin ang URL address. Idagdag ang link na iyon sa pamamagitan ng Mula sa URL sa Google Calendar o Mag-subscribe mula sa web sa Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopyahin ang iyong Moodle na link sa kalendaryo",
+          "paragraphs": [
+            "Panatilihing pribado ang nabuong link. Maaaring makita ng sinumang mayroon nito ang mga kaganapang nilalaman nito."
+          ],
+          "steps": [
+            "Buksan ang Moodle na kalendaryo ng iyong paaralan sa isang browser at hanapin ang Export na kalendaryo.",
+            "Pumili ng mga kaganapan sa kurso o lahat ng mga kaganapan, pagkatapos ay pumili ng hanay ng petsa. Ang isang linggong hanay ay hindi magpapakita ng mga deadline sa susunod na termino.",
+            "Piliin ang Kunin ang URL address at kopyahin ang link sa kalendaryo."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Mag-subscribe sa Google Calendar o Outlook",
+          "paragraphs": [
+            "Sa isang computer, buksan ang Google Calendar. Piliin ang plus sa tabi ng Iba pang mga kalendaryo, piliin ang Mula sa URL, i-paste ang link at idagdag ang kalendaryo.",
+            "Sa Outlook sa web, buksan ang Calendar. Piliin ang Magdagdag ng kalendaryo, pagkatapos ay Mag-subscribe mula sa web. I-paste ang link at kumpirmahin."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Suriin ang nawawala o hindi napapanahong mga petsa",
+          "paragraphs": [
+            "Tingnan kung lumalabas ang kaganapan sa Moodle at umaangkop sa uri ng kaganapan at hanay ng petsa na iyong pinili. Kung masyadong makitid ang mga setting ng pag-export, gumawa ng bagong link gamit ang mga opsyon na kailangan mo.",
+            "Maaaring magtagal bago mag-refresh ang mga subscription sa kalendaryo. Kung malapit nang matapos ang isang pagtatalaga, tingnan ang eksaktong deadline nito sa Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Mananatiling naka-sync ba ang isang na-download na .ics file?",
+          "answer": "Ang isang na-download na file ay naglalaman ng mga kaganapan sa oras ng pag-export. Gamitin ang link ng subscription para makatanggap ng mga update sa ibang pagkakataon."
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak přidat svůj kalendář Moodle do Kalendáře Google nebo Outlook",
+      "description": "Exportujte odkaz na kalendář Moodle, vyberte události kurzu a časové období a přihlaste se k odběru v Kalendáři Google nebo Outlook na webu.",
+      "intro": "Předplatné kalendáře Moodle vám umožní vidět data kurzů v kalendáři, který již kontrolujete. Typy událostí a časové období, které zvolíte v Moodle, určují, co se objeví.",
+      "answer": "V Moodle otevřete Kalendář a zvolte Exportovat kalendář. Vyberte požadované události a data a poté vyberte Získat adresu URL. Přidejte tento odkaz prostřednictvím adresy URL v Kalendáři Google nebo odběru z webu v Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Zkopírujte odkaz na svůj kalendář Moodle",
+          "paragraphs": [
+            "Udržujte vygenerovaný odkaz soukromý. Kdokoli s ním může vidět události, které obsahuje."
+          ],
+          "steps": [
+            "Otevřete v prohlížeči školní kalendář Moodle a vyhledejte Exportovat kalendář.",
+            "Vyberte události kurzu nebo všechny události a poté vyberte časové období. U jednotýdenního rozsahu se nebudou zobrazovat termíny později v termínu.",
+            "Zvolte Získat URL adresu a zkopírujte odkaz na kalendář."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Přihlaste se k odběru v Kalendáři Google nebo Outlook",
+          "paragraphs": [
+            "Na počítači otevřete Kalendář Google. Vyberte znaménko plus vedle položky Jiné kalendáře, vyberte Z adresy URL, vložte odkaz a přidejte kalendář.",
+            "V Outlook na webu otevřete Kalendář. Vyberte Přidat kalendář a poté Odebírat z webu. Vložte odkaz a potvrďte."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Zkontrolujte chybějící nebo zastaralá data",
+          "paragraphs": [
+            "Zkontrolujte, zda se událost zobrazuje v Moodle a odpovídá zvolenému typu události a datovému rozsahu. Pokud jsou nastavení exportu příliš úzká, vytvořte nový odkaz s možnostmi, které potřebujete.",
+            "Obnovení odběrů kalendáře může chvíli trvat. Pokud má úkol brzy skončit, zkontrolujte jeho přesný termín v Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zůstane stažený soubor .ics synchronizován?",
+          "answer": "Stažený soubor obsahuje události v době exportu. Chcete-li získat pozdější aktualizace, použijte odkaz na předplatné."
+        }
+      ]
+    },
+    "sv": {
+      "title": "Så här lägger du till din Moodle-kalender till Google Calendar eller Outlook",
+      "description": "Exportera en Moodle-kalenderlänk, välj kurshändelser och datumintervall och prenumerera i Google Calendar eller Outlook på webben.",
+      "intro": "En Moodle-kalenderprenumeration låter dig se kursdatum i den kalender som du redan kontrollerat. Händelsetyperna och datumintervallet du väljer i Moodle avgör vad som visas.",
+      "answer": "I Moodle, öppna Kalender och välj Exportera kalender. Välj de händelser och datum du behöver och välj sedan Hämta URL-adress. Lägg till den länken via Från URL i Google Kalender eller Prenumerera från webben i Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopiera din Moodle kalenderlänk",
+          "paragraphs": [
+            "Håll den genererade länken privat. Alla som har den kanske kan se händelserna den innehåller."
+          ],
+          "steps": [
+            "Öppna din skolas Moodle-kalender i en webbläsare och leta efter Exportera kalender.",
+            "Välj kurshändelser eller alla evenemang och välj sedan ett datumintervall. Ett intervall på en vecka visar inte deadlines senare under terminen.",
+            "Välj Hämta URL-adress och kopiera kalenderlänken."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Prenumerera i Google Kalender eller Outlook",
+          "paragraphs": [
+            "Öppna Google Kalender på en dator. Välj plustecknet bredvid Andra kalendrar, välj Från URL, klistra in länken och lägg till kalendern.",
+            "Öppna Kalender i Outlook på webben. Välj Lägg till kalender och sedan Prenumerera från webben. Klistra in länken och bekräfta."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Kontrollera saknade eller inaktuella datum",
+          "paragraphs": [
+            "Kontrollera att händelsen visas i Moodle och passar den händelsetyp och datumintervall du valt. Om exportinställningarna är för snäva, skapa en ny länk med de alternativ du behöver.",
+            "Kalenderprenumerationer kan ta tid att uppdatera. Om ett uppdrag kommer inom kort, kontrollera dess exakta deadline i Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kommer en nedladdad .ics-fil att förbli synkroniserad?",
+          "answer": "En nedladdad fil innehåller händelserna vid exporttillfället. Använd prenumerationslänken för att få senare uppdateringar."
+        }
+      ]
+    },
+    "ca": {
+      "title": "Com afegir el vostre calendari Moodle a Google Calendar o Outlook",
+      "description": "Exporteu un enllaç de calendari Moodle, trieu els esdeveniments del curs i l'interval de dates i subscriviu-vos a Google Calendar o Outlook al web.",
+      "intro": "Una subscripció al calendari Moodle us permet veure les dates dels cursos al calendari que ja comproveu. Els tipus d'esdeveniment i l'interval de dates que trieu a Moodle determinen què apareix.",
+      "answer": "A Moodle, obriu Calendari i seleccioneu Exporta calendari. Trieu els esdeveniments i les dates que necessiteu i, a continuació, seleccioneu Obtén l'adreça URL. Afegiu aquest enllaç mitjançant Des de l'URL a Google Calendar o Subscriu-te des del web a Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copieu l'enllaç del vostre calendari Moodle",
+          "paragraphs": [
+            "Mantenir privat l'enllaç generat. Qualsevol persona que el tingui pot veure els esdeveniments que conté."
+          ],
+          "steps": [
+            "Obriu el calendari Moodle de la vostra escola en un navegador i cerqueu Exporta el calendari.",
+            "Tria els esdeveniments del curs o tots els esdeveniments i selecciona un interval de dates. Si tries només una setmana, no hi veuràs els terminis posteriors del trimestre.",
+            "Trieu Obteniu l'adreça URL i copieu l'enllaç del calendari."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subscriu-te a Google Calendar o Outlook",
+          "paragraphs": [
+            "En un ordinador, obriu Google Calendar. Seleccioneu el signe més al costat d'Altres calendaris, trieu Des de l'URL, enganxeu l'enllaç i afegiu el calendari.",
+            "A Outlook al web, obriu Calendari. Trieu Afegeix un calendari i, a continuació, Subscriu-te des del web. Enganxeu l'enllaç i confirmeu."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Comproveu les dates que falten o no actualitzades",
+          "paragraphs": [
+            "Comproveu que l'esdeveniment aparegui a Moodle i s'ajusti al tipus d'esdeveniment i a l'interval de dates que trieu. Si la configuració d'exportació és massa estreta, feu un enllaç nou amb les opcions que necessiteu.",
+            "Les subscripcions al calendari poden trigar un temps a actualitzar-se. Si s'ha de lliurar una tasca aviat, comproveu-ne la data límit exacta a Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Es mantindrà sincronitzat un fitxer .ics descarregat?",
+          "answer": "Un fitxer baixat conté els esdeveniments en el moment de l'exportació. Utilitzeu l'enllaç de subscripció per rebre actualitzacions posteriors."
+        }
+      ]
+    },
+    "da": {
+      "title": "Sådan tilføjer du din Moodle-kalender til Google Kalender eller Outlook",
+      "description": "Eksporter et Moodle-kalenderlink, vælg kursusbegivenheder og datointerval, og tilmeld dig i Google Kalender eller Outlook på nettet.",
+      "intro": "Et Moodle kalenderabonnement giver dig mulighed for at se kursusdatoer i den kalender, du allerede tjekker. De hændelsestyper og datointerval, du vælger i Moodle, bestemmer, hvad der vises.",
+      "answer": "I Moodle skal du åbne Kalender og vælge Eksporter kalender. Vælg de begivenheder og datoer, du har brug for, og vælg derefter Hent URL-adresse. Tilføj det link via Fra URL i Google Kalender eller Abonner fra nettet i Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopiér dit Moodle-kalenderlink",
+          "paragraphs": [
+            "Hold det genererede link privat. Alle med den kan muligvis se de begivenheder, den indeholder."
+          ],
+          "steps": [
+            "Åbn din skoles Moodle-kalender i en browser og se efter Eksporter kalender.",
+            "Vælg kursusbegivenheder eller alle arrangementer, og vælg derefter et datointerval. Et interval på en uge viser ikke deadlines senere i løbetiden.",
+            "Vælg Hent URL-adresse, og kopier kalenderlinket."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonner i Google Kalender eller Outlook",
+          "paragraphs": [
+            "Åbn Google Kalender på en computer. Vælg pluspunktet ud for Andre kalendere, vælg Fra URL, indsæt linket og tilføj kalenderen.",
+            "Åbn Kalender i Outlook på nettet. Vælg Tilføj kalender og derefter Abonner fra nettet. Indsæt linket og bekræft."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Tjek manglende eller forældede datoer",
+          "paragraphs": [
+            "Tjek, at begivenheden vises i Moodle og passer til den begivenhedstype og datointerval, du har valgt. Hvis eksportindstillingerne er for snævre, skal du lave et nyt link med de muligheder, du har brug for.",
+            "Det kan tage tid at opdatere kalenderabonnementer. Hvis en opgave skal afleveres snart, så tjek dens nøjagtige deadline i Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Forbliver en downloadet .ics-fil synkroniseret?",
+          "answer": "En downloadet fil indeholder begivenhederne på eksporttidspunktet. Brug abonnementslinket for at modtage senere opdateringer."
+        }
+      ]
+    },
+    "fi": {
+      "title": "Moodle-kalenterisi lisääminen Google-kalenteriin tai Outlook",
+      "description": "Vie Moodle-kalenterilinkki, valitse kurssitapahtumat ja ajanjakso ja tilaa Google-kalenteri tai Outlook verkossa.",
+      "intro": "Moodle-kalenteritilauksella näet kurssipäivät jo tarkistamassasi kalenterissa. Tapahtumatyypit ja ajanjaksot, jotka valitset Moodle:ssä, määrittävät, mitä näytetään.",
+      "answer": "Avaa Moodle:ssä Kalenteri ja valitse Vie kalenteri. Valitse haluamasi tapahtumat ja päivämäärät ja valitse sitten Hae URL-osoite. Lisää linkki Google-kalenterin From URL -osoitteen kautta tai Tilaa verkosta Outlook:ssä.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopioi Moodle-kalenterilinkkisi",
+          "paragraphs": [
+            "Pidä luotu linkki yksityisenä. Kuka tahansa, jolla on se, voi nähdä sen sisältämät tapahtumat."
+          ],
+          "steps": [
+            "Avaa koulusi Moodle-kalenteri selaimessa ja etsi Vie kalenteri.",
+            "Valitse kurssitapahtumat tai kaikki tapahtumat ja valitse sitten ajanjakso. Yhden viikon aikavälillä ei näytetä määräaikoja myöhemmin.",
+            "Valitse Hae URL-osoite ja kopioi kalenterin linkki."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Tilaa Google-kalenterissa tai Outlook",
+          "paragraphs": [
+            "Avaa Google-kalenteri tietokoneella. Valitse Muut kalenterit -kohdan vierestä plus, valitse URL-osoitteesta, liitä linkki ja lisää kalenteri.",
+            "Avaa kalenteri Outlook:ssä verkossa. Valitse Lisää kalenteri ja sitten Tilaa verkosta. Liitä linkki ja vahvista."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Tarkista puuttuvat tai vanhentuneet päivämäärät",
+          "paragraphs": [
+            "Tarkista, että tapahtuma näkyy Moodle:ssä ja sopii valitsemaasi tapahtumatyyppiin ja ajanjaksoon. Jos vientiasetukset ovat liian kapeat, tee uusi linkki tarvitsemillasi vaihtoehdoilla.",
+            "Kalenteritilausten päivittäminen voi kestää jonkin aikaa. Jos toimeksianto erääntyy pian, tarkista sen tarkka määräaika Moodle:stä."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pysyykö ladattu .ics-tiedosto synkronoituna?",
+          "answer": "Ladattu tiedosto sisältää tapahtumat vientihetkellä. Käytä tilauslinkkiä saadaksesi myöhempiä päivityksiä."
+        }
+      ]
+    },
+    "el": {
+      "title": "Πώς να προσθέσετε το ημερολόγιό σας Moodle στο Ημερολόγιο Google ή στο Outlook",
+      "description": "Εξαγάγετε έναν σύνδεσμο ημερολογίου Moodle, επιλέξτε τα συμβάντα μαθημάτων και το εύρος ημερομηνιών και εγγραφείτε στο Ημερολόγιο Google ή στο Outlook στον ιστό.",
+      "intro": "Μια συνδρομή ημερολογίου Moodle σάς επιτρέπει να βλέπετε ημερομηνίες μαθημάτων στο ημερολόγιο που έχετε ήδη ελέγξει. Οι τύποι συμβάντων και το εύρος ημερομηνιών που επιλέγετε στο Moodle καθορίζουν τι εμφανίζεται.",
+      "answer": "Στο Moodle, ανοίξτε το Ημερολόγιο και επιλέξτε Εξαγωγή ημερολογίου. Επιλέξτε τα συμβάντα και τις ημερομηνίες που χρειάζεστε και, στη συνέχεια, επιλέξτε Λήψη διεύθυνσης URL. Προσθέστε αυτόν τον σύνδεσμο μέσω Από τη διεύθυνση URL στο Ημερολόγιο Google ή Εγγραφείτε από τον ιστό στο Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Αντιγράψτε τον σύνδεσμο ημερολογίου Moodle",
+          "paragraphs": [
+            "Διατηρήστε τον σύνδεσμο που δημιουργήθηκε ιδιωτικό. Οποιοσδήποτε το έχει μπορεί να μπορεί να δει τα συμβάντα που περιέχει."
+          ],
+          "steps": [
+            "Ανοίξτε το ημερολόγιο Moodle του σχολείου σας σε ένα πρόγραμμα περιήγησης και αναζητήστε Εξαγωγή ημερολογίου.",
+            "Επιλέξτε συμβάντα μαθημάτων ή όλα τα συμβάντα και, στη συνέχεια, επιλέξτε ένα εύρος ημερομηνιών. Ένα εύρος μιας εβδομάδας δεν θα εμφανίζει προθεσμίες αργότερα κατά τη διάρκεια της περιόδου.",
+            "Επιλέξτε Λήψη διεύθυνσης URL και αντιγράψτε τον σύνδεσμο ημερολογίου."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Εγγραφείτε στο Ημερολόγιο Google ή στο Outlook",
+          "paragraphs": [
+            "Σε υπολογιστή, ανοίξτε το Ημερολόγιο Google. Επιλέξτε το συν δίπλα στην επιλογή Άλλα ημερολόγια, επιλέξτε Από τη διεύθυνση URL, επικολλήστε τον σύνδεσμο και προσθέστε το ημερολόγιο.",
+            "Στο Outlook στον ιστό, ανοίξτε το Ημερολόγιο. Επιλέξτε Προσθήκη ημερολογίου και, στη συνέχεια, Εγγραφή από τον ιστό. Επικολλήστε τον σύνδεσμο και επιβεβαιώστε."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Ελέγξτε τις ημερομηνίες που λείπουν ή είναι παλιές",
+          "paragraphs": [
+            "Βεβαιωθείτε ότι το συμβάν εμφανίζεται στο Moodle και ταιριάζει με τον τύπο συμβάντος και το εύρος ημερομηνιών που επιλέξατε. Εάν οι ρυθμίσεις εξαγωγής είναι πολύ στενές, δημιουργήστε έναν νέο σύνδεσμο με τις επιλογές που χρειάζεστε.",
+            "Οι συνδρομές ημερολογίου μπορεί να χρειαστούν χρόνο για να ανανεωθούν. Εάν μια ανάθεση αναμένεται σύντομα, ελέγξτε την ακριβή προθεσμία της στο Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Θα παραμείνει συγχρονισμένο ένα ληφθέν αρχείο .ics;",
+          "answer": "Ένα ληφθέν αρχείο περιέχει τα συμβάντα κατά τη στιγμή της εξαγωγής. Χρησιμοποιήστε τον σύνδεσμο συνδρομής για να λαμβάνετε μεταγενέστερες ενημερώσεις."
+        }
+      ]
+    },
+    "hu": {
+      "title": "A Moodle naptár hozzáadása a Google Naptárhoz vagy a Outlook-hez",
+      "description": "Exportáljon egy Moodle naptárlinket, válassza ki a tanfolyam eseményeit és dátumtartományát, és iratkozzon fel a Google Naptárban vagy a Outlook szolgáltatásban az interneten.",
+      "intro": "A Moodle naptár-előfizetéssel megtekintheti a tanfolyamok dátumait a már ellenőrzött naptárban. A Moodle-ben kiválasztott eseménytípusok és dátumtartomány határozza meg, hogy mi jelenjen meg.",
+      "answer": "A Moodle alkalmazásban nyissa meg a Naptárat, és válassza a Naptár exportálása lehetőséget. Válassza ki a kívánt eseményeket és dátumokat, majd válassza az URL-cím lekérése lehetőséget. Adja hozzá ezt a linket a Google Naptárban a Feladó URL-címén keresztül, vagy a Feliratkozás webről a Outlook szolgáltatásban.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Másolja ki a Moodle naptár hivatkozását",
+          "paragraphs": [
+            "A létrehozott linket tartsa privátban. Bárki, aki rendelkezik vele, láthatja a benne található eseményeket."
+          ],
+          "steps": [
+            "Nyissa meg iskolája Moodle naptárát egy böngészőben, és keresse meg a Naptár exportálása lehetőséget.",
+            "Válassza ki a tanfolyam eseményeit vagy az összes eseményt, majd válasszon dátumtartományt. Az egyhetes tartományban nem jelennek meg a határidők később.",
+            "Válassza az URL-cím lekérése lehetőséget, és másolja ki a naptárhivatkozást."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Iratkozzon fel a Google Naptárban vagy a Outlook szolgáltatásban",
+          "paragraphs": [
+            "Számítógépen nyissa meg a Google Naptárt. Jelölje be a pluszjelet az Egyéb naptárak mellett, válassza az URL-ből lehetőséget, illessze be a hivatkozást, és adja hozzá a naptárt.",
+            "Az internetes Outlook alkalmazásban nyissa meg a Naptárt. Válassza a Naptár hozzáadása, majd az Előfizetés a webről lehetőséget. Illessze be a linket és erősítse meg."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Ellenőrizze a hiányzó vagy elavult dátumokat",
+          "paragraphs": [
+            "Ellenőrizze, hogy az esemény megjelenik-e a Moodle nyelven, és illeszkedik-e a kiválasztott eseménytípushoz és dátumtartományhoz. Ha az exportálási beállítások túl szűkek, hozzon létre egy új hivatkozást a szükséges beállításokkal.",
+            "A naptár-előfizetések frissítése időbe telhet. Ha egy megbízás hamarosan esedékes, ellenőrizze annak pontos határidejét a Moodle-ben."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "A letöltött .ics fájl szinkronban marad?",
+          "answer": "A letöltött fájl tartalmazza az exportáláskor történt eseményeket. A későbbi frissítésekért használja az előfizetési hivatkozást."
+        }
+      ]
+    },
+    "ms": {
+      "title": "Bagaimana untuk menambah kalendar Moodle anda pada Kalendar Google atau Outlook",
+      "description": "Eksport pautan kalendar Moodle, pilih acara kursus dan julat tarikh dan langgan dalam Kalendar Google atau Outlook di web.",
+      "intro": "Langganan kalendar Moodle membolehkan anda melihat tarikh kursus dalam kalendar yang telah anda semak. Jenis acara dan julat tarikh yang anda pilih dalam Moodle menentukan perkara yang muncul.",
+      "answer": "Dalam Moodle, buka Kalendar dan pilih Eksport kalendar. Pilih acara dan tarikh yang anda perlukan, kemudian pilih Dapatkan alamat URL. Tambahkan pautan itu melalui URL Daripada dalam Kalendar Google atau Langgan dari web dalam Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Salin pautan kalendar Moodle anda",
+          "paragraphs": [
+            "Simpan pautan yang dijana secara peribadi. Sesiapa sahaja yang mempunyainya mungkin dapat melihat peristiwa yang terkandung di dalamnya."
+          ],
+          "steps": [
+            "Buka kalendar Moodle sekolah anda dalam penyemak imbas dan cari kalendar Eksport.",
+            "Pilih acara kursus atau semua acara, kemudian pilih julat tarikh. Julat satu minggu tidak memaparkan tarikh akhir pada minggu-minggu berikutnya dalam semester.",
+            "Pilih Dapatkan alamat URL dan salin pautan kalendar."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Langgan dalam Kalendar Google atau Outlook",
+          "paragraphs": [
+            "Pada komputer, buka Kalendar Google. Pilih tambah di sebelah Kalendar lain, pilih Daripada URL, tampal pautan dan tambah kalendar.",
+            "Dalam Outlook di web, buka Kalendar. Pilih Tambah kalendar, kemudian Langgan dari web. Tampal pautan dan sahkan."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Semak tarikh yang hilang atau ketinggalan zaman",
+          "paragraphs": [
+            "Semak sama ada acara itu muncul dalam Moodle dan sesuai dengan jenis acara dan julat tarikh yang anda pilih. Jika tetapan eksport terlalu sempit, buat pautan baharu dengan pilihan yang anda perlukan.",
+            "Langganan kalendar boleh mengambil masa untuk dimuat semula. Jika tugasan perlu dibuat tidak lama lagi, semak tarikh akhir tepatnya dalam Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Adakah fail .ics yang dimuat turun kekal segerak?",
+          "answer": "Fail yang dimuat turun mengandungi peristiwa pada masa eksport. Gunakan pautan langganan untuk menerima kemas kini kemudian."
+        }
+      ]
+    },
+    "nb": {
+      "title": "Slik legger du til Moodle-kalenderen din i Google Kalender eller Outlook",
+      "description": "Eksporter en Moodle-kalenderkobling, velg kurshendelser og datoperiode, og abonner i Google Kalender eller Outlook på nettet.",
+      "intro": "Et Moodle-kalenderabonnement lar deg se kursdatoer i kalenderen du allerede sjekker. Hendelsestypene og datoperioden du velger i Moodle bestemmer hva som vises.",
+      "answer": "I Moodle åpner du Kalender og velger Eksporter kalender. Velg hendelsene og datoene du trenger, og velg deretter Hent URL-adresse. Legg til den koblingen via Fra URL i Google Kalender eller Abonner fra nettet i Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopier Moodle-kalenderlenken din",
+          "paragraphs": [
+            "Hold den genererte lenken privat. Alle med den kan kanskje se hendelsene den inneholder."
+          ],
+          "steps": [
+            "Åpne skolens Moodle-kalender i en nettleser og se etter Eksporter kalender.",
+            "Velg kursarrangementer eller alle arrangementer, og velg deretter en datoperiode. En ukes periode viser ikke frister senere i terminen.",
+            "Velg Hent URL-adresse og kopier kalenderlenken."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonner i Google Kalender eller Outlook",
+          "paragraphs": [
+            "Åpne Google Kalender på en datamaskin. Velg plusset ved siden av Andre kalendere, velg Fra URL, lim inn koblingen og legg til kalenderen.",
+            "Åpne Kalender i Outlook på nettet. Velg Legg til kalender, og deretter Abonner fra nettet. Lim inn linken og bekreft."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Sjekk manglende eller utdaterte datoer",
+          "paragraphs": [
+            "Sjekk at hendelsen vises i Moodle og passer til hendelsestypen og datointervallet du valgte. Hvis eksportinnstillingene er for smale, lag en ny kobling med alternativene du trenger.",
+            "Det kan ta tid å oppdatere kalenderabonnementer. Hvis et oppdrag skal leveres snart, sjekk den nøyaktige fristen i Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vil en nedlastet .ics-fil forbli synkronisert?",
+          "answer": "En nedlastet fil inneholder hendelsene på eksporttidspunktet. Bruk abonnementslenken for å motta senere oppdateringer."
+        }
+      ]
+    },
+    "ro": {
+      "title": "Cum să adăugați calendarul Moodle la Google Calendar sau Outlook",
+      "description": "Exportați un link de calendar Moodle, alegeți evenimentele cursului și intervalul de date și abonați-vă în Google Calendar sau Outlook pe web.",
+      "intro": "Un abonament de calendar Moodle vă permite să vedeți datele cursurilor în calendarul pe care îl verificați deja. Tipurile de evenimente și intervalul de date pe care le alegeți în Moodle determină ce apare.",
+      "answer": "În Moodle, deschideți Calendar și alegeți Export calendar. Alegeți evenimentele și datele de care aveți nevoie, apoi selectați Obțineți adresa URL. Adăugați acel link prin URL din Google Calendar sau Abonați-vă de pe web în Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Copiați linkul calendarului Moodle",
+          "paragraphs": [
+            "Păstrați linkul generat privat. Oricine îl are poate vedea evenimentele pe care le conține."
+          ],
+          "steps": [
+            "Deschideți calendarul Moodle al școlii dvs. într-un browser și căutați Export calendar.",
+            "Alegeți evenimentele cursului sau toate evenimentele, apoi selectați un interval de date. Un interval de o săptămână nu va afișa termenele limită mai târziu în termen.",
+            "Alegeți Obține adresa URL și copiați linkul calendarului."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonați-vă în Google Calendar sau Outlook",
+          "paragraphs": [
+            "Pe un computer, deschide Google Calendar. Selectați plusul de lângă Alte calendare, alegeți Din URL, inserați linkul și adăugați calendarul.",
+            "În Outlook de pe web, deschideți Calendar. Alegeți Adăugați calendar, apoi Abonați-vă de pe web. Lipiți linkul și confirmați."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Verificați datele lipsă sau învechite",
+          "paragraphs": [
+            "Verificați dacă evenimentul apare în Moodle și se potrivește tipului de eveniment și intervalului de date pe care l-ați ales. Dacă setările de export sunt prea înguste, creați un nou link cu opțiunile de care aveți nevoie.",
+            "Reîmprospătarea abonamentelor la calendar poate dura timp. Dacă o misiune urmează să fie programată în curând, verificați termenul limită exact al acesteia în Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un fișier .ics descărcat va rămâne sincronizat?",
+          "answer": "Un fișier descărcat conține evenimentele din momentul exportului. Utilizați linkul de abonament pentru a primi actualizări ulterioare."
+        }
+      ]
+    },
+    "hr": {
+      "title": "Kako dodati svoj Moodle kalendar u Google kalendar ili Outlook",
+      "description": "Izvezite vezu kalendara Moodle, odaberite događaje tečaja i datumski raspon i pretplatite se u Google kalendaru ili Outlook na webu.",
+      "intro": "Pretplata na kalendar Moodle omogućuje vam da vidite datume tečajeva u kalendaru koji ste već provjerili. Vrste događaja i datumski raspon koji odaberete u Moodle određuju što će se pojaviti.",
+      "answer": "U Moodle otvorite Kalendar i odaberite Izvezi kalendar. Odaberite događaje i datume koji su vam potrebni, a zatim odaberite Dohvati URL adresu. Dodajte tu vezu putem URL-a From u Google kalendaru ili Pretplatite se s weba u Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopirajte svoju vezu kalendara Moodle",
+          "paragraphs": [
+            "Ostavite generiranu vezu privatnom. Svatko tko ga ima može vidjeti događaje koje sadrži."
+          ],
+          "steps": [
+            "Otvorite Moodle kalendar svoje škole u pregledniku i potražite Izvezi kalendar.",
+            "Odaberite događaje tečaja ili sve događaje, a zatim odaberite raspon datuma. Jednotjedni raspon neće prikazivati ​​rokove kasnije u terminu.",
+            "Odaberite Dohvati URL adresu i kopirajte vezu kalendara."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Pretplatite se u Google kalendaru ili Outlook",
+          "paragraphs": [
+            "Na računalu otvorite Google kalendar. Odaberite plus pored Ostali kalendari, odaberite Iz URL-a, zalijepite vezu i dodajte kalendar.",
+            "U Outlook na webu otvorite Kalendar. Odaberite Dodaj kalendar, a zatim Pretplatite se s weba. Zalijepite vezu i potvrdite."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Provjerite datume koji nedostaju ili su zastarjeli",
+          "paragraphs": [
+            "Provjerite pojavljuje li se događaj u Moodle i odgovara li vrsti događaja i datumskom rasponu koji ste odabrali. Ako su postavke izvoza preuske, napravite novu vezu s opcijama koje su vam potrebne.",
+            "Osvježavanje pretplata na kalendar može potrajati. Ako zadatak treba uskoro, provjerite njegov točan rok u Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Hoće li preuzeta .ics datoteka ostati sinkronizirana?",
+          "answer": "Preuzeta datoteka sadrži događaje u trenutku izvoza. Upotrijebite vezu za pretplatu za primanje kasnijih ažuriranja."
+        }
+      ]
+    },
+    "sk": {
+      "title": "Ako pridať svoj kalendár Moodle do Kalendára Google alebo Outlook",
+      "description": "Exportujte odkaz na kalendár Moodle, vyberte udalosti kurzu a rozsah dátumov a prihláste sa na odber v Kalendári Google alebo Outlook na webe.",
+      "intro": "Predplatné kalendára Moodle vám umožní vidieť dátumy kurzov v kalendári, ktorý už kontrolujete. Typy udalostí a rozsah dátumov, ktoré vyberiete v Moodle, určujú, čo sa zobrazí.",
+      "answer": "V Moodle otvorte Kalendár a vyberte Exportovať kalendár. Vyberte udalosti a dátumy, ktoré potrebujete, a potom vyberte možnosť Získať adresu URL. Pridajte tento odkaz prostredníctvom adresy URL z Kalendára Google alebo sa prihláste na odber z webu v Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Skopírujte odkaz na svoj kalendár Moodle",
+          "paragraphs": [
+            "Ponechajte vygenerovaný odkaz súkromný. Ktokoľvek s ním môže vidieť udalosti, ktoré obsahuje."
+          ],
+          "steps": [
+            "Otvorte v prehliadači kalendár Moodle svojej školy a vyhľadajte položku Exportovať kalendár.",
+            "Vyberte udalosti kurzu alebo všetky udalosti a potom vyberte rozsah dátumov. Týždenný rozsah nezobrazuje termíny neskôr v termíne.",
+            "Vyberte možnosť Získať adresu URL a skopírujte odkaz na kalendár."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Prihláste sa na odber v Kalendári Google alebo Outlook",
+          "paragraphs": [
+            "V počítači otvorte Kalendár Google. Vyberte znamienko plus vedľa položky Iné kalendáre, vyberte položku Z adresy URL, prilepte prepojenie a pridajte kalendár.",
+            "V Outlook na webe otvorte Kalendár. Vyberte položku Pridať kalendár a potom možnosť Prihlásiť sa na odber z webu. Vložte odkaz a potvrďte."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Skontrolujte chýbajúce alebo neaktuálne dátumy",
+          "paragraphs": [
+            "Skontrolujte, či sa udalosť zobrazuje v Moodle a vyhovuje zvolenému typu udalosti a rozsahu dátumov. Ak sú nastavenia exportu príliš úzke, vytvorte nový odkaz s potrebnými možnosťami.",
+            "Obnovenie odberov kalendára môže chvíľu trvať. Ak je úloha splnená čoskoro, skontrolujte jej presný termín v Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zostane stiahnutý súbor .ics synchronizovaný?",
+          "answer": "Stiahnutý súbor obsahuje udalosti v čase exportu. Ak chcete získať neskoršie aktualizácie, použite odkaz na odber."
+        }
+      ]
+    },
+    "sl": {
+      "title": "Kako dodati koledar Moodle v Google Koledar ali Outlook",
+      "description": "Izvozite povezavo koledarja Moodle, izberite dogodke tečaja in datumsko obdobje ter se naročite v Google Koledarju ali Outlook na spletu.",
+      "intro": "Naročnina na koledar Moodle vam omogoča ogled datumov tečajev v koledarju, ki ste ga že preverili. Vrste dogodkov in časovno obdobje, ki jih izberete v Moodle, določajo, kaj se prikaže.",
+      "answer": "V Moodle odprite Koledar in izberite Izvozi koledar. Izberite dogodke in datume, ki jih potrebujete, nato izberite Pridobi naslov URL. Dodajte to povezavo prek URL-ja From v Google Koledarju ali Naročite se iz spleta v Outlook.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "Kopirajte povezavo koledarja Moodle",
+          "paragraphs": [
+            "Ustvarjena povezava naj bo zasebna. Kdor koli ga ima, bo morda lahko videl dogodke, ki jih vsebuje."
+          ],
+          "steps": [
+            "V brskalniku odprite koledar Moodle svoje šole in poiščite Izvozi koledar.",
+            "Izberite dogodke tečaja ali vse dogodke, nato izberite časovno obdobje. Enotedenski razpon ne bo prikazal rokov pozneje v roku.",
+            "Izberite Pridobi naslov URL in kopirajte povezavo koledarja."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Naročite se v Google Koledarju ali Outlook",
+          "paragraphs": [
+            "V računalniku odprite Google Koledar. Izberite plus zraven Drugi koledarji, izberite Iz URL-ja, prilepite povezavo in dodajte koledar.",
+            "V Outlook v spletu odprite Koledar. Izberite Dodaj koledar in nato Naroči se iz spleta. Prilepite povezavo in potrdite."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Preverite manjkajoče ali zastarele datume",
+          "paragraphs": [
+            "Preverite, ali je dogodek prikazan v Moodlu in ali ustreza izbrani vrsti dogodkov ter datumskemu obdobju. Če so nastavitve izvoza preozke, ustvarite novo povezavo z želenimi možnostmi.",
+            "Osvežitev naročnin na koledar lahko traja nekaj časa. Če bo naloga kmalu, preverite točen rok v Moodle."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ali bo prenesena datoteka .ics ostala sinhronizirana?",
+          "answer": "Prenesena datoteka vsebuje dogodke v času izvoza. Za prejemanje poznejših posodobitev uporabite povezavo za naročnino."
+        }
+      ]
+    },
+    "gu": {
+      "title": "તમારા Moodle કૅલેન્ડરને Google કૅલેન્ડર અથવા Outlook માં કેવી રીતે ઉમેરવું",
+      "description": "Moodle કૅલેન્ડર લિંક નિકાસ કરો, કોર્સ ઇવેન્ટ્સ અને તારીખ શ્રેણી પસંદ કરો અને વેબ પર Google કૅલેન્ડર અથવા Outlook માં સબ્સ્ક્રાઇબ કરો.",
+      "intro": "Moodle કૅલેન્ડર સબ્સ્ક્રિપ્શન તમને કૅલેન્ડરમાં અભ્યાસક્રમની તારીખો જોવા દે છે જે તમે પહેલેથી જ તપાસો છો. તમે Moodle માં પસંદ કરો છો તે ઇવેન્ટ પ્રકારો અને તારીખ શ્રેણી શું દેખાય છે તે નિર્ધારિત કરે છે.",
+      "answer": "Moodle માં, કેલેન્ડર ખોલો અને નિકાસ કેલેન્ડર પસંદ કરો. તમને જોઈતી ઘટનાઓ અને તારીખો પસંદ કરો, પછી URL સરનામું મેળવો પસંદ કરો. Google કેલેન્ડરમાં URL દ્વારા તે લિંક ઉમેરો અથવા Outlook માં વેબ પરથી સબ્સ્ક્રાઇબ કરો.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "તમારી Moodle કૅલેન્ડર લિંક કૉપિ કરો",
+          "paragraphs": [
+            "જનરેટ કરેલી લિંક ખાનગી રાખો. તેની સાથેની કોઈપણ વ્યક્તિ તેમાં સમાવિષ્ટ ઇવેન્ટ્સ જોઈ શકશે."
+          ],
+          "steps": [
+            "તમારી શાળાનું Moodle કૅલેન્ડર બ્રાઉઝરમાં ખોલો અને એક્સપોર્ટ કૅલેન્ડર શોધો.",
+            "કોર્સની ઇવેન્ટ્સ અથવા બધી ઇવેન્ટ્સ પસંદ કરો અને તારીખોની મર્યાદા નક્કી કરો. માત્ર એક અઠવાડિયું પસંદ કરશો તો સેમેસ્ટરની પછીની સમયમર્યાદાઓ દેખાશે નહીં.",
+            "URL સરનામું મેળવો પસંદ કરો અને કૅલેન્ડર લિંક કૉપિ કરો."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Calendar અથવા Outlook માં સબ્સ્ક્રાઇબ કરો",
+          "paragraphs": [
+            "કમ્પ્યુટર પર, Google Calendar ખોલો. અન્ય કૅલેન્ડર્સની બાજુમાં વત્તા પસંદ કરો, URLમાંથી પસંદ કરો, લિંક પેસ્ટ કરો અને કૅલેન્ડર ઉમેરો.",
+            "વેબ પર Outlook માં, કેલેન્ડર ખોલો. કૅલેન્ડર ઉમેરો પસંદ કરો, પછી વેબ પરથી સબ્સ્ક્રાઇબ કરો. લિંક પેસ્ટ કરો અને પુષ્ટિ કરો."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ગુમ થયેલ અથવા જૂની તારીખો તપાસો",
+          "paragraphs": [
+            "તપાસો કે ઇવેન્ટ Moodle માં દેખાય છે અને તમે પસંદ કરેલ ઇવેન્ટ પ્રકાર અને તારીખ શ્રેણી સાથે બંધબેસે છે. જો નિકાસ સેટિંગ્સ ખૂબ સાંકડી હોય, તો તમને જરૂરી વિકલ્પો સાથે નવી લિંક બનાવો.",
+            "કૅલેન્ડર સબ્સ્ક્રિપ્શન્સને રિફ્રેશ થવામાં સમય લાગી શકે છે. જો કોઈ અસાઇનમેન્ટ ટૂંક સમયમાં બાકી છે, તો Moodle માં તેની ચોક્કસ સમયમર્યાદા તપાસો."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "શું ડાઉનલોડ કરેલ .ics ફાઇલ સિંકમાં રહેશે?",
+          "answer": "ડાઉનલોડ કરેલી ફાઇલમાં નિકાસના સમયે ઇવેન્ટ્સ શામેલ છે. પછીના અપડેટ્સ મેળવવા માટે સબ્સ્ક્રિપ્શન લિંકનો ઉપયોગ કરો."
+        }
+      ]
+    },
+    "kn": {
+      "title": "ನಿಮ್ಮ Moodle ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು Google ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ Outlook ಗೆ ಹೇಗೆ ಸೇರಿಸುವುದು",
+      "description": "Moodle ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಅನ್ನು ರಫ್ತು ಮಾಡಿ, ಕೋರ್ಸ್ ಈವೆಂಟ್‌ಗಳು ಮತ್ತು ದಿನಾಂಕ ಶ್ರೇಣಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಮತ್ತು ವೆಬ್‌ನಲ್ಲಿ Google ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ Outlook ನಲ್ಲಿ ಚಂದಾದಾರರಾಗಿ.",
+      "intro": "Moodle ಕ್ಯಾಲೆಂಡರ್ ಚಂದಾದಾರಿಕೆಯು ನೀವು ಈಗಾಗಲೇ ಪರಿಶೀಲಿಸಿದ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಕೋರ್ಸ್ ದಿನಾಂಕಗಳನ್ನು ನೋಡಲು ಅನುಮತಿಸುತ್ತದೆ. Moodle ನಲ್ಲಿ ನೀವು ಆಯ್ಕೆಮಾಡುವ ಈವೆಂಟ್ ಪ್ರಕಾರಗಳು ಮತ್ತು ದಿನಾಂಕ ಶ್ರೇಣಿಯು ಏನನ್ನು ಕಾಣುತ್ತದೆ ಎಂಬುದನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.",
+      "answer": "Moodle ನಲ್ಲಿ, ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ ಮತ್ತು ರಫ್ತು ಕ್ಯಾಲೆಂಡರ್ ಆಯ್ಕೆಮಾಡಿ. ನಿಮಗೆ ಅಗತ್ಯವಿರುವ ಈವೆಂಟ್‌ಗಳು ಮತ್ತು ದಿನಾಂಕಗಳನ್ನು ಆರಿಸಿ, ನಂತರ URL ವಿಳಾಸವನ್ನು ಪಡೆಯಿರಿ ಆಯ್ಕೆಮಾಡಿ. Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ URL ನಿಂದ ಆ ಲಿಂಕ್ ಅನ್ನು ಸೇರಿಸಿ ಅಥವಾ Outlook ನಲ್ಲಿ ವೆಬ್‌ನಿಂದ ಚಂದಾದಾರರಾಗಿ.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "ನಿಮ್ಮ Moodle ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ",
+          "paragraphs": [
+            "ರಚಿಸಿದ ಲಿಂಕ್ ಅನ್ನು ಖಾಸಗಿಯಾಗಿ ಇರಿಸಿ. ಅದನ್ನು ಹೊಂದಿರುವ ಯಾರಾದರೂ ಈವೆಂಟ್‌ಗಳನ್ನು ನೋಡಬಹುದು."
+          ],
+          "steps": [
+            "ನಿಮ್ಮ ಶಾಲೆಯ Moodle ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ ಮತ್ತು ರಫ್ತು ಕ್ಯಾಲೆಂಡರ್‌ಗಾಗಿ ನೋಡಿ.",
+            "ಕೋರ್ಸ್ ಈವೆಂಟ್‌ಗಳು ಅಥವಾ ಎಲ್ಲಾ ಈವೆಂಟ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ದಿನಾಂಕ ಶ್ರೇಣಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಒಂದು ವಾರದ ಶ್ರೇಣಿಯು ಅವಧಿಯ ನಂತರ ಗಡುವನ್ನು ತೋರಿಸುವುದಿಲ್ಲ.",
+            "URL ವಿಳಾಸವನ್ನು ಪಡೆಯಿರಿ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ ಆಯ್ಕೆಮಾಡಿ."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ Outlook ನಲ್ಲಿ ಚಂದಾದಾರರಾಗಿ",
+          "paragraphs": [
+            "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ, Google ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ. ಇತರೆ ಕ್ಯಾಲೆಂಡರ್‌ಗಳ ಪಕ್ಕದಲ್ಲಿರುವ ಪ್ಲಸ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, URL ನಿಂದ ಆಯ್ಕೆಮಾಡಿ, ಲಿಂಕ್ ಅನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ.",
+            "ವೆಬ್‌ನಲ್ಲಿ Outlook ನಲ್ಲಿ, ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ. ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ವೆಬ್‌ನಿಂದ ಚಂದಾದಾರರಾಗಿ. ಲಿಂಕ್ ಅನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ದೃಢೀಕರಿಸಿ."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ಕಾಣೆಯಾದ ಅಥವಾ ಹಳೆಯ ದಿನಾಂಕಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+          "paragraphs": [
+            "ಈವೆಂಟ್ Moodle ನಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆಯೇ ಮತ್ತು ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಈವೆಂಟ್ ಪ್ರಕಾರ ಮತ್ತು ದಿನಾಂಕ ಶ್ರೇಣಿಗೆ ಸರಿಹೊಂದುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ. ರಫ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ತುಂಬಾ ಕಿರಿದಾಗಿದ್ದರೆ, ನಿಮಗೆ ಅಗತ್ಯವಿರುವ ಆಯ್ಕೆಗಳೊಂದಿಗೆ ಹೊಸ ಲಿಂಕ್ ಮಾಡಿ.",
+            "ಕ್ಯಾಲೆಂಡರ್ ಚಂದಾದಾರಿಕೆಗಳು ರಿಫ್ರೆಶ್ ಮಾಡಲು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು. ನಿಯೋಜನೆಯು ಶೀಘ್ರದಲ್ಲೇ ಬಾಕಿಯಿದ್ದರೆ, Moodle ನಲ್ಲಿ ಅದರ ನಿಖರವಾದ ಗಡುವನ್ನು ಪರಿಶೀಲಿಸಿ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ .ics ಫೈಲ್ ಸಿಂಕ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆಯೇ?",
+          "answer": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಫೈಲ್ ರಫ್ತು ಸಮಯದಲ್ಲಿ ಈವೆಂಟ್‌ಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ನಂತರದ ನವೀಕರಣಗಳನ್ನು ಸ್ವೀಕರಿಸಲು ಚಂದಾದಾರಿಕೆ ಲಿಂಕ್ ಬಳಸಿ."
+        }
+      ]
+    },
+    "ml": {
+      "title": "നിങ്ങളുടെ Moodle കലണ്ടർ Google കലണ്ടറിലേക്കോ Outlook-ലേക്കോ എങ്ങനെ ചേർക്കാം",
+      "description": "ഒരു Moodle കലണ്ടർ ലിങ്ക് എക്‌സ്‌പോർട്ടുചെയ്യുക, കോഴ്‌സ് ഇവൻ്റുകളും തീയതി ശ്രേണിയും തിരഞ്ഞെടുത്ത് വെബിൽ Google കലണ്ടറിലോ Outlook-ലോ സബ്‌സ്‌ക്രൈബുചെയ്യുക.",
+      "intro": "ഒരു Moodle കലണ്ടർ സബ്‌സ്‌ക്രിപ്‌ഷൻ നിങ്ങൾ ഇതിനകം പരിശോധിച്ച കലണ്ടറിലെ കോഴ്‌സ് തീയതികൾ കാണാൻ നിങ്ങളെ അനുവദിക്കുന്നു. Moodle-ൽ നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഇവൻ്റ് തരങ്ങളും തീയതി ശ്രേണിയും എന്താണ് ദൃശ്യമാകുന്നത് എന്ന് നിർണ്ണയിക്കുന്നത്.",
+      "answer": "Moodle-ൽ, കലണ്ടർ തുറന്ന് കയറ്റുമതി കലണ്ടർ തിരഞ്ഞെടുക്കുക. നിങ്ങൾക്ക് ആവശ്യമുള്ള ഇവൻ്റുകളും തീയതികളും തിരഞ്ഞെടുക്കുക, തുടർന്ന് URL വിലാസം നേടുക തിരഞ്ഞെടുക്കുക. Google കലണ്ടറിലെ URL-ൽ നിന്ന് ആ ലിങ്ക് ചേർക്കുക അല്ലെങ്കിൽ Outlook-ലെ വെബിൽ നിന്ന് സബ്‌സ്‌ക്രൈബ് ചെയ്യുക.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "നിങ്ങളുടെ Moodle കലണ്ടർ ലിങ്ക് പകർത്തുക",
+          "paragraphs": [
+            "സൃഷ്ടിച്ച ലിങ്ക് സ്വകാര്യമായി സൂക്ഷിക്കുക. അതുള്ള ആർക്കും അതിൽ അടങ്ങിയിരിക്കുന്ന ഇവൻ്റുകൾ കാണാൻ കഴിഞ്ഞേക്കും."
+          ],
+          "steps": [
+            "നിങ്ങളുടെ സ്കൂളിൻ്റെ Moodle കലണ്ടർ ബ്രൗസറിൽ തുറന്ന് കയറ്റുമതി കലണ്ടറിനായി നോക്കുക.",
+            "കോഴ്‌സ് ഇവൻ്റുകൾ അല്ലെങ്കിൽ എല്ലാ ഇവൻ്റുകൾ തിരഞ്ഞെടുക്കുക, തുടർന്ന് ഒരു തീയതി ശ്രേണി തിരഞ്ഞെടുക്കുക. ഒരാഴ്‌ചത്തെ റേഞ്ച് ഈ കാലയളവിൽ പിന്നീട് ഡെഡ്‌ലൈനുകൾ കാണിക്കില്ല.",
+            "URL വിലാസം നേടുക തിരഞ്ഞെടുത്ത് കലണ്ടർ ലിങ്ക് പകർത്തുക."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google കലണ്ടറിലോ Outlook-ലോ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക",
+          "paragraphs": [
+            "ഒരു കമ്പ്യൂട്ടറിൽ, Google കലണ്ടർ തുറക്കുക. മറ്റ് കലണ്ടറുകൾക്ക് അടുത്തുള്ള പ്ലസ് തിരഞ്ഞെടുക്കുക, URL ൽ നിന്ന് തിരഞ്ഞെടുക്കുക, ലിങ്ക് ഒട്ടിച്ച് കലണ്ടർ ചേർക്കുക.",
+            "വെബിലെ Outlook-ൽ, കലണ്ടർ തുറക്കുക. കലണ്ടർ ചേർക്കുക തിരഞ്ഞെടുക്കുക, തുടർന്ന് വെബിൽ നിന്ന് സബ്‌സ്‌ക്രൈബ് ചെയ്യുക. ലിങ്ക് ഒട്ടിച്ച് സ്ഥിരീകരിക്കുക."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "നഷ്‌ടമായതോ കാലഹരണപ്പെട്ടതോ ആയ തീയതികൾ പരിശോധിക്കുക",
+          "paragraphs": [
+            "ഇവൻ്റ് Moodle-ൽ ദൃശ്യമാണെന്നും നിങ്ങൾ തിരഞ്ഞെടുത്ത ഇവൻ്റ് തരത്തിനും തീയതി ശ്രേണിക്കും അനുയോജ്യമാണോയെന്നും പരിശോധിക്കുക. കയറ്റുമതി ക്രമീകരണങ്ങൾ വളരെ ഇടുങ്ങിയതാണെങ്കിൽ, നിങ്ങൾക്കാവശ്യമായ ഓപ്ഷനുകൾ ഉപയോഗിച്ച് ഒരു പുതിയ ലിങ്ക് ഉണ്ടാക്കുക.",
+            "കലണ്ടർ സബ്‌സ്‌ക്രിപ്‌ഷനുകൾ പുതുക്കാൻ സമയമെടുത്തേക്കാം. ഒരു അസൈൻമെൻ്റ് ഉടൻ അവസാനിക്കുകയാണെങ്കിൽ, Moodle-ൽ അതിൻ്റെ കൃത്യമായ സമയപരിധി പരിശോധിക്കുക."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ഡൗൺലോഡ് ചെയ്‌ത .ics ഫയൽ സമന്വയത്തിൽ നിലനിൽക്കുമോ?",
+          "answer": "ഡൗൺലോഡ് ചെയ്‌ത ഫയലിൽ കയറ്റുമതി സമയത്തെ ഇവൻ്റുകൾ അടങ്ങിയിരിക്കുന്നു. പിന്നീടുള്ള അപ്ഡേറ്റുകൾ ലഭിക്കാൻ സബ്സ്ക്രിപ്ഷൻ ലിങ്ക് ഉപയോഗിക്കുക."
+        }
+      ]
+    },
+    "mr": {
+      "title": "तुमचे Moodle कॅलेंडर Google Calendar किंवा Outlook मध्ये कसे जोडावे",
+      "description": "Moodle कॅलेंडर लिंक एक्सपोर्ट करा, कोर्स इव्हेंट आणि तारीख श्रेणी निवडा आणि वेबवर Google Calendar किंवा Outlook मध्ये सदस्यता घ्या.",
+      "intro": "Moodle कॅलेंडर सबस्क्रिप्शन तुम्हाला तुम्ही आधीच तपासलेल्या कॅलेंडरमध्ये कोर्सच्या तारखा पाहू देते. तुम्ही Moodle मध्ये निवडलेला इव्हेंट प्रकार आणि तारीख श्रेणी काय दिसते ते ठरवते.",
+      "answer": "Moodle मध्ये, कॅलेंडर उघडा आणि एक्सपोर्ट कॅलेंडर निवडा. तुम्हाला आवश्यक असलेले कार्यक्रम आणि तारखा निवडा, त्यानंतर URL पत्ता मिळवा निवडा. Google Calendar मधील URL द्वारे ती लिंक जोडा किंवा Outlook मध्ये वेबवरून सदस्यता घ्या.",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "तुमची Moodle कॅलेंडर लिंक कॉपी करा",
+          "paragraphs": [
+            "व्युत्पन्न केलेली लिंक खाजगी ठेवा. ते असलेले कोणीही त्यात असलेले इव्हेंट पाहण्यास सक्षम असू शकतात."
+          ],
+          "steps": [
+            "तुमच्या शाळेचे Moodle कॅलेंडर ब्राउझरमध्ये उघडा आणि एक्सपोर्ट कॅलेंडर शोधा.",
+            "कोर्स इव्हेंट किंवा सर्व इव्हेंट निवडा, त्यानंतर तारीख श्रेणी निवडा. मुदतीनंतर एक आठवड्याची श्रेणी अंतिम मुदत दर्शवणार नाही.",
+            "URL पत्ता मिळवा निवडा आणि कॅलेंडर लिंक कॉपी करा."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Calendar किंवा Outlook मध्ये सदस्यता घ्या",
+          "paragraphs": [
+            "संगणकावर, Google Calendar उघडा. इतर कॅलेंडरच्या पुढील प्लस निवडा, URL मधून निवडा, लिंक पेस्ट करा आणि कॅलेंडर जोडा.",
+            "वेबवरील Outlook मध्ये, Calendar उघडा. कॅलेंडर जोडा निवडा, नंतर वेबवरून सदस्यता घ्या. लिंक पेस्ट करा आणि पुष्टी करा."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "गहाळ किंवा कालबाह्य तारखा तपासा",
+          "paragraphs": [
+            "इव्हेंट Moodle मध्ये दिसत आहे आणि तुम्ही निवडलेल्या इव्हेंट प्रकार आणि तारीख श्रेणीमध्ये बसत असल्याचे तपासा. निर्यात सेटिंग्ज खूप अरुंद असल्यास, तुम्हाला आवश्यक असलेल्या पर्यायांसह एक नवीन लिंक बनवा.",
+            "कॅलेंडर सदस्यत्वांना रिफ्रेश होण्यासाठी वेळ लागू शकतो. असाईनमेंट लवकरच देय असल्यास, Moodle मध्ये त्याची नेमकी अंतिम मुदत तपासा."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "डाउनलोड केलेली .ics फाइल सिंकमध्ये राहील का?",
+          "answer": "डाउनलोड केलेल्या फाइलमध्ये एक्सपोर्टच्या वेळी इव्हेंट असतात. नंतरचे अद्यतने प्राप्त करण्यासाठी सदस्यता दुवा वापरा."
+        }
+      ]
+    },
+    "or": {
+      "title": "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର୍ କିମ୍ବା Outlook ରେ ଆପଣଙ୍କର Moodle କ୍ୟାଲେଣ୍ଡରକୁ କିପରି ଯୋଡାଯାଏ |",
+      "description": "ଏକ Moodle କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ ରପ୍ତାନି କରନ୍ତୁ, ପାଠ୍ୟକ୍ରମ ଇଭେଣ୍ଟ ଏବଂ ତାରିଖ ପରିସର ବାଛନ୍ତୁ ଏବଂ ୱେବରେ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର କିମ୍ବା Outlook ରେ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ |",
+      "intro": "ଏକ Moodle କ୍ୟାଲେଣ୍ଡର ସବସ୍କ୍ରିପସନ୍ ଆପଣ ପୂର୍ବରୁ ଯାଞ୍ଚ କରିଥିବା କ୍ୟାଲେଣ୍ଡରରେ ପାଠ୍ୟ ତାରିଖ ଦେଖିବା ପାଇଁ ଦେଇଥାଏ | Moodle ରେ ଆପଣ ବାଛିଥିବା ଇଭେଣ୍ଟ ପ୍ରକାର ଏବଂ ତାରିଖ ପରିସର ଯାହା ଦେଖାଯାଏ ତାହା ନିର୍ଣ୍ଣୟ କରେ |",
+      "answer": "Moodle ରେ, କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ ଏବଂ ରପ୍ତାନି କ୍ୟାଲେଣ୍ଡର ବାଛନ୍ତୁ | ଆପଣ ଆବଶ୍ୟକ କରୁଥିବା ଇଭେଣ୍ଟ ଏବଂ ତାରିଖଗୁଡିକ ବାଛନ୍ତୁ, ତାପରେ URL ଠିକଣା ପ୍ରାପ୍ତ କରନ୍ତୁ ଚୟନ କରନ୍ତୁ | ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରର URL ରୁ ସେହି ଲିଙ୍କ୍ ଯୋଡନ୍ତୁ କିମ୍ବା Outlook ରେ ୱେବରୁ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ |",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "ଆପଣଙ୍କର Moodle କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ କପି କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଉତ୍ପାଦିତ ଲିଙ୍କକୁ ବ୍ୟକ୍ତିଗତ ରଖନ୍ତୁ | ଏହା ସହିତ ଯେକେହି ଏଥିରେ ଥିବା ଇଭେଣ୍ଟଗୁଡିକ ଦେଖିବାକୁ ସମର୍ଥ ହୋଇପାରନ୍ତି |"
+          ],
+          "steps": [
+            "ଏକ ବ୍ରାଉଜରରେ ଆପଣଙ୍କ ବିଦ୍ୟାଳୟର Moodle କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ ଏବଂ ରପ୍ତାନି କ୍ୟାଲେଣ୍ଡର ଖୋଜ |",
+            "ପାଠ୍ୟକ୍ରମ ଇଭେଣ୍ଟ କିମ୍ବା ସମସ୍ତ ଇଭେଣ୍ଟ ବାଛନ୍ତୁ, ତାପରେ ଏକ ତାରିଖ ସୀମା ବାଛନ୍ତୁ | ଏକ ସପ୍ତାହ ପରିସର ଅବଧି ପରେ ସମୟସୀମା ଦେଖାଇବ ନାହିଁ |",
+            "URL ଠିକଣା ବାଛନ୍ତୁ ଏବଂ କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ କପି କରନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର କିମ୍ବା Outlook ରେ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଏକ କମ୍ପ୍ୟୁଟରରେ, ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ | ଅନ୍ୟ କ୍ୟାଲେଣ୍ଡରଗୁଡ଼ିକର ପରବର୍ତ୍ତୀ ପ୍ଲସ୍ ଚୟନ କରନ୍ତୁ, URL ରୁ ବାଛନ୍ତୁ, ଲିଙ୍କ୍ ଲେପନ କରନ୍ତୁ ଏବଂ କ୍ୟାଲେଣ୍ଡର ଯୋଡନ୍ତୁ |",
+            "ୱେବରେ Outlook ରେ, କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ | କ୍ୟାଲେଣ୍ଡର ଯୋଡନ୍ତୁ ବାଛନ୍ତୁ, ତାପରେ ୱେବରୁ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ | ଲିଙ୍କ୍ ଲେପନ କରନ୍ତୁ ଏବଂ ନିଶ୍ଚିତ କରନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ନିଖୋଜ କିମ୍ବା ପୁରୁଣା ତାରିଖ ଯାଞ୍ଚ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଯାଞ୍ଚ କରନ୍ତୁ ଯେ ଇଭେଣ୍ଟ Moodle ରେ ଦେଖାଯାଏ ଏବଂ ଆପଣ ବାଛିଥିବା ଇଭେଣ୍ଟ ପ୍ରକାର ଏବଂ ତାରିଖ ସୀମା ସହିତ ଫିଟ୍ ହୁଏ | ଯଦି ରପ୍ତାନି ସେଟିଂସମୂହ ବହୁତ ସଂକୀର୍ଣ୍ଣ, ଆପଣ ଆବଶ୍ୟକ କରୁଥିବା ବିକଳ୍ପଗୁଡ଼ିକ ସହିତ ଏକ ନୂତନ ଲିଙ୍କ୍ କରନ୍ତୁ |",
+            "କ୍ୟାଲେଣ୍ଡର ସଦସ୍ୟତା ସତେଜ କରିବାକୁ ସମୟ ନେଇପାରେ | ଯଦି ଏକ ଆସାଇନମେଣ୍ଟ ଶୀଘ୍ର ହେବାର ଅଛି, Moodle ରେ ଏହାର ସଠିକ୍ ସମୟସୀମା ଯାଞ୍ଚ କରନ୍ତୁ |"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ଏକ ଡାଉନଲୋଡ୍ ହୋଇଥିବା .ics ଫାଇଲ୍ ସିଙ୍କରେ ରହିବ କି?",
+          "answer": "ଏକ ଡାଉନଲୋଡ୍ ହୋଇଥିବା ଫାଇଲ୍ ରପ୍ତାନି ସମୟରେ ଇଭେଣ୍ଟଗୁଡିକ ଧାରଣ କରେ | ପରବର୍ତ୍ତୀ ଅଦ୍ୟତନଗୁଡିକ ଗ୍ରହଣ କରିବାକୁ ସଦସ୍ୟତା ଲିଙ୍କ ବ୍ୟବହାର କରନ୍ତୁ |"
+        }
+      ]
+    },
+    "pa": {
+      "title": "ਆਪਣੇ Moodle ਕੈਲੰਡਰ ਨੂੰ Google ਕੈਲੰਡਰ ਜਾਂ Outlook ਵਿੱਚ ਕਿਵੇਂ ਸ਼ਾਮਲ ਕਰੀਏ",
+      "description": "ਇੱਕ Moodle ਕੈਲੰਡਰ ਲਿੰਕ ਨਿਰਯਾਤ ਕਰੋ, ਕੋਰਸ ਇਵੈਂਟਸ ਅਤੇ ਮਿਤੀ ਰੇਂਜ ਚੁਣੋ, ਅਤੇ ਵੈੱਬ 'ਤੇ Google ਕੈਲੰਡਰ ਜਾਂ Outlook ਵਿੱਚ ਗਾਹਕ ਬਣੋ।",
+      "intro": "ਇੱਕ Moodle ਕੈਲੰਡਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਤੁਹਾਨੂੰ ਉਸ ਕੈਲੰਡਰ ਵਿੱਚ ਕੋਰਸ ਮਿਤੀਆਂ ਦੇਖਣ ਦਿੰਦਾ ਹੈ ਜਿਸਦੀ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਜਾਂਚ ਕਰਦੇ ਹੋ। ਤੁਹਾਡੇ ਦੁਆਰਾ Moodle ਵਿੱਚ ਚੁਣੀਆਂ ਗਈਆਂ ਇਵੈਂਟ ਕਿਸਮਾਂ ਅਤੇ ਮਿਤੀ ਰੇਂਜ ਇਹ ਨਿਰਧਾਰਤ ਕਰਦੀਆਂ ਹਨ ਕਿ ਕੀ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।",
+      "answer": "Moodle ਵਿੱਚ, ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ ਅਤੇ ਨਿਰਯਾਤ ਕੈਲੰਡਰ ਚੁਣੋ। ਤੁਹਾਨੂੰ ਲੋੜੀਂਦੇ ਇਵੈਂਟਾਂ ਅਤੇ ਤਾਰੀਖਾਂ ਨੂੰ ਚੁਣੋ, ਫਿਰ URL ਪਤਾ ਪ੍ਰਾਪਤ ਕਰੋ ਨੂੰ ਚੁਣੋ। Google ਕੈਲੰਡਰ ਵਿੱਚ URL ਤੋਂ ਉਸ ਲਿੰਕ ਨੂੰ ਸ਼ਾਮਲ ਕਰੋ ਜਾਂ Outlook ਵਿੱਚ ਵੈੱਬ ਤੋਂ ਗਾਹਕ ਬਣੋ।",
+      "sections": [
+        {
+          "id": "export",
+          "heading": "ਆਪਣੇ Moodle ਕੈਲੰਡਰ ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ",
+          "paragraphs": [
+            "ਤਿਆਰ ਕੀਤੇ ਲਿੰਕ ਨੂੰ ਨਿੱਜੀ ਰੱਖੋ। ਇਸ ਦੇ ਨਾਲ ਕੋਈ ਵੀ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਇਵੈਂਟਾਂ ਨੂੰ ਦੇਖਣ ਦੇ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ।"
+          ],
+          "steps": [
+            "ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਆਪਣੇ ਸਕੂਲ ਦਾ Moodle ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ ਅਤੇ ਨਿਰਯਾਤ ਕੈਲੰਡਰ ਦੇਖੋ।",
+            "ਕੋਰਸ ਇਵੈਂਟਸ ਜਾਂ ਸਾਰੇ ਇਵੈਂਟਸ ਚੁਣੋ, ਫਿਰ ਇੱਕ ਮਿਤੀ ਰੇਂਜ ਚੁਣੋ। ਇੱਕ-ਹਫ਼ਤੇ ਦੀ ਰੇਂਜ ਮਿਆਦ ਵਿੱਚ ਬਾਅਦ ਵਿੱਚ ਡੈੱਡਲਾਈਨ ਨਹੀਂ ਦਿਖਾਏਗੀ।",
+            "URL ਐਡਰੈੱਸ ਪ੍ਰਾਪਤ ਕਰੋ ਚੁਣੋ ਅਤੇ ਕੈਲੰਡਰ ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ।"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google ਕੈਲੰਡਰ ਜਾਂ Outlook ਵਿੱਚ ਗਾਹਕ ਬਣੋ",
+          "paragraphs": [
+            "ਕੰਪਿਊਟਰ 'ਤੇ, Google ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ। ਹੋਰ ਕੈਲੰਡਰਾਂ ਦੇ ਅੱਗੇ ਪਲੱਸ ਚੁਣੋ, URL ਤੋਂ ਚੁਣੋ, ਲਿੰਕ ਪੇਸਟ ਕਰੋ ਅਤੇ ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ।",
+            "ਵੈੱਬ 'ਤੇ Outlook ਵਿੱਚ, ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ। ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ ਚੁਣੋ, ਫਿਰ ਵੈੱਬ ਤੋਂ ਗਾਹਕ ਬਣੋ। ਲਿੰਕ ਪੇਸਟ ਕਰੋ ਅਤੇ ਪੁਸ਼ਟੀ ਕਰੋ।"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ਗੁੰਮ ਜਾਂ ਪੁਰਾਣੀਆਂ ਤਾਰੀਖਾਂ ਦੀ ਜਾਂਚ ਕਰੋ",
+          "paragraphs": [
+            "ਜਾਂਚ ਕਰੋ ਕਿ ਇਵੈਂਟ Moodle ਵਿੱਚ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਦੁਆਰਾ ਚੁਣੀ ਗਈ ਇਵੈਂਟ ਕਿਸਮ ਅਤੇ ਮਿਤੀ ਰੇਂਜ ਵਿੱਚ ਫਿੱਟ ਬੈਠਦਾ ਹੈ। ਜੇਕਰ ਨਿਰਯਾਤ ਸੈਟਿੰਗਾਂ ਬਹੁਤ ਤੰਗ ਹਨ, ਤਾਂ ਤੁਹਾਨੂੰ ਲੋੜੀਂਦੇ ਵਿਕਲਪਾਂ ਨਾਲ ਇੱਕ ਨਵਾਂ ਲਿੰਕ ਬਣਾਓ।",
+            "ਕੈਲੰਡਰ ਗਾਹਕੀਆਂ ਨੂੰ ਤਾਜ਼ਾ ਕਰਨ ਵਿੱਚ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ। ਜੇਕਰ ਕੋਈ ਅਸਾਈਨਮੈਂਟ ਜਲਦੀ ਹੀ ਬਾਕੀ ਹੈ, ਤਾਂ Moodle ਵਿੱਚ ਇਸਦੀ ਸਹੀ ਸਮਾਂ-ਸੀਮਾ ਦੀ ਜਾਂਚ ਕਰੋ।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ਕੀ ਡਾਊਨਲੋਡ ਕੀਤੀ .ics ਫਾਈਲ ਸਮਕਾਲੀ ਰਹੇਗੀ?",
+          "answer": "ਇੱਕ ਡਾਊਨਲੋਡ ਕੀਤੀ ਫਾਈਲ ਵਿੱਚ ਨਿਰਯਾਤ ਦੇ ਸਮੇਂ ਦੀਆਂ ਘਟਨਾਵਾਂ ਸ਼ਾਮਲ ਹੁੰਦੀਆਂ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਅੱਪਡੇਟ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਗਾਹਕੀ ਲਿੰਕ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      ]
+    }
+  }
+}
