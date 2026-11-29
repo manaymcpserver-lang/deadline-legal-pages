@@ -114,6 +114,13 @@ test("all language homepages preserve sections, videos, downloads and localized 
       assert.ok(body.includes(`href="${pathFor(target)}"`), `${locale}: missing language link ${target}`);
     }
     const graph = jsonLd(html).flatMap((data) => data["@graph"] ?? [data]);
+    const software = graph.find((data) => data["@type"] === "SoftwareApplication");
+    const gallery = body.match(/id="app-screen-rail"([\s\S]*?)<\/section>/)?.[1];
+    assert.ok(gallery, `${locale}: localized app gallery is present`);
+    const galleryImages = [...gallery.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)]
+      .map(([, src]) => new URL(src, "https://nonlate.app/").href);
+    assert.equal(galleryImages.length, 6, locale);
+    assert.deepEqual(software?.screenshot, galleryImages, `${locale}: app schema matches the visible gallery`);
     const faq = graph.find((data) => data["@type"] === "FAQPage");
     assert.equal(faq?.mainEntity?.length, 10, `${locale}: all ten Q&A entries required`);
     const visibleText = body.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"');

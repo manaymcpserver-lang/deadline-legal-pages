@@ -226,7 +226,7 @@ function getMotionPreference() {
 // browser preference is known, including when opening a film section directly.
 const getServerMotionPreference = () => true;
 export default function Home() {
-    const { t, locale, localHref } = useWebsiteLocale();
+    const { t, locale, localHref, screenshot } = useWebsiteLocale();
     const reducedMotion = useSyncExternalStore(subscribeMotionPreference, getMotionPreference, getServerMotionPreference);
     const [interceptOpen, setInterceptOpen] = useState(false);
     // The server cannot read sessionStorage. Restore a saved demo break only
@@ -347,7 +347,7 @@ export default function Home() {
                 image: "https://nonlate.app/assets/brand/icon-512.png",
                 downloadUrl: [appStoreUrl, playStoreUrl],
                 installUrl: [appStoreUrl, playStoreUrl],
-                screenshot: screenGallery.map((screen) => `https://nonlate.app${screen.src}`),
+                screenshot: screenGallery.map((screen) => `https://nonlate.app${screenshot(screen.src).src}`),
                 featureList: [
                     "Manual tasks and connected-source deadlines",
                     "Deadline-aware blocking of selected distractions",
