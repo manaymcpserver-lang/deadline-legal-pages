@@ -1,0 +1,1905 @@
+{
+  "slug": "add-schoology-calendar-to-google-calendar-apple",
+  "published": "2026-11-30",
+  "related": [
+    "add-blackboard-calendar-to-apple-google-calendar",
+    "add-canvas-to-google-calendar",
+    "how-to-keep-track-of-college-assignments"
+  ],
+  "sources": [
+    {
+      "label": "PowerSchool Help: share your Schoology calendar",
+      "url": "https://uc.powerschool-docs.com/en/schoology/latest/personal-account-parents-settings"
+    },
+    {
+      "label": "Google Calendar Help: add a calendar from a URL",
+      "url": "https://support.google.com/calendar/answer/37100?hl=en"
+    },
+    {
+      "label": "Apple Support: add calendar subscriptions in iCloud",
+      "url": "https://support.apple.com/en-us/102301"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "How to add your Schoology calendar to Google Calendar or Apple Calendar",
+      "description": "Enable calendar sharing in Schoology, copy the iCal link, and subscribe in Google Calendar or Apple Calendar. Learn what to check if dates are missing.",
+      "intro": "A calendar subscription lets you see Schoology course dates and events in the calendar you already check. Start by turning on calendar sharing in the Schoology account that shows those events.",
+      "answer": "In Schoology, open Settings from the menu by your name. Find Share Your Schoology Calendar, select Enable, and copy the iCal link. Add that link using From URL in Google Calendar or Add Subscription Calendar on iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Get the Schoology iCal link",
+          "paragraphs": [
+            "Schoology requires at least one calendar entry before sharing works. Keep the iCal link private."
+          ],
+          "steps": [
+            "Sign in to Schoology in a browser. Open the menu next to your name and choose Settings.",
+            "Find Share Your Schoology Calendar and select Enable. Copy the iCal link that appears."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subscribe in Google Calendar or Apple Calendar",
+          "paragraphs": [
+            "On a computer, open Google Calendar. Select the plus next to Other calendars, choose From URL, paste the link, and add the calendar.",
+            "On iPhone, open Calendar and tap Calendars. Choose Add Calendar, then Add Subscription Calendar. Paste the link and follow the prompts. Choose iCloud if you want the subscription on devices using the same Apple Account."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Check missing entries",
+          "paragraphs": [
+            "Check the event in Schoology first. Then make sure the subscription is visible in the correct Google or Apple account. If the event changed recently, check Schoology directly for the latest due time."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will changes in my personal calendar update Schoology?",
+          "answer": "The subscription displays dates from Schoology. Check the assignment in Schoology for the official deadline and submission status."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo agregar el calendario de Schoology a Google Calendar o al Calendario de Apple",
+      "description": "Habilite el uso compartido del calendario en Schoology, copie el enlace de iCal y suscríbase en Google Calendar o Apple Calendar. Aprenda qué verificar si faltan fechas.",
+      "intro": "Una suscripción al calendario le permite ver las fechas y eventos de los cursos Schoology en el calendario que ya consulta. Comience activando el uso compartido del calendario en la cuenta Schoology que muestra esos eventos.",
+      "answer": "En Schoology, abra Configuración en el menú junto a su nombre. Busque Compartir su calendario Schoology, seleccione Habilitar y copie el enlace de iCal. Agregue ese enlace usando Desde URL en Google Calendar o Agregar calendario de suscripción en iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Obtenga el enlace iCal Schoology",
+          "paragraphs": [
+            "Schoology requiere al menos una entrada en el calendario antes de que funcione el uso compartido. Mantenga privado el enlace de iCal."
+          ],
+          "steps": [
+            "Inicie sesión en Schoology en un navegador. Abra el menú junto a su nombre y elija Configuración.",
+            "Busque Compartir su calendario Schoology y seleccione Activar. Copie el enlace de iCal que aparece."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Añadir la suscripción en Google Calendar o en el Calendario de Apple",
+          "paragraphs": [
+            "En una computadora, abra Google Calendar. Seleccione el signo más junto a Otros calendarios, elija Desde URL, pegue el enlace y agregue el calendario.",
+            "En iPhone, abre Calendario y toca Calendarios. Elija Agregar calendario y luego Agregar calendario de suscripción. Pega el enlace y sigue las instrucciones. Elija iCloud si desea la suscripción en dispositivos que utilizan la misma cuenta de Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Comprobar entradas faltantes",
+          "paragraphs": [
+            "Primero consulte el evento en Schoology. Luego, asegúrese de que la suscripción esté visible en la cuenta correcta de Google o Apple. Si el evento cambió recientemente, verifique Schoology directamente para conocer la última hora de vencimiento."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Los cambios en mi calendario personal actualizarán Schoology?",
+          "answer": "La suscripción muestra fechas de Schoology. Consulte la tarea en Schoology para conocer la fecha límite oficial y el estado de envío."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Comment ajouter le calendrier Schoology à Google Agenda ou à Calendrier d’Apple",
+      "description": "Activez le partage de calendrier dans Schoology, copiez le lien iCal et abonnez-vous dans Google Calendar ou Apple Calendar. Découvrez ce qu'il faut vérifier si des dates sont manquantes.",
+      "intro": "Un abonnement au calendrier vous permet de voir les dates et événements des cours Schoology dans le calendrier que vous consultez déjà. Commencez par activer le partage de calendrier dans le compte Schoology qui affiche ces événements.",
+      "answer": "Dans Schoology, ouvrez Paramètres dans le menu portant votre nom. Recherchez Partager votre calendrier Schoology, sélectionnez Activer et copiez le lien iCal. Ajoutez ce lien en utilisant À partir de l'URL dans Google Agenda ou Ajouter un calendrier d'abonnement sur iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Obtenez le lien iCal Schoology",
+          "paragraphs": [
+            "Schoology nécessite au moins une entrée de calendrier avant de partager des œuvres. Gardez le lien iCal privé."
+          ],
+          "steps": [
+            "Connectez-vous à Schoology dans un navigateur. Ouvrez le menu à côté de votre nom et choisissez Paramètres.",
+            "Recherchez Partager votre calendrier Schoology et sélectionnez Activer. Copiez le lien iCal qui apparaît."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Ajouter un abonnement dans Google Agenda ou Calendrier d’Apple",
+          "paragraphs": [
+            "Sur un ordinateur, ouvrez Google Agenda. Sélectionnez le plus à côté de Autres calendriers, choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
+            "Sur iPhone, ouvrez Calendrier et appuyez sur Calendriers. Choisissez Ajouter un calendrier, puis Ajouter un calendrier d'abonnement. Collez le lien et suivez les instructions. Choisissez iCloud si vous souhaitez l'abonnement sur les appareils utilisant le même compte Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Vérifier les entrées manquantes",
+          "paragraphs": [
+            "Vérifiez d'abord l'événement dans Schoology. Assurez-vous ensuite que l'abonnement est visible dans le bon compte Google ou Apple. Si l'événement a changé récemment, vérifiez directement Schoology pour connaître la dernière heure d'échéance."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Les modifications apportées à mon calendrier personnel mettront-elles à jour Schoology ?",
+          "answer": "L'abonnement affiche les dates de Schoology. Vérifiez le devoir dans Schoology pour connaître la date limite officielle et le statut de soumission."
+        }
+      ]
+    },
+    "hi": {
+      "title": "अपने Schoology कैलेंडर को Google कैलेंडर या Apple कैलेंडर में कैसे जोड़ें",
+      "description": "Schoology में कैलेंडर साझाकरण सक्षम करें, iCal लिंक कॉपी करें, और Google कैलेंडर या Apple कैलेंडर में सदस्यता लें। जानें कि अगर तारीखें गायब हैं तो क्या जांचें।",
+      "intro": "एक कैलेंडर सदस्यता आपको पहले से जांचे गए कैलेंडर में Schoology पाठ्यक्रम की तारीखें और घटनाएं देखने की सुविधा देती है। Schoology खाते में कैलेंडर साझाकरण चालू करके प्रारंभ करें जो उन घटनाओं को दिखाता है।",
+      "answer": "Schoology में, अपने नाम से मेनू से सेटिंग्स खोलें। अपना Schoology कैलेंडर साझा करें ढूंढें, सक्षम करें चुनें और iCal लिंक को कॉपी करें। Google कैलेंडर में URL से या iPhone पर सदस्यता कैलेंडर जोड़ें का उपयोग करके उस लिंक को जोड़ें।",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal लिंक प्राप्त करें",
+          "paragraphs": [
+            "Schoology को कार्यों को साझा करने से पहले कम से कम एक कैलेंडर प्रविष्टि की आवश्यकता होती है। iCal लिंक को निजी रखें."
+          ],
+          "steps": [
+            "ब्राउज़र में Schoology में साइन इन करें। अपने नाम के आगे मेनू खोलें और सेटिंग्स चुनें।",
+            "अपना Schoology कैलेंडर साझा करें ढूंढें और सक्षम करें चुनें। दिखाई देने वाले iCal लिंक को कॉपी करें।"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google कैलेंडर या Apple कैलेंडर में सदस्यता लें",
+          "paragraphs": [
+            "कंप्यूटर पर Google कैलेंडर खोलें. अन्य कैलेंडर के आगे प्लस का चयन करें, URL से चुनें, लिंक पेस्ट करें और कैलेंडर जोड़ें।",
+            "iPhone पर, कैलेंडर खोलें और कैलेंडर टैप करें। कैलेंडर जोड़ें चुनें, फिर सदस्यता कैलेंडर जोड़ें चुनें। लिंक चिपकाएँ और संकेतों का पालन करें। यदि आप समान Apple खाते का उपयोग करने वाले उपकरणों पर सदस्यता चाहते हैं तो iCloud चुनें।"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "गुम प्रविष्टियों की जाँच करें",
+          "paragraphs": [
+            "पहले Schoology में इवेंट देखें। फिर सुनिश्चित करें कि सदस्यता सही Google या Apple खाते में दिखाई दे रही है। यदि घटना हाल ही में बदली है, तो नवीनतम नियत समय के लिए सीधे Schoology की जाँच करें।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "क्या मेरे व्यक्तिगत कैलेंडर में बदलाव से Schoology अपडेट हो जाएगा?",
+          "answer": "सदस्यता Schoology की तारीखें प्रदर्शित करती है। आधिकारिक समय सीमा और जमा करने की स्थिति के लिए Schoology में असाइनमेंट की जाँच करें।"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيفية إضافة تقويم Schoology إلى تقويم Google أو تقويم Apple",
+      "description": "قم بتمكين مشاركة التقويم في Schoology، وانسخ رابط iCal، واشترك في تقويم Google أو تقويم Apple. تعرف على ما يجب التحقق منه إذا كانت التواريخ مفقودة.",
+      "intro": "يتيح لك الاشتراك في التقويم رؤية تواريخ وأحداث دورة Schoology في التقويم الذي قمت بمراجعته بالفعل. ابدأ بتشغيل مشاركة التقويم في حساب Schoology الذي يعرض تلك الأحداث.",
+      "answer": "في Schoology، افتح الإعدادات من القائمة حسب اسمك. ابحث عن مشاركة تقويم Schoology الخاص بك، وحدد تمكين، وانسخ رابط iCal. أضف هذا الرابط باستخدام من URL في تقويم Google أو أضف تقويم الاشتراك على iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "احصل على رابط Schoology iCal",
+          "paragraphs": [
+            "يتطلب Schoology إدخال تقويم واحد على الأقل قبل أعمال المشاركة. حافظ على خصوصية رابط iCal."
+          ],
+          "steps": [
+            "قم بتسجيل الدخول إلى Schoology في المتصفح. افتح القائمة الموجودة بجانب اسمك واختر الإعدادات.",
+            "ابحث عن مشاركة تقويم Schoology الخاص بك وحدد تمكين. انسخ رابط iCal الذي يظهر."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "اشترك في تقويم Google أو تقويم Apple",
+          "paragraphs": [
+            "على جهاز الكمبيوتر، افتح تقويم Google. حدد علامة الجمع الموجودة بجوار تقاويم أخرى، واختر من URL، والصق الرابط، وأضف التقويم.",
+            "على iPhone، افتح التقويم واضغط على التقويمات. اختر \"إضافة تقويم\"، ثم \"إضافة تقويم الاشتراك\". الصق الرابط واتبع المطالبات. اختر iCloud إذا كنت تريد الاشتراك على الأجهزة التي تستخدم نفس حساب Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "التحقق من الإدخالات المفقودة",
+          "paragraphs": [
+            "تحقق من الحدث في Schoology أولاً. ثم تأكد من أن الاشتراك مرئي في حساب Google أو Apple الصحيح. إذا تغير الحدث مؤخرًا، فراجع Schoology مباشرةً لمعرفة آخر موعد للاستحقاق."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "هل سيتم تحديث التغييرات في التقويم الشخصي الخاص بي Schoology؟",
+          "answer": "يعرض الاشتراك التواريخ من Schoology. تحقق من المهمة في Schoology لمعرفة الموعد النهائي الرسمي وحالة التقديم."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何将您的 Schoology 日历添加到 Google 日历或 Apple 日历",
+      "description": "在 Schoology 中启用日历共享，复制 iCal 链接，并在 Google 日历或 Apple 日历中订阅。了解如何检查日期是否缺失。",
+      "intro": "日历订阅可让您在已查看的日历中查看 Schoology 课程日期和活动。首先在显示这些事件的 Schoology 帐户中打开日历共享。",
+      "answer": "在 Schoology 中，打开姓名旁边的菜单，进入“设置”。找到共享 Schoology 日历的选项，选择“启用”，然后复制 iCal 链接。在 Google 日历中选择“通过网址添加”，或在 iPhone 上选择“添加订阅日历”，再粘贴链接。",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "获取 Schoology iCal 链接",
+          "paragraphs": [
+            "Schoology 需要至少一项日历条目才能共享作品。将 iCal 链接保密。"
+          ],
+          "steps": [
+            "在浏览器中登录Schoology。打开您姓名旁边的菜单并选择“设置”。",
+            "查找共享您的 Schoology 日历并选择启用。复制出现的 iCal 链接。"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "在 Google 日历或 Apple 日历中订阅",
+          "paragraphs": [
+            "在电脑上打开 Google 日历。点击“其他日历”旁边的加号，选择“通过网址添加”，粘贴链接并添加日历。",
+            "在 iPhone 上，打开日历并点击日历。选择“添加日历”，然后选择“添加订阅日历”。粘贴链接并按照提示操作。如果您希望在使用同一 Apple 帐户的设备上进行订阅，请选择 iCloud。"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "检查缺失的条目",
+          "paragraphs": [
+            "先在Schoology查看活动。然后确保订阅在正确的 Google 或 Apple 帐户中可见。如果最近活动发生变化，请直接查看 Schoology 以了解最晚的截止时间。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "我的个人日历中的更改会更新 Schoology 吗？",
+          "answer": "订阅显示 Schoology 的日期。在 Schoology 中查看作业，了解正式截止日期和提交状态。"
+        }
+      ]
+    },
+    "pt-BR": {
+      "title": "Como adicionar o calendário do Schoology ao Google Agenda ou ao Calendário da Apple",
+      "description": "Habilite o compartilhamento de calendário em Schoology, copie o link do iCal e assine no Google Calendar ou Apple Calendar. Saiba o que verificar se faltam datas.",
+      "intro": "Uma assinatura de calendário permite que você veja as datas e eventos dos cursos Schoology no calendário que você já verifica. Comece ativando o compartilhamento de calendário na conta Schoology que mostra esses eventos.",
+      "answer": "Em Schoology, abra Configurações no menu ao lado do seu nome. Encontre Compartilhe seu calendário Schoology, selecione Ativar e copie o link do iCal. Adicione esse link usando Do URL no Google Agenda ou Adicionar calendário de assinatura no iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Obtenha o link Schoology iCal",
+          "paragraphs": [
+            "Schoology requer pelo menos uma entrada no calendário antes de compartilhar trabalhos. Mantenha o link do iCal privado."
+          ],
+          "steps": [
+            "Faça login no Schoology em um navegador. Abra o menu ao lado do seu nome e escolha Configurações.",
+            "Encontre Compartilhe seu calendário Schoology e selecione Ativar. Copie o link do iCal que aparece."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Adicionar a assinatura ao Google Agenda ou ao Calendário da Apple",
+          "paragraphs": [
+            "Em um computador, abra o Google Agenda. Selecione o sinal de adição ao lado de Outros calendários, escolha Do URL, cole o link e adicione o calendário.",
+            "No iPhone, abra o Calendário e toque em Calendários. Escolha Adicionar calendário e, em seguida, Adicionar calendário de assinatura. Cole o link e siga as instruções. Escolha iCloud se desejar a assinatura em dispositivos que usam a mesma conta Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Verifique entradas ausentes",
+          "paragraphs": [
+            "Verifique primeiro o evento em Schoology. Em seguida, certifique-se de que a assinatura esteja visível na conta correta do Google ou Apple. Se o evento mudou recentemente, verifique Schoology diretamente para saber o último horário de vencimento."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "As alterações em meu calendário pessoal atualizarão o Schoology?",
+          "answer": "A assinatura exibe datas de Schoology. Verifique a tarefa em Schoology para saber o prazo oficial e o status do envio."
+        }
+      ]
+    },
+    "pt-PT": {
+      "title": "Como adicionar o seu calendário Schoology ao Google Calendar ou Apple Calendar",
+      "description": "Active a partilha de calendário em Schoology, copie o link iCal e subscreva no Google Calendar ou Apple Calendar. Saiba o que verificar se faltam datas.",
+      "intro": "Uma subscrição de calendário permite-lhe ver as datas e os eventos dos cursos Schoology no calendário que já verifica. Comece por ativar a partilha de calendário na conta Schoology que mostra estes eventos.",
+      "answer": "Em Schoology, abra as Definições no menu junto ao seu nome. Encontre Partilhe o seu calendário Schoology, selecione Ativar e copie o link iCal. Adicione esse link utilizando Do URL no Google Calendar ou Adicionar calendário de subscrição no iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Obtenha o link Schoology iCal",
+          "paragraphs": [
+            "Schoology requer pelo menos uma entrada no calendário antes de partilhar trabalhos. Mantenha o link do iCal privado."
+          ],
+          "steps": [
+            "Faça login no Schoology num navegador. Abra o menu ao lado do seu nome e escolha Definições.",
+            "Encontre Partilhe o seu calendário Schoology e selecione Ativar. Copie o link do iCal que aparece."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subscreva no Google Calendar ou Apple Calendar",
+          "paragraphs": [
+            "Num computador, abra o Google Agenda. Selecione o sinal de adição ao lado de Outros calendários, escolha A partir do URL, cole a ligação e adicione o calendário.",
+            "No iPhone, abra o Calendário e toque em Calendários. Escolha Adicionar calendário e, em seguida, Adicionar calendário de subscrição. Cole o link e siga as instruções. Escolha iCloud se pretender a subscrição em dispositivos que utilizem a mesma conta Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Verifique as entradas em falta",
+          "paragraphs": [
+            "Verifique primeiro o evento em Schoology. Em seguida, certifique-se de que a subscrição está visível na conta correta da Google ou da Apple. Se o evento mudou recentemente, verifique Schoology diretamente para saber o último horário de vencimento."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "As alterações ao meu calendário pessoal atualizarão o Schoology?",
+          "answer": "A subscrição exibe datas de Schoology. Verifique a tarefa em Schoology para saber o prazo oficial e o estado do envio."
+        }
+      ]
+    },
+    "de": {
+      "title": "So fügen Sie Ihren Schoology-Kalender zu Google Kalender oder Apple Kalender hinzu",
+      "description": "Aktivieren Sie die Kalenderfreigabe in Schoology, kopieren Sie den iCal-Link und abonnieren Sie ihn in Google Kalender oder Apple Kalender. Erfahren Sie, was Sie überprüfen können, wenn Daten fehlen.",
+      "intro": "Mit einem Kalenderabonnement können Sie Kurstermine und Veranstaltungen von Schoology in dem Kalender sehen, den Sie bereits überprüfen. Aktivieren Sie zunächst die Kalenderfreigabe im Schoology-Konto, in dem diese Ereignisse angezeigt werden.",
+      "answer": "Öffnen Sie in Schoology die Einstellungen im Menü neben Ihrem Namen. Suchen Sie nach „Ihren Schoology-Kalender teilen“, wählen Sie „Aktivieren“ und kopieren Sie den iCal-Link. Fügen Sie diesen Link über „Von URL“ in Google Kalender oder „Abonnementkalender hinzufügen“ auf dem iPhone hinzu.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Holen Sie sich den Schoology iCal-Link",
+          "paragraphs": [
+            "Schoology erfordert mindestens einen Kalendereintrag, bevor Werke geteilt werden können. Halten Sie den iCal-Link privat."
+          ],
+          "steps": [
+            "Melden Sie sich in einem Browser bei Schoology an. Öffnen Sie das Menü neben Ihrem Namen und wählen Sie Einstellungen.",
+            "Suchen Sie nach „Ihren Schoology-Kalender freigeben“ und wählen Sie „Aktivieren“. Kopieren Sie den angezeigten iCal-Link."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonnieren Sie in Google Kalender oder Apple Kalender",
+          "paragraphs": [
+            "Öffnen Sie auf einem Computer Google Kalender. Wählen Sie das Pluszeichen neben „Andere Kalender“, wählen Sie „Von URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
+            "Öffnen Sie auf dem iPhone den Kalender und tippen Sie auf „Kalender“. Wählen Sie „Kalender hinzufügen“ und dann „Abonnementkalender hinzufügen“. Fügen Sie den Link ein und befolgen Sie die Anweisungen. Wählen Sie iCloud, wenn Sie das Abonnement auf Geräten mit demselben Apple-Konto wünschen."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Überprüfen Sie fehlende Einträge",
+          "paragraphs": [
+            "Überprüfen Sie zuerst die Veranstaltung in Schoology. Stellen Sie dann sicher, dass das Abonnement im richtigen Google- oder Apple-Konto sichtbar ist. Wenn sich das Ereignis kürzlich geändert hat, überprüfen Sie direkt bei Schoology den spätesten Fälligkeitszeitpunkt."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Werden Änderungen in meinem persönlichen Kalender Schoology aktualisieren?",
+          "answer": "Das Abonnement zeigt Termine von Schoology an. Überprüfen Sie die Aufgabe in Schoology auf die offizielle Frist und den Einreichungsstatus."
+        }
+      ]
+    },
+    "ja": {
+      "title": "Schoology カレンダーを Google カレンダーまたは Apple カレンダーに追加する方法",
+      "description": "Schoology でカレンダーの共有を有効にし、iCal リンクをコピーして、Google カレンダーまたは Apple カレンダーで購読します。日付が欠落している場合に確認する方法について説明します。",
+      "intro": "カレンダーを購読すると、すでにチェックしたカレンダーで Schoology コースの日付とイベントを確認できます。まず、これらのイベントを表示する Schoology アカウントでカレンダーの共有をオンにします。",
+      "answer": "Schoology で、自分の名前のメニューから [設定] を開きます。 「Schoology カレンダーを共有」を見つけて「有効にする」を選択し、iCal リンクをコピーします。 Google カレンダーで [URL から] を使用するか、iPhone で [サブスクリプション カレンダーを追加] を使用してリンクを追加します。",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal リンクを取得する",
+          "paragraphs": [
+            "Schoology でカレンダーを共有するには、予定が少なくとも1件必要です。iCal リンクは他の人と共有しないでください。"
+          ],
+          "steps": [
+            "ブラウザで Schoology にサインインします。自分の名前の横にあるメニューを開き、[設定] を選択します。",
+            "[Schoology カレンダーの共有] を見つけて、[有効にする] を選択します。表示される iCal リンクをコピーします。"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google カレンダーまたは Apple カレンダーで購読する",
+          "paragraphs": [
+            "パソコンでGoogleカレンダーを開きます。 [その他のカレンダー] の横にあるプラスを選択し、[URL から] を選択してリンクを貼り付け、カレンダーを追加します。",
+            "iPhone で、カレンダーを開き、「カレンダー」をタップします。 [カレンダーの追加]、[サブスクリプション カレンダーの追加] の順に選択します。リンクを貼り付け、プロンプトに従います。同じ Apple アカウントを使用してデバイスでサブスクリプションを取得する場合は、iCloud を選択します。"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "不足しているエントリを確認する",
+          "paragraphs": [
+            "まず Schoology でイベントを確認してください。次に、サブスクリプションが正しい Google または Apple アカウントに表示されていることを確認します。イベントが最近変更された場合は、Schoology で最新の期限を直接確認してください。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "私の個人カレンダーを変更すると、Schoology が更新されますか?",
+          "answer": "サブスクリプションには、Schoology からの日付が表示されます。正式な締め切りと提出ステータスについては、Schoology で課題を確認してください。"
+        }
+      ]
+    },
+    "id": {
+      "title": "Cara menambahkan kalender Schoology Anda ke Google Kalender atau Kalender Apple",
+      "description": "Aktifkan berbagi kalender di Schoology, salin tautan iCal, dan berlangganan di Google Kalender atau Kalender Apple. Pelajari apa yang harus diperiksa jika tanggalnya hilang.",
+      "intro": "Langganan kalender memungkinkan Anda melihat tanggal dan acara kursus Schoology di kalender yang sudah Anda periksa. Mulailah dengan mengaktifkan berbagi kalender di akun Schoology yang menampilkan acara tersebut.",
+      "answer": "Di Schoology, buka Pengaturan dari menu dengan nama Anda. Temukan Bagikan Kalender Schoology Anda, pilih Aktifkan, dan salin tautan iCal. Tambahkan tautan itu menggunakan Dari URL di Google Kalender atau Tambahkan Kalender Berlangganan di iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Dapatkan tautan iCal Schoology",
+          "paragraphs": [
+            "Schoology memerlukan setidaknya satu entri kalender sebelum berbagi karya. Jaga kerahasiaan tautan iCal."
+          ],
+          "steps": [
+            "Masuk ke Schoology di browser. Buka menu di sebelah nama Anda dan pilih Pengaturan.",
+            "Temukan Bagikan Kalender Schoology Anda dan pilih Aktifkan. Copy link iCal yang muncul."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Berlangganan di Kalender Google atau Kalender Apple",
+          "paragraphs": [
+            "Di komputer, buka Google Kalender. Pilih tanda plus di samping Kalender lainnya, pilih Dari URL, tempelkan tautan, dan tambahkan kalender.",
+            "Di iPhone, buka Kalender dan ketuk Kalender. Pilih Tambahkan Kalender, lalu Tambahkan Kalender Berlangganan. Tempel tautannya dan ikuti petunjuknya. Pilih iCloud jika Anda ingin berlangganan pada perangkat yang menggunakan Akun Apple yang sama."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Periksa entri yang hilang",
+          "paragraphs": [
+            "Cek eventnya di Schoology dulu. Kemudian pastikan langganan terlihat di akun Google atau Apple yang benar. Jika acara berubah baru-baru ini, periksa langsung Schoology untuk mengetahui batas waktunya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apakah perubahan pada kalender pribadi saya akan memperbarui Schoology?",
+          "answer": "Langganan menampilkan tanggal dari Schoology. Periksa tugas di Schoology untuk mengetahui batas waktu resmi dan status penyerahannya."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как добавить календарь Schoology в Календарь Google или Календарь Apple",
+      "description": "Включите общий доступ к календарю в Schoology, скопируйте ссылку iCal и подпишитесь в Календаре Google или Календаре Apple. Узнайте, что нужно проверить, если даты отсутствуют.",
+      "intro": "Подписка на календарь позволяет вам видеть даты и события курсов Schoology в календаре, который вы уже проверили. Начните с включения общего доступа к календарю в учетной записи Schoology, в которой отображаются эти события.",
+      "answer": "В Schoology откройте «Настройки» из меню под своим именем. Найдите «Поделиться своим календарем Schoology», выберите «Включить» и скопируйте ссылку iCal. Добавьте эту ссылку, используя URL-адрес «Из URL-адреса» в Календаре Google или «Добавить календарь подписки» на iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Получите ссылку Schoology iCal",
+          "paragraphs": [
+            "Schoology требует хотя бы одну запись в календаре, прежде чем можно будет поделиться. Сохраняйте конфиденциальность ссылки на iCal."
+          ],
+          "steps": [
+            "Войдите в Schoology в браузере. Откройте меню рядом со своим именем и выберите «Настройки».",
+            "Найдите «Поделиться своим календарем Schoology» и выберите «Включить». Скопируйте появившуюся ссылку iCal."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Подпишитесь в Календаре Google или Календаре Apple.",
+          "paragraphs": [
+            "На компьютере откройте Календарь Google. Нажмите плюс рядом с надписью «Другие календари», выберите «Из URL-адреса», вставьте ссылку и добавьте календарь.",
+            "На iPhone откройте «Календарь» и нажмите «Календари». Выберите «Добавить календарь», затем «Добавить календарь подписки». Вставьте ссылку и следуйте подсказкам. Выберите iCloud, если вы хотите, чтобы подписка была на устройствах, использующих одну и ту же учетную запись Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Проверьте недостающие записи",
+          "paragraphs": [
+            "Сначала проверьте событие в Schoology. Затем убедитесь, что подписка отображается в правильной учетной записи Google или Apple. Если событие недавно изменилось, проверьте Schoology непосредственно, чтобы узнать последнее время выполнения."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Будут ли изменения в моем личном календаре обновляться Schoology?",
+          "answer": "В подписке отображаются даты от Schoology. Проверьте задание в Schoology, чтобы узнать официальный срок и статус подачи."
+        }
+      ]
+    },
+    "ko": {
+      "title": "Google 캘린더 또는 Apple 캘린더에 Schoology 캘린더를 추가하는 방법",
+      "description": "Schoology에서 캘린더 공유를 활성화하고, iCal 링크를 복사하고, Google 캘린더 또는 Apple 캘린더를 구독하세요. 날짜가 누락되었는지 확인하는 방법을 알아보세요.",
+      "intro": "캘린더를 구독하면 이미 확인하고 있는 캘린더에서 Schoology 강좌 날짜와 이벤트를 볼 수 있습니다. 먼저 해당 이벤트를 표시하는 Schoology 계정에서 캘린더 공유를 켜세요.",
+      "answer": "Schoology의 메뉴에서 귀하의 이름으로 설정을 엽니다. Schoology 캘린더 공유를 찾아 활성화를 선택한 후 iCal 링크를 복사하세요. Google 캘린더의 URL에서 링크를 추가하거나 iPhone에서 구독 캘린더 추가를 사용하세요.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal 링크 받기",
+          "paragraphs": [
+            "Schoology는 공유가 작동하려면 최소한 하나의 캘린더 항목이 필요합니다. iCal 링크를 비공개로 유지하세요."
+          ],
+          "steps": [
+            "브라우저에서 Schoology에 로그인하세요. 이름 옆에 있는 메뉴를 열고 설정을 선택하세요.",
+            "Schoology 캘린더 공유를 찾아 활성화를 선택하세요. 나타나는 iCal 링크를 복사하세요."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google 캘린더 또는 Apple 캘린더에서 구독",
+          "paragraphs": [
+            "컴퓨터에서 Google 캘린더를 엽니다. 다른 캘린더 옆에 있는 더하기 기호를 선택하고 URL에서를 선택한 다음 링크를 붙여넣고 캘린더를 추가합니다.",
+            "iPhone에서 캘린더를 열고 캘린더를 탭합니다. 캘린더 추가를 선택한 다음 구독 캘린더 추가를 선택합니다. 링크를 붙여넣고 프롬프트를 따르십시오. 동일한 Apple 계정을 사용하는 기기에서 구독하려면 iCloud를 선택하세요."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "누락된 항목 확인",
+          "paragraphs": [
+            "먼저 Schoology에서 이벤트를 확인하세요. 그런 다음 올바른 Google 또는 Apple 계정에 구독이 표시되는지 확인하세요. 최근에 이벤트가 변경된 경우 Schoology에서 최신 마감 시간을 직접 확인하세요."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "내 개인 달력의 변경 사항이 Schoology를 업데이트합니까?",
+          "answer": "구독에는 Schoology의 날짜가 표시됩니다. 공식 마감일과 제출 상태는 Schoology에서 과제를 확인하세요."
+        }
+      ]
+    },
+    "it": {
+      "title": "Come aggiungere il tuo calendario Schoology a Google Calendar o Apple Calendar",
+      "description": "Abilita la condivisione del calendario in Schoology, copia il collegamento iCal e iscriviti a Google Calendar o Apple Calendar. Scopri cosa controllare se mancano le date.",
+      "intro": "Un abbonamento al calendario ti consente di vedere le date e gli eventi dei corsi Schoology nel calendario che già controlli. Inizia attivando la condivisione del calendario nell'account Schoology che mostra tali eventi.",
+      "answer": "In Schoology, apri le Impostazioni dal menu accanto al tuo nome. Cerca l’opzione per condividere il calendario Schoology, seleziona Abilita e copia il link iCal. Aggiungi il link con Da URL in Google Calendar oppure con Aggiungi calendario con iscrizione su iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Ottieni il collegamento iCal di Schoology",
+          "paragraphs": [
+            "Schoology richiede almeno una voce del calendario prima di condividere i lavori. Mantieni privato il collegamento iCal."
+          ],
+          "steps": [
+            "Accedi a Schoology in un browser. Apri il menu accanto al tuo nome e scegli Impostazioni.",
+            "Trova Condividi il tuo calendario Schoology e seleziona Abilita. Copia il collegamento iCal visualizzato."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Aggiungi il calendario in Google Calendar o nel Calendario di Apple",
+          "paragraphs": [
+            "Su un computer, apri Google Calendar. Seleziona il segno più accanto ad Altri calendari, scegli Da URL, incolla il collegamento e aggiungi il calendario.",
+            "Su iPhone, apri Calendario e tocca Calendari. Scegli Aggiungi calendario, quindi Aggiungi calendario di abbonamento. Incolla il collegamento e segui le istruzioni. Scegli iCloud se desideri l'abbonamento su dispositivi che utilizzano lo stesso Account Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Controlla le voci mancanti",
+          "paragraphs": [
+            "Controlla prima l'evento su Schoology. Quindi assicurati che l'abbonamento sia visibile nell'account Google o Apple corretto. Se l'evento è cambiato di recente, controlla direttamente Schoology per l'ultima scadenza."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "I cambiamenti nel mio calendario personale aggiorneranno Schoology?",
+          "answer": "L'abbonamento mostra le date di Schoology. Controlla il compito in Schoology per la scadenza ufficiale e lo stato di invio."
+        }
+      ]
+    },
+    "tr": {
+      "title": "Schoology takviminizi Google Takvim'e veya Apple Takvim'e nasıl eklenir?",
+      "description": "Schoology'de takvim paylaşımını etkinleştirin, iCal bağlantısını kopyalayın ve Google Takvim veya Apple Takvim'e abone olun. Tarihlerin eksik olup olmadığını kontrol etmeniz gerektiğini öğrenin.",
+      "intro": "Bir takvim aboneliği, önceden kontrol ettiğiniz takvimdeki Schoology kurs tarihlerini ve etkinliklerini görmenizi sağlar. Bu etkinlikleri gösteren Schoology hesabında takvim paylaşımını açarak başlayın.",
+      "answer": "Schoology'de menüden adınıza göre Ayarlar'ı açın. Schoology Takviminizi Paylaşın'ı bulun, Etkinleştir'i seçin ve iCal bağlantısını kopyalayın. Bu bağlantıyı Google Takvim'deki URL'den veya iPhone'daki Abonelik Takvimi Ekle'yi kullanarak ekleyin.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal bağlantısını edinin",
+          "paragraphs": [
+            "Schoology, çalışmaları paylaşmadan önce en az bir takvim girişi gerektirir. iCal bağlantısını gizli tutun."
+          ],
+          "steps": [
+            "Bir tarayıcıda Schoology'de oturum açın. Adınızın yanındaki menüyü açın ve Ayarlar'ı seçin.",
+            "Schoology Takviminizi Paylaşın'ı bulun ve Etkinleştir'i seçin. Görünen iCal bağlantısını kopyalayın."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Takvim'e veya Apple Takvim'e abone olun",
+          "paragraphs": [
+            "Bilgisayarda Google Takvim'i açın. Diğer takvimler'in yanındaki artı işaretini seçin, URL'den'i seçin, bağlantıyı yapıştırın ve takvimi ekleyin.",
+            "iPhone'da Takvim'i açın ve Takvimler'e dokunun. Takvim Ekle'yi ve ardından Abonelik Takvimi Ekle'yi seçin. Bağlantıyı yapıştırın ve talimatları izleyin. Aboneliğin aynı Apple Hesabını kullanan cihazlarda olmasını istiyorsanız iCloud'yi seçin."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Eksik girişleri kontrol edin",
+          "paragraphs": [
+            "Önce Schoology'deki olayı kontrol edin. Ardından aboneliğin doğru Google veya Apple hesabında göründüğünden emin olun. Etkinlik yakın zamanda değiştiyse en son zamanı öğrenmek için doğrudan Schoology'yi kontrol edin."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kişisel takvimimdeki değişiklikler Schoology'yi güncelleyecek mi?",
+          "answer": "Abonelik, Schoology'den tarihleri ​​görüntüler. Resmi son tarih ve teslim durumu için Schoology'deki ödevi kontrol edin."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách thêm lịch Schoology vào Lịch Google hoặc Lịch Apple",
+      "description": "Bật tính năng chia sẻ lịch trong Schoology, sao chép liên kết iCal rồi thêm lịch vào Lịch Google hoặc Lịch Apple. Tìm hiểu cách kiểm tra khi thiếu sự kiện.",
+      "intro": "Khi đăng ký theo dõi lịch Schoology, bạn có thể xem lịch học và sự kiện trong ứng dụng lịch thường dùng. Trước tiên, hãy bật tính năng chia sẻ lịch trong tài khoản Schoology có các sự kiện đó.",
+      "answer": "Trong Schoology, mở Cài đặt từ menu bên cạnh tên của bạn. Tìm tùy chọn chia sẻ lịch Schoology, chọn Bật rồi sao chép liên kết iCal. Trong Lịch Google, chọn Từ URL. Trên iPhone, chọn Thêm lịch đăng ký.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Lấy liên kết iCal của Schoology",
+          "paragraphs": [
+            "Lịch Schoology phải có ít nhất một mục thì mới chia sẻ được. Hãy giữ riêng liên kết iCal."
+          ],
+          "steps": [
+            "Đăng nhập vào Schoology trong trình duyệt. Mở menu bên cạnh tên của bạn và chọn Cài đặt.",
+            "Tìm Chia sẻ Lịch Schoology của bạn và chọn Bật. Sao chép liên kết iCal xuất hiện."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Thêm lịch vào Lịch Google hoặc Lịch Apple",
+          "paragraphs": [
+            "Trên máy tính, hãy mở Lịch Google. Chọn dấu cộng bên cạnh Lịch khác, chọn Từ URL, dán liên kết và thêm lịch.",
+            "Trên iPhone, mở ứng dụng Lịch và chạm vào Lịch. Chọn Thêm lịch, rồi chọn Thêm lịch đăng ký. Dán liên kết và làm theo hướng dẫn. Chọn iCloud nếu bạn muốn xem lịch trên các thiết bị dùng cùng một Tài khoản Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Kiểm tra các mục còn thiếu",
+          "paragraphs": [
+            "Trước tiên, hãy kiểm tra sự kiện trong Schoology. Sau đó, hãy xem lịch đã thêm có hiển thị trong đúng tài khoản Google hoặc Apple hay không. Nếu sự kiện vừa thay đổi, hãy kiểm tra giờ đến hạn mới nhất ngay trong Schoology."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Những thay đổi trong lịch cá nhân của tôi có cập nhật Schoology không?",
+          "answer": "Lịch đã thêm chỉ hiển thị các ngày từ Schoology. Hãy mở bài tập trong Schoology để kiểm tra hạn nộp chính thức và trạng thái nộp bài."
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak dodać kalendarz Schoology do Kalendarza Google lub Kalendarza Apple",
+      "description": "Włącz udostępnianie kalendarza w Schoology, skopiuj link iCal i subskrybuj w Kalendarzu Google lub Kalendarzu Apple. Dowiedz się, jak sprawdzić, czy brakuje dat.",
+      "intro": "Subskrypcja kalendarza pozwala zobaczyć daty i wydarzenia kursów Schoology w kalendarzu, który już sprawdziłeś. Zacznij od włączenia udostępniania kalendarza na koncie Schoology, które pokazuje te wydarzenia.",
+      "answer": "W Schoology otwórz Ustawienia z menu obok swojego imienia i nazwiska. Znajdź Udostępnij swój kalendarz Schoology, wybierz opcję Włącz i skopiuj łącze iCal. Dodaj ten link, korzystając z adresu URL w Kalendarzu Google lub Dodaj kalendarz subskrypcji na iPhonie.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Uzyskaj łącze Schoology iCal",
+          "paragraphs": [
+            "Schoology wymaga co najmniej jednego wpisu w kalendarzu, zanim udostępnienie zacznie działać. Zachowaj prywatność łącza iCal."
+          ],
+          "steps": [
+            "Zaloguj się do Schoology w przeglądarce. Otwórz menu obok swojego imienia i nazwiska i wybierz Ustawienia.",
+            "Znajdź Udostępnij swój kalendarz Schoology i wybierz opcję Włącz. Skopiuj wyświetlony link iCal."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subskrybuj w Kalendarzu Google lub Kalendarzu Apple",
+          "paragraphs": [
+            "Na komputerze otwórz Kalendarz Google. Wybierz plus obok opcji Inne kalendarze, wybierz Z adresu URL, wklej link i dodaj kalendarz.",
+            "Na iPhonie otwórz Kalendarz i stuknij opcję Kalendarze. Wybierz opcję Dodaj kalendarz, a następnie Dodaj kalendarz subskrypcji. Wklej link i postępuj zgodnie z instrukcjami. Wybierz iCloud, jeśli chcesz mieć subskrypcję na urządzeniach korzystających z tego samego konta Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Sprawdź brakujące wpisy",
+          "paragraphs": [
+            "Najpierw sprawdź wydarzenie w Schoology. Następnie upewnij się, że subskrypcja jest widoczna na właściwym koncie Google lub Apple. Jeśli wydarzenie zmieniło się niedawno, sprawdź bezpośrednio Schoology, aby uzyskać najpóźniejszy termin."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy zmiany w moim kalendarzu osobistym zostaną zaktualizowane Schoology?",
+          "answer": "W subskrypcji wyświetlane są daty od Schoology. Sprawdź zadanie w Schoology, aby poznać oficjalny termin i status przesłania."
+        }
+      ]
+    },
+    "fa": {
+      "title": "چگونه تقویم Schoology خود را به تقویم Google یا Apple Calendar اضافه کنید",
+      "description": "اشتراک‌گذاری تقویم را در Schoology فعال کنید، پیوند iCal را کپی کنید و در تقویم Google یا Apple Calendar مشترک شوید. بیاموزید که در صورت عدم وجود تاریخ چه مواردی را بررسی کنید.",
+      "intro": "اشتراک تقویم به شما امکان می دهد تاریخ ها و رویدادهای دوره Schoology را در تقویمی که قبلاً بررسی کرده اید مشاهده کنید. با روشن کردن اشتراک‌گذاری تقویم در حساب Schoology که آن رویدادها را نشان می‌دهد، شروع کنید.",
+      "answer": "در Schoology، تنظیمات را از منوی کنار نامتان باز کنید. گزینهٔ هم‌رسانی تقویم Schoology را پیدا و فعال کنید، سپس پیوند iCal را کپی کنید. پیوند را در تقویم Google از طریق گزینهٔ «از نشانی اینترنتی» یا در برنامهٔ تقویم iPhone از طریق گزینهٔ افزودن تقویم اشتراکی وارد کنید.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "پیوند Schoology iCal را دریافت کنید",
+          "paragraphs": [
+            "Schoology به حداقل یک ورودی تقویم قبل از به اشتراک گذاری کار نیاز دارد. پیوند iCal را خصوصی نگه دارید."
+          ],
+          "steps": [
+            "در مرورگر وارد Schoology شوید. منوی کنار نام خود را باز کنید و تنظیمات را انتخاب کنید.",
+            "گزینهٔ هم‌رسانی تقویم Schoology را پیدا و فعال کنید. سپس پیوند iCal را که نمایش داده می‌شود کپی کنید."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "در Google Calendar یا Apple Calendar مشترک شوید",
+          "paragraphs": [
+            "در رایانه، Google Calendar را باز کنید. علامت مثبت را در کنار سایر تقویم‌ها انتخاب کنید، از URL را انتخاب کنید، پیوند را جای‌گذاری کنید و تقویم را اضافه کنید.",
+            "در آیفون، Calendar را باز کنید و روی Calendars ضربه بزنید. افزودن تقویم و سپس افزودن تقویم اشتراک را انتخاب کنید. پیوند را جایگذاری کنید و دستورات را دنبال کنید. اگر می‌خواهید در دستگاه‌هایی که از همان حساب Apple استفاده می‌کنند، اشتراک iCloud را انتخاب کنید."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ورودی های از دست رفته را بررسی کنید",
+          "paragraphs": [
+            "ابتدا رویداد را در Schoology بررسی کنید. سپس مطمئن شوید که اشتراک در حساب صحیح Google یا Apple قابل مشاهده است. اگر رویداد اخیراً تغییر کرده است، Schoology را مستقیماً برای آخرین زمان مقرر بررسی کنید."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "آیا تغییرات در تقویم شخصی من Schoology به روز می شود؟",
+          "answer": "تاریخ نمایش اشتراک از Schoology است. برای مهلت رسمی و وضعیت ارسال، تکلیف را در Schoology بررسی کنید."
+        }
+      ]
+    },
+    "th": {
+      "title": "วิธีเพิ่มปฏิทิน Schoology ของคุณไปยัง Google Calendar หรือ Apple Calendar",
+      "description": "เปิดใช้งานการแชร์ปฏิทินใน Schoology คัดลอกลิงก์ iCal และสมัครรับข้อมูลใน Google Calendar หรือ Apple Calendar เรียนรู้สิ่งที่ต้องตรวจสอบว่าวันที่หายไปหรือไม่",
+      "intro": "การสมัครสมาชิกปฏิทินช่วยให้คุณเห็นวันที่และกิจกรรมของหลักสูตร Schoology ในปฏิทินที่คุณตรวจสอบแล้ว เริ่มต้นด้วยการเปิดการแชร์ปฏิทินในบัญชี Schoology ที่แสดงกิจกรรมเหล่านั้น",
+      "answer": "ใน Schoology ให้เปิดการตั้งค่าจากเมนูตามชื่อของคุณ ค้นหาแชร์ปฏิทิน Schoology ของคุณ เลือกเปิดใช้งาน และคัดลอกลิงก์ iCal เพิ่มลิงก์นั้นโดยใช้จาก URL ใน Google ปฏิทินหรือเพิ่มปฏิทินการสมัครรับข้อมูลบน iPhone",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "รับลิงก์ iCal ของ Schoology",
+          "paragraphs": [
+            "Schoology ต้องมีรายการปฏิทินอย่างน้อยหนึ่งรายการก่อนที่จะแชร์งาน เก็บลิงก์ iCal ไว้เป็นส่วนตัว"
+          ],
+          "steps": [
+            "ลงชื่อเข้าใช้ Schoology ในเบราว์เซอร์ เปิดเมนูถัดจากชื่อของคุณแล้วเลือกการตั้งค่า",
+            "ค้นหาแชร์ปฏิทิน Schoology ของคุณ แล้วเลือกเปิดใช้งาน คัดลอกลิงก์ iCal ที่ปรากฏขึ้น"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "สมัครสมาชิกใน Google Calendar หรือ Apple Calendar",
+          "paragraphs": [
+            "ในคอมพิวเตอร์ ให้เปิด Google ปฏิทิน เลือกเครื่องหมายบวกถัดจากปฏิทินอื่นๆ เลือกจาก URL วางลิงก์ และเพิ่มปฏิทิน",
+            "บน iPhone ให้เปิดปฏิทินแล้วแตะปฏิทิน เลือกเพิ่มปฏิทิน จากนั้นเลือกเพิ่มปฏิทินการสมัครรับ วางลิงก์แล้วปฏิบัติตามคำแนะนำ เลือก iCloud หากคุณต้องการสมัครสมาชิกบนอุปกรณ์ที่ใช้บัญชี Apple เดียวกัน"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ตรวจสอบรายการที่ขาดหายไป",
+          "paragraphs": [
+            "ตรวจสอบกิจกรรมใน Schoology ก่อน จากนั้นตรวจสอบให้แน่ใจว่าการสมัครรับข้อมูลปรากฏในบัญชี Google หรือ Apple ที่ถูกต้อง หากกิจกรรมมีการเปลี่ยนแปลงเมื่อเร็วๆ นี้ ให้ตรวจสอบ Schoology โดยตรงเพื่อดูเวลาครบกำหนดล่าสุด"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "การเปลี่ยนแปลงในปฏิทินส่วนตัวของฉันจะอัปเดต Schoology หรือไม่",
+          "answer": "การสมัครสมาชิกจะแสดงวันที่จาก Schoology ตรวจสอบการมอบหมายงานใน Schoology เพื่อดูกำหนดเวลาและสถานะการส่งอย่างเป็นทางการ"
+        }
+      ]
+    },
+    "nl": {
+      "title": "Hoe u uw Schoology-agenda kunt toevoegen aan Google Agenda of Apple Agenda",
+      "description": "Schakel het delen van agenda's in Schoology in, kopieer de iCal-link en abonneer u in Google Agenda of Apple Agenda. Ontdek wat u kunt controleren als er datums ontbreken.",
+      "intro": "Met een kalenderabonnement kunt u de cursusdata en evenementen van Schoology zien in de kalender die u al bekijkt. Begin door het delen van agenda's in te schakelen in het Schoology-account dat deze evenementen toont.",
+      "answer": "Open in Schoology Instellingen in het menu met uw naam. Zoek Deel uw Schoology-agenda, selecteer Inschakelen en kopieer de iCal-link. Voeg die link toe via Van URL in Google Agenda of Voeg abonnementsagenda toe op de iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Download de Schoology iCal-link",
+          "paragraphs": [
+            "Schoology vereist ten minste één agenda-item voordat werken kunnen worden gedeeld. Houd de iCal-link privé."
+          ],
+          "steps": [
+            "Meld u aan bij Schoology in een browser. Open het menu naast uw naam en kies Instellingen.",
+            "Zoek Deel uw Schoology-agenda en selecteer Inschakelen. Kopieer de iCal-link die verschijnt."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonneer u in Google Agenda of Apple Agenda",
+          "paragraphs": [
+            "Open Google Agenda op een computer. Selecteer het plusteken naast Andere agenda's, kies Van URL, plak de link en voeg de agenda toe.",
+            "Open op de iPhone Agenda en tik op Agenda's. Kies Agenda toevoegen en vervolgens Abonnementsagenda toevoegen. Plak de link en volg de aanwijzingen. Kies iCloud als je het abonnement wilt hebben op apparaten met hetzelfde Apple-account."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Controleer ontbrekende vermeldingen",
+          "paragraphs": [
+            "Bekijk eerst het evenement in Schoology. Zorg er dan voor dat het abonnement zichtbaar is in het juiste Google- of Apple-account. Als het evenement onlangs is gewijzigd, controleer dan direct Schoology voor de laatste tijd."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zullen wijzigingen in mijn persoonlijke agenda Schoology updaten?",
+          "answer": "Het abonnement toont data van Schoology. Controleer de opdracht in Schoology voor de officiële deadline en inleverstatus."
+        }
+      ]
+    },
+    "uk": {
+      "title": "Як додати свій календар Schoology до Google Calendar або Apple Calendar",
+      "description": "Увімкніть спільний доступ до календаря в Schoology, скопіюйте посилання iCal і підпишіться в Google Calendar або Apple Calendar. Дізнайтеся, що перевіряти, якщо дати відсутні.",
+      "intro": "Підписка на календар дозволяє вам бачити дати та події курсу Schoology у календарі, який ви вже перевірили. Почніть із увімкнення спільного доступу до календаря в обліковому записі Schoology, який показує ці події.",
+      "answer": "У Schoology відкрийте «Налаштування» в меню біля свого імені. Увімкніть спільний доступ до календаря Schoology і скопіюйте посилання iCal. У Календарі Google виберіть «З URL-адреси», а на iPhone додайте календар підписки.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Отримайте посилання Schoology iCal",
+          "paragraphs": [
+            "Schoology вимагає принаймні одного запису в календарі, перш ніж надати спільний доступ. Зберігайте посилання iCal приватним."
+          ],
+          "steps": [
+            "Увійдіть у Schoology у браузері. Відкрийте меню біля свого імені та виберіть Налаштування.",
+            "Знайдіть «Поділитися своїм Schoology календарем» і виберіть «Увімкнути». Скопіюйте посилання iCal, яке з’явиться."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Підпишіться в Google Calendar або Apple Calendar",
+          "paragraphs": [
+            "На комп’ютері відкрийте Календар Google. Виберіть плюс біля пункту «Інші календарі», виберіть «З URL-адреси», вставте посилання та додайте календар.",
+            "На iPhone відкрийте «Календар» і натисніть «Календарі». Виберіть Додати календар, а потім Додати календар підписки. Вставте посилання та дотримуйтесь підказок. Виберіть iCloud, якщо ви хочете оформити підписку на пристроях, які використовують той самий обліковий запис Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Перевірте відсутні записи",
+          "paragraphs": [
+            "Спершу перевірте подію в Schoology. Потім переконайтеся, що підписка відображається в правильному обліковому записі Google або Apple. Якщо подія нещодавно змінилася, перевірте безпосередньо Schoology, щоб дізнатися останній час."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Чи зміни в моєму особистому календарі оновлять Schoology?",
+          "answer": "Підписка відображає дати від Schoology. Перевірте завдання в Schoology, щоб дізнатися про офіційний термін і статус подання."
+        }
+      ]
+    },
+    "bn": {
+      "title": "কিভাবে আপনার Schoology ক্যালেন্ডার গুগল ক্যালেন্ডার বা অ্যাপল ক্যালেন্ডারে যোগ করবেন",
+      "description": "Schoology-এ ক্যালেন্ডার শেয়ারিং সক্ষম করুন, iCal লিঙ্কটি অনুলিপি করুন এবং Google ক্যালেন্ডার বা অ্যাপল ক্যালেন্ডারে সদস্যতা নিন। তারিখগুলি অনুপস্থিত কিনা তা পরীক্ষা করতে শিখুন।",
+      "intro": "একটি ক্যালেন্ডার সাবস্ক্রিপশন আপনাকে Schoology কোর্সের তারিখ এবং ইভেন্টগুলি দেখতে দেয় যা আপনি ইতিমধ্যেই চেক করেছেন৷ Schoology অ্যাকাউন্টে ক্যালেন্ডার শেয়ারিং চালু করে শুরু করুন যা সেই ইভেন্টগুলি দেখায়।",
+      "answer": "Schoology-এ, আপনার নামের মেনু থেকে সেটিংস খুলুন। আপনার Schoology ক্যালেন্ডার ভাগ করুন খুঁজুন, সক্রিয় নির্বাচন করুন এবং iCal লিঙ্কটি অনুলিপি করুন। Google ক্যালেন্ডারে URL ব্যবহার করে সেই লিঙ্কটি যোগ করুন বা iPhone এ সদস্যতা ক্যালেন্ডার যোগ করুন।",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal লিঙ্ক পান",
+          "paragraphs": [
+            "Schoology শেয়ার করার আগে অন্তত একটি ক্যালেন্ডার এন্ট্রি প্রয়োজন৷ iCal লিঙ্কটি ব্যক্তিগত রাখুন।"
+          ],
+          "steps": [
+            "একটি ব্রাউজারে Schoology এ সাইন ইন করুন৷ আপনার নামের পাশে মেনু খুলুন এবং সেটিংস নির্বাচন করুন।",
+            "আপনার Schoology ক্যালেন্ডার শেয়ার করুন এবং সক্ষম নির্বাচন করুন। প্রদর্শিত iCal লিঙ্কটি অনুলিপি করুন।"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "গুগল ক্যালেন্ডার বা অ্যাপল ক্যালেন্ডারে সদস্যতা নিন",
+          "paragraphs": [
+            "একটি কম্পিউটারে, Google ক্যালেন্ডার খুলুন। অন্যান্য ক্যালেন্ডারের পাশে প্লাস নির্বাচন করুন, URL থেকে চয়ন করুন, লিঙ্কটি আটকান এবং ক্যালেন্ডার যোগ করুন।",
+            "আইফোনে, ক্যালেন্ডার খুলুন এবং ক্যালেন্ডারে ট্যাপ করুন। ক্যালেন্ডার যোগ করুন, তারপর সদস্যতা ক্যালেন্ডার যোগ করুন চয়ন করুন। লিঙ্কটি পেস্ট করুন এবং প্রম্পটগুলি অনুসরণ করুন। আপনি যদি একই Apple অ্যাকাউন্ট ব্যবহার করে ডিভাইসগুলিতে সাবস্ক্রিপশন চান তবে iCloud বেছে নিন।"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "অনুপস্থিত এন্ট্রি পরীক্ষা করুন",
+          "paragraphs": [
+            "প্রথমে Schoology-এ ইভেন্টটি দেখুন। তারপর নিশ্চিত করুন যে সাবস্ক্রিপশনটি সঠিক Google বা Apple অ্যাকাউন্টে দৃশ্যমান। ইভেন্ট সম্প্রতি পরিবর্তিত হলে, সর্বশেষ নির্ধারিত সময়ের জন্য সরাসরি Schoology চেক করুন।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "আমার ব্যক্তিগত ক্যালেন্ডার আপডেট Schoology এ কি পরিবর্তন হবে?",
+          "answer": "সদস্যতা Schoology থেকে তারিখগুলি প্রদর্শন করে৷ অফিসিয়াল সময়সীমা এবং জমা দেওয়ার স্ট্যাটাসের জন্য Schoology-এ অ্যাসাইনমেন্ট চেক করুন।"
+        }
+      ]
+    },
+    "ur": {
+      "title": "اپنے Schoology کیلنڈر کو گوگل کیلنڈر یا ایپل کیلنڈر میں کیسے شامل کریں۔",
+      "description": "Schoology میں کیلنڈر شیئرنگ کو فعال کریں، iCal لنک کاپی کریں، اور Google Calendar یا Apple Calendar میں سبسکرائب کریں۔ جانیں کہ اگر تاریخیں غائب ہیں تو کیا چیک کرنا ہے۔",
+      "intro": "کیلنڈر سبسکرپشن آپ کو اس کیلنڈر میں Schoology کورس کی تاریخیں اور واقعات دیکھنے دیتا ہے جسے آپ پہلے ہی چیک کرتے ہیں۔ Schoology اکاؤنٹ میں کیلنڈر شیئرنگ کو آن کرکے شروع کریں جو ان واقعات کو دکھاتا ہے۔",
+      "answer": "Schoology میں، اپنے نام سے مینو سے سیٹنگز کھولیں۔ اپنا Schoology کیلنڈر شیئر کریں تلاش کریں، Enable کو منتخب کریں، اور iCal لنک کاپی کریں۔ گوگل کیلنڈر میں URL کا استعمال کرتے ہوئے اس لنک کو شامل کریں یا آئی فون پر سبسکرپشن کیلنڈر شامل کریں۔",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal لنک حاصل کریں۔",
+          "paragraphs": [
+            "Schoology کو اشتراک کرنے سے پہلے کم از کم ایک کیلنڈر اندراج کی ضرورت ہے۔ iCal لنک کو نجی رکھیں۔"
+          ],
+          "steps": [
+            "ایک براؤزر میں Schoology میں سائن ان کریں۔ اپنے نام کے ساتھ والے مینو کو کھولیں اور ترتیبات کو منتخب کریں۔",
+            "اپنے Schoology کیلنڈر کا اشتراک تلاش کریں اور فعال کو منتخب کریں۔ ظاہر ہونے والے iCal لنک کو کاپی کریں۔"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "گوگل کیلنڈر یا ایپل کیلنڈر میں سبسکرائب کریں۔",
+          "paragraphs": [
+            "کمپیوٹر پر، گوگل کیلنڈر کھولیں۔ دوسرے کیلنڈرز کے آگے پلس کو منتخب کریں، URL سے منتخب کریں، لنک پیسٹ کریں، اور کیلنڈر شامل کریں۔",
+            "آئی فون پر، کیلنڈر کھولیں اور کیلنڈرز کو تھپتھپائیں۔ کیلنڈر شامل کریں کا انتخاب کریں، پھر سبسکرپشن کیلنڈر شامل کریں۔ لنک چسپاں کریں اور اشارے پر عمل کریں۔ iCloud کا انتخاب کریں اگر آپ ایک ہی ایپل اکاؤنٹ استعمال کرنے والے آلات پر سبسکرپشن چاہتے ہیں۔"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "گمشدہ اندراجات کو چیک کریں۔",
+          "paragraphs": [
+            "پہلے Schoology میں ایونٹ کو چیک کریں۔ پھر یقینی بنائیں کہ سبسکرپشن درست گوگل یا ایپل اکاؤنٹ میں نظر آ رہی ہے۔ اگر واقعہ حال ہی میں تبدیل ہوا ہے، تو تازہ ترین مقررہ وقت کے لیے براہ راست Schoology کو چیک کریں۔"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "کیا میرے ذاتی کیلنڈر کی اپ ڈیٹ Schoology میں تبدیلیاں ہوں گی؟",
+          "answer": "رکنیت Schoology سے تاریخیں دکھاتی ہے۔ Schoology میں اسائنمنٹ کو آفیشل ڈیڈ لائن اور جمع کرانے کی حیثیت کے لیے چیک کریں۔"
+        }
+      ]
+    },
+    "ta": {
+      "title": "உங்கள் Schoology காலெண்டரை Google Calendar அல்லது Apple Calendar இல் எவ்வாறு சேர்ப்பது",
+      "description": "Schoology இல் காலெண்டர் பகிர்வை இயக்கவும், iCal இணைப்பை நகலெடுத்து, Google Calendar அல்லது Apple Calendar இல் குழுசேரவும். தேதிகள் விடுபட்டால் என்ன செய்ய வேண்டும் என்பதை அறிக.",
+      "intro": "நீங்கள் ஏற்கனவே சரிபார்த்த காலெண்டரில் Schoology பாடத் தேதிகள் மற்றும் நிகழ்வுகளைப் பார்க்க ஒரு காலெண்டர் சந்தா உங்களை அனுமதிக்கிறது. அந்த நிகழ்வுகளைக் காட்டும் Schoology கணக்கில் காலண்டர் பகிர்வை இயக்குவதன் மூலம் தொடங்கவும்.",
+      "answer": "Schoology இல், மெனுவிலிருந்து உங்கள் பெயரால் அமைப்புகளைத் திறக்கவும். உங்கள் Schoology காலெண்டரைப் பகிர் என்பதைக் கண்டறிந்து, இயக்கு என்பதைத் தேர்ந்தெடுத்து, iCal இணைப்பை நகலெடுக்கவும். Google கேலெண்டரில் இருந்து URL ஐப் பயன்படுத்தி அந்த இணைப்பைச் சேர்க்கவும் அல்லது iPhone இல் சந்தா காலெண்டரைச் சேர்க்கவும்.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal இணைப்பைப் பெறவும்",
+          "paragraphs": [
+            "Schoology க்கு படைப்புகளைப் பகிர்வதற்கு முன் குறைந்தது ஒரு காலண்டர் உள்ளீடு தேவை. iCal இணைப்பை தனிப்பட்டதாக வைத்திருங்கள்."
+          ],
+          "steps": [
+            "உலாவியில் Schoology இல் உள்நுழையவும். உங்கள் பெயருக்கு அடுத்துள்ள மெனுவைத் திறந்து அமைப்புகளைத் தேர்ந்தெடுக்கவும்.",
+            "உங்கள் Schoology காலெண்டரைப் பகிர் என்பதைக் கண்டறிந்து இயக்கு என்பதைத் தேர்ந்தெடுக்கவும். தோன்றும் iCal இணைப்பை நகலெடுக்கவும்."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Calendar அல்லது Apple Calendar இல் குழுசேரவும்",
+          "paragraphs": [
+            "கணினியில், Google Calendarஐத் திறக்கவும். பிற காலெண்டர்களுக்கு அடுத்துள்ள கூட்டலைத் தேர்ந்தெடுத்து, URL இல் இருந்து தேர்வு செய்து, இணைப்பை ஒட்டவும் மற்றும் காலெண்டரைச் சேர்க்கவும்.",
+            "ஐபோனில், காலெண்டரைத் திறந்து, கேலெண்டர்களைத் தட்டவும். காலெண்டரைச் சேர் என்பதைத் தேர்வுசெய்து, சந்தா காலெண்டரைச் சேர். இணைப்பை ஒட்டவும் மற்றும் அறிவுறுத்தல்களைப் பின்பற்றவும். அதே Apple கணக்கைப் பயன்படுத்தும் சாதனங்களில் சந்தாவை நீங்கள் விரும்பினால் iCloudஐத் தேர்ந்தெடுக்கவும்."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "விடுபட்ட உள்ளீடுகளைச் சரிபார்க்கவும்",
+          "paragraphs": [
+            "Schoology இல் நிகழ்வை முதலில் சரிபார்க்கவும். சரியான கூகுள் அல்லது ஆப்பிள் கணக்கில் சந்தா காட்டப்படுவதை உறுதிசெய்யவும். நிகழ்வு சமீபத்தில் மாறியிருந்தால், சமீபத்திய சரியான நேரத்திற்கு Schoology ஐ நேரடியாகச் சரிபார்க்கவும்."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "எனது தனிப்பட்ட காலெண்டரில் மாற்றங்கள் Schoology ஐ புதுப்பிக்குமா?",
+          "answer": "சந்தா Schoology இலிருந்து தேதிகளைக் காட்டுகிறது. அதிகாரப்பூர்வ காலக்கெடு மற்றும் சமர்ப்பிப்பு நிலைக்கு Schoology இல் உள்ள ஒதுக்கீட்டைச் சரிபார்க்கவும்."
+        }
+      ]
+    },
+    "te": {
+      "title": "మీ Schoology క్యాలెండర్‌ను Google క్యాలెండర్ లేదా Apple క్యాలెండర్‌కి ఎలా జోడించాలి",
+      "description": "Schoologyలో క్యాలెండర్ భాగస్వామ్యాన్ని ప్రారంభించండి, iCal లింక్‌ను కాపీ చేయండి మరియు Google క్యాలెండర్ లేదా Apple క్యాలెండర్‌లో సభ్యత్వాన్ని పొందండి. తేదీలు లేనట్లయితే ఏమి తనిఖీ చేయాలో తెలుసుకోండి.",
+      "intro": "క్యాలెండర్ సబ్‌స్క్రిప్షన్ మీరు ఇప్పటికే తనిఖీ చేసిన క్యాలెండర్‌లో Schoology కోర్సు తేదీలు మరియు ఈవెంట్‌లను చూడటానికి మిమ్మల్ని అనుమతిస్తుంది. ఆ ఈవెంట్‌లను చూపే Schoology ఖాతాలో క్యాలెండర్ షేరింగ్‌ని ఆన్ చేయడం ద్వారా ప్రారంభించండి.",
+      "answer": "Schoologyలో, మీ పేరుతో మెను నుండి సెట్టింగ్‌లను తెరవండి. మీ Schoology క్యాలెండర్‌ను భాగస్వామ్యం చేయడాన్ని కనుగొని, ప్రారంభించు ఎంచుకోండి మరియు iCal లింక్‌ను కాపీ చేయండి. Google క్యాలెండర్‌లో URL నుండి ఆ లింక్‌ని జోడించండి లేదా iPhoneలో సబ్‌స్క్రిప్షన్ క్యాలెండర్‌ని జోడించండి.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal లింక్‌ని పొందండి",
+          "paragraphs": [
+            "Schoologyకి పనులను భాగస్వామ్యం చేయడానికి ముందు కనీసం ఒక క్యాలెండర్ నమోదు అవసరం. iCal లింక్‌ను ప్రైవేట్‌గా ఉంచండి."
+          ],
+          "steps": [
+            "బ్రౌజర్‌లో Schoologyకి సైన్ ఇన్ చేయండి. మీ పేరు పక్కన ఉన్న మెనుని తెరిచి, సెట్టింగ్‌లను ఎంచుకోండి.",
+            "మీ Schoology క్యాలెండర్‌ను భాగస్వామ్యం చేయడాన్ని కనుగొని, ప్రారంభించు ఎంచుకోండి. కనిపించే iCal లింక్‌ని కాపీ చేయండి."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google క్యాలెండర్ లేదా Apple క్యాలెండర్‌లో సభ్యత్వం పొందండి",
+          "paragraphs": [
+            "కంప్యూటర్‌లో, Google క్యాలెండర్‌ని తెరవండి. ఇతర క్యాలెండర్‌ల పక్కన ఉన్న ప్లస్‌ని ఎంచుకోండి, URL నుండి ఎంచుకోండి, లింక్‌ను అతికించండి మరియు క్యాలెండర్‌ను జోడించండి.",
+            "iPhoneలో, క్యాలెండర్‌ని తెరిచి, క్యాలెండర్‌లను నొక్కండి. క్యాలెండర్‌ను జోడించు ఎంచుకోండి, ఆపై చందా క్యాలెండర్‌ను జోడించండి. లింక్‌ను అతికించి, ప్రాంప్ట్‌లను అనుసరించండి. మీరు అదే Apple ఖాతాని ఉపయోగించే పరికరాలలో సబ్‌స్క్రిప్షన్ కావాలనుకుంటే iCloudని ఎంచుకోండి."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "తప్పిపోయిన ఎంట్రీలను తనిఖీ చేయండి",
+          "paragraphs": [
+            "ముందుగా Schoologyలో ఈవెంట్‌ని తనిఖీ చేయండి. ఆపై సభ్యత్వం సరైన Google లేదా Apple ఖాతాలో కనిపిస్తోందని నిర్ధారించుకోండి. ఈవెంట్ ఇటీవల మారినట్లయితే, తాజా గడువు సమయం కోసం నేరుగా Schoologyని తనిఖీ చేయండి."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "నా వ్యక్తిగత క్యాలెండర్‌లో మార్పులు Schoologyని నవీకరిస్తాయా?",
+          "answer": "చందా Schoology నుండి తేదీలను ప్రదర్శిస్తుంది. అధికారిక గడువు మరియు సమర్పణ స్థితి కోసం Schoologyలో అసైన్‌మెంట్‌ని తనిఖీ చేయండి."
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何將您的 Schoology 日曆新增至 Google 日曆或 Apple 日曆",
+      "description": "在 Schoology 中啟用日曆共享，複製 iCal 鏈接，並在 Google 日曆或 Apple 日曆中訂閱。了解如何檢查日期是否缺失。",
+      "intro": "日曆訂閱可讓您在已查看的日曆中查看 Schoology 課程日期和活動。首先在顯示這些事件的 Schoology 帳戶中開啟日曆共用。",
+      "answer": "在 Schoology 中，開啟姓名旁的選單並進入「設定」。找到共用 Schoology 日曆的選項，選擇啟用並複製 iCal 連結。在 Google 日曆中，選擇使用網址新增日曆，或在 iPhone 上選擇「新增訂閱日曆」，然後貼上連結。",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "取得 Schoology iCal 鏈接",
+          "paragraphs": [
+            "Schoology 需要至少一項日曆條目才能分享作品。將 iCal 連結保密。"
+          ],
+          "steps": [
+            "在瀏覽器中登入Schoology。打開您姓名旁邊的選單並選擇“設定”。",
+            "尋找共享您的 Schoology 日曆並選擇啟用。複製出現的 iCal 連結。"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "在 Google 日曆或 Apple 日曆中訂閱",
+          "paragraphs": [
+            "在電腦上開啟 Google 日曆。點選「其他日曆」旁的加號，選擇使用網址新增日曆，然後貼上連結並新增日曆。",
+            "在 iPhone 上，開啟日曆並點擊日曆。選擇“新增日曆”，然後選擇“新增訂閱日曆”。貼上連結並按照提示操作。如果您希望在使用相同 Apple 帳戶的裝置上進行訂閱，請選擇 iCloud。"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "檢查缺少的條目",
+          "paragraphs": [
+            "先在Schoology查看活動。然後確保訂閱在正確的 Google 或 Apple 帳戶中可見。如果最近活動發生變化，請直接查看 Schoology 以了解最晚的截止時間。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "我的個人行事曆中的變更會更新 Schoology 嗎？",
+          "answer": "訂閱顯示 Schoology 的日期。在 Schoology 中查看作業，以了解正式截止日期和提交狀態。"
+        }
+      ]
+    },
+    "he": {
+      "title": "כיצד להוסיף את לוח השנה Schoology שלך ליומן Google או אפל",
+      "description": "אפשר שיתוף יומן ב-Schoology, העתק את הקישור iCal והירשם ביומן Google או ב-Apple Calendar. למד מה לבדוק אם חסרים תאריכים.",
+      "intro": "מנוי ללוח שנה מאפשר לך לראות את תאריכי הקורסים והאירועים של Schoology בלוח השנה שכבר בדקתם. התחל על ידי הפעלת שיתוף לוח שנה בחשבון Schoology שמציג את האירועים האלה.",
+      "answer": "ב-Schoology, פתח את הגדרות מהתפריט לפי שמך. מצא שתף ​​את לוח השנה של Schoology שלך, בחר הפעל והעתק את קישור iCal. הוסף את הקישור באמצעות מאת כתובת אתר ביומן Google או הוסף יומן מנוי באייפון.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "קבל את הקישור Schoology iCal",
+          "paragraphs": [
+            "Schoology דורש ערך יומן אחד לפחות לפני שיתוף יצירות. שמור על קישור iCal פרטי."
+          ],
+          "steps": [
+            "היכנס ל-Schoology בדפדפן. פתח את התפריט שליד שמך ובחר הגדרות.",
+            "מצא שתף ​​את יומן ה-Schoology שלך ובחר הפעל. Copy the iCal link that appears."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "הוספת מינוי ליומן Google או ליומן של Apple",
+          "paragraphs": [
+            "במחשב, פתח את יומן Google. בחר את הפלוס לצד יומנים אחרים, בחר מתוך כתובת אתר, הדבק את הקישור והוסף את היומן.",
+            "ב-iPhone, פתחו את יומן והקישו על ״לוחות שנה״. בחרו ״הוסף לוח שנה״ ואז ״הוסף לוח שנה במינוי״. הדביקו את הקישור ופעלו לפי ההוראות. בחרו ב-iCloud כדי שהמינוי יופיע במכשירים שמחוברים לאותו חשבון Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "בדוק ערכים חסרים",
+          "paragraphs": [
+            "Check the event in Schoology first. לאחר מכן ודא שהמינוי גלוי בחשבון Google או Apple הנכון. אם האירוע השתנה לאחרונה, בדוק את Schoology ישירות עבור המועד האחרון."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "האם שינויים בלוח השנה האישי שלי יעדכנו Schoology?",
+          "answer": "המנוי מציג תאריכים מ-Schoology. בדוק את המטלה ב-Schoology עבור המועד האחרון וסטטוס ההגשה."
+        }
+      ]
+    },
+    "fil": {
+      "title": "Paano idagdag ang iyong Schoology na kalendaryo sa Google Calendar o Apple Calendar",
+      "description": "Paganahin ang pagbabahagi ng kalendaryo sa Schoology, kopyahin ang iCal link, at mag-subscribe sa Google Calendar o Apple Calendar. Alamin kung ano ang titingnan kung may mga nawawalang petsa.",
+      "intro": "Hinahayaan ka ng subscription sa kalendaryo na makita ang mga petsa ng kurso at kaganapan ng Schoology sa kalendaryong nasuri mo na. Magsimula sa pamamagitan ng pag-on sa pagbabahagi ng kalendaryo sa Schoology account na nagpapakita ng mga kaganapang iyon.",
+      "answer": "Sa Schoology, buksan ang Mga Setting mula sa menu gamit ang iyong pangalan. Hanapin ang Ibahagi ang Iyong Schoology Calendar, piliin ang I-enable, at kopyahin ang iCal link. Idagdag ang link na iyon gamit ang Mula sa URL sa Google Calendar o Magdagdag ng Subscription Calendar sa iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Kunin ang Schoology iCal link",
+          "paragraphs": [
+            "Nangangailangan ang Schoology ng hindi bababa sa isang entry sa kalendaryo bago gumana ang pagbabahagi. Panatilihing pribado ang link ng iCal."
+          ],
+          "steps": [
+            "Mag-sign in sa Schoology sa isang browser. Buksan ang menu sa tabi ng iyong pangalan at piliin ang Mga Setting.",
+            "Hanapin ang Ibahagi ang Iyong Schoology Calendar at piliin ang I-enable. Kopyahin ang iCal link na lalabas."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Mag-subscribe sa Google Calendar o Apple Calendar",
+          "paragraphs": [
+            "Sa isang computer, buksan ang Google Calendar. Piliin ang plus sa tabi ng Iba pang mga kalendaryo, piliin ang Mula sa URL, i-paste ang link, at idagdag ang kalendaryo.",
+            "Sa iPhone, buksan ang Calendar at i-tap ang Mga Kalendaryo. Piliin ang Magdagdag ng Kalendaryo, pagkatapos ay Magdagdag ng Kalendaryo ng Subscription. I-paste ang link at sundin ang mga prompt. Piliin ang iCloud kung gusto mo ang subscription sa mga device gamit ang parehong Apple Account."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Suriin ang mga nawawalang entry",
+          "paragraphs": [
+            "Suriin muna ang kaganapan sa Schoology. Pagkatapos ay tiyaking makikita ang subscription sa tamang Google o Apple account. Kung nagbago ang kaganapan kamakailan, direktang suriin ang Schoology para sa pinakabagong takdang oras."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ang mga pagbabago ba sa aking personal na kalendaryo ay mag-a-update ng Schoology?",
+          "answer": "Ang subscription ay nagpapakita ng mga petsa mula sa Schoology. Suriin ang takdang-aralin sa Schoology para sa opisyal na deadline at katayuan ng pagsusumite."
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak přidat svůj kalendář Schoology do Kalendáře Google nebo Kalendáře Apple",
+      "description": "Povolte sdílení kalendáře v Schoology, zkopírujte odkaz iCal a přihlaste se k odběru v Kalendáři Google nebo Apple Calendar. Přečtěte si, co zkontrolovat, pokud data chybí.",
+      "intro": "Předplatné kalendáře vám umožní vidět data a události Schoology v kalendáři, který již kontrolujete. Začněte zapnutím sdílení kalendáře v účtu Schoology, který zobrazuje tyto události.",
+      "answer": "V Schoology otevřete Nastavení z nabídky vedle svého jména. Najděte možnost sdílení kalendáře Schoology, vyberte Povolit a zkopírujte odkaz iCal. V Kalendáři Google zvolte Z adresy URL nebo na iPhonu přidejte odebíraný kalendář.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Získejte odkaz Schoology iCal",
+          "paragraphs": [
+            "Schoology vyžaduje alespoň jeden záznam v kalendáři, než sdílení funguje. Udržujte odkaz iCal soukromý."
+          ],
+          "steps": [
+            "Přihlaste se do Schoology v prohlížeči. Otevřete nabídku vedle svého jména a vyberte Nastavení.",
+            "Najděte Sdílet svůj kalendář Schoology a vyberte možnost Povolit. Zkopírujte odkaz iCal, který se zobrazí."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Přihlaste se k odběru v Kalendáři Google nebo Kalendáři Apple",
+          "paragraphs": [
+            "Na počítači otevřete Kalendář Google. Vyberte znaménko plus vedle položky Jiné kalendáře, zvolte Z adresy URL, vložte odkaz a přidejte kalendář.",
+            "Na iPhonu otevřete Kalendář a klepněte na Kalendáře. Vyberte Přidat kalendář a poté Přidat kalendář předplatného. Vložte odkaz a postupujte podle pokynů. Pokud chcete předplatné na zařízeních používajících stejný účet Apple, vyberte iCloud."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Zkontrolujte chybějící položky",
+          "paragraphs": [
+            "Nejprve zkontrolujte událost v Schoology. Poté se ujistěte, že je předplatné viditelné ve správném účtu Google nebo Apple. Pokud se událost nedávno změnila, zkontrolujte přímo Schoology pro nejzazší termín."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Budou změny v mém osobním kalendáři aktualizovat Schoology?",
+          "answer": "Předplatné zobrazuje data od Schoology. Zkontrolujte úkol v Schoology pro oficiální uzávěrku a stav odevzdání."
+        }
+      ]
+    },
+    "sv": {
+      "title": "Så här lägger du till din Schoology-kalender till Google Kalender eller Apple-kalender",
+      "description": "Aktivera kalenderdelning i Schoology, kopiera iCal-länken och prenumerera i Google Kalender eller Apple Calendar. Läs om vad du ska kontrollera om datum saknas.",
+      "intro": "En kalenderprenumeration låter dig se Schoology kursdatum och händelser i den kalender som du redan kontrollerat. Börja med att aktivera kalenderdelning i Schoology-kontot som visar dessa händelser.",
+      "answer": "I Schoology, öppna Inställningar från menyn med ditt namn. Hitta Dela din Schoology-kalender, välj Aktivera och kopiera iCal-länken. Lägg till den länken med Från URL i Google Kalender eller Lägg till prenumerationskalender på iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Hämta Schoology iCal-länken",
+          "paragraphs": [
+            "Schoology kräver minst en kalenderpost innan delning av verk. Håll iCal-länken privat."
+          ],
+          "steps": [
+            "Logga in på Schoology i en webbläsare. Öppna menyn bredvid ditt namn och välj Inställningar.",
+            "Hitta Dela din Schoology-kalender och välj Aktivera. Kopiera iCal-länken som visas."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Prenumerera i Google Kalender eller Apple Calendar",
+          "paragraphs": [
+            "Öppna Google Kalender på en dator. Välj plustecknet bredvid Andra kalendrar, välj Från URL, klistra in länken och lägg till kalendern.",
+            "På iPhone, öppna Kalender och tryck på Kalendrar. Välj Lägg till kalender och sedan Lägg till prenumerationskalender. Klistra in länken och följ anvisningarna. Välj iCloud om du vill ha prenumerationen på enheter som använder samma Apple-konto."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Kontrollera saknade poster",
+          "paragraphs": [
+            "Kontrollera händelsen i Schoology först. Se sedan till att prenumerationen är synlig i rätt Google- eller Apple-konto. Om händelsen nyligen ändrats, kontrollera Schoology direkt för den senaste inlämningstiden."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kommer ändringar i min personliga kalender att uppdatera Schoology?",
+          "answer": "Abonnemanget visar datum från Schoology. Kontrollera uppgiften i Schoology för den officiella deadline och inlämningsstatus."
+        }
+      ]
+    },
+    "ca": {
+      "title": "Com afegir el vostre calendari Schoology a Google Calendar o Apple Calendar",
+      "description": "Activa l'ús compartit de calendari a Schoology, copia l'enllaç iCal i subscriu-te a Google Calendar o Apple Calendar. Esbrineu què heu de comprovar si falten dates.",
+      "intro": "Una subscripció al calendari us permet veure les dates i els esdeveniments del curs Schoology al calendari que ja consulteu. Comenceu activant l'ús compartit del calendari al compte Schoology que mostra aquests esdeveniments.",
+      "answer": "A Schoology, obriu Configuració al menú pel vostre nom. Cerqueu Comparteix el teu calendari Schoology, selecciona Habilita i copia l'enllaç iCal. Afegiu aquest enllaç utilitzant Des de l'URL a Google Calendar o Afegeix un calendari de subscripció a l'iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Obteniu l'enllaç Schoology iCal",
+          "paragraphs": [
+            "Schoology requereix almenys una entrada de calendari abans de compartir obres. Manteniu l'enllaç iCal privat."
+          ],
+          "steps": [
+            "Inicieu la sessió a Schoology en un navegador. Obriu el menú al costat del vostre nom i seleccioneu Configuració.",
+            "Cerqueu Comparteix el teu calendari Schoology i selecciona Habilita. Copieu l'enllaç iCal que apareix."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Subscriu-te a Google Calendar o Apple Calendar",
+          "paragraphs": [
+            "En un ordinador, obriu Google Calendar. Seleccioneu el signe més al costat d'Altres calendaris, trieu Des de l'URL, enganxeu l'enllaç i afegiu el calendari.",
+            "A l'iPhone, obriu Calendari i toqueu Calendaris. Trieu Afegeix un calendari i, a continuació, Afegeix un calendari de subscripció. Enganxeu l'enllaç i seguiu les instruccions. Trieu iCloud si voleu la subscripció en dispositius que utilitzen el mateix compte d'Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Comproveu les entrades que falten",
+          "paragraphs": [
+            "Comproveu primer l'esdeveniment a Schoology. A continuació, assegureu-vos que la subscripció sigui visible al compte de Google o Apple correcte. Si l'esdeveniment ha canviat recentment, comproveu Schoology directament per conèixer l'última hora de venciment."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Els canvis al meu calendari personal s'actualitzaran Schoology?",
+          "answer": "La subscripció mostra les dates de Schoology. Comproveu l'assignació a Schoology per conèixer el termini oficial i l'estat de presentació."
+        }
+      ]
+    },
+    "da": {
+      "title": "Sådan tilføjer du din Schoology-kalender til Google Kalender eller Apple-kalender",
+      "description": "Aktiver kalenderdeling i Schoology, kopier iCal-linket, og abonner i Google Kalender eller Apple Kalender. Lær, hvad du skal tjekke, hvis der mangler datoer.",
+      "intro": "Et kalenderabonnement giver dig mulighed for at se Schoology kursusdatoer og begivenheder i den kalender, du allerede tjekker. Start med at slå kalenderdeling til på Schoology-kontoen, der viser disse begivenheder.",
+      "answer": "I Schoology skal du åbne Indstillinger fra menuen ved dit navn. Find Del din Schoology-kalender, vælg Aktiver, og kopier iCal-linket. Tilføj det link ved at bruge Fra URL i Google Kalender eller Tilføj abonnementskalender på iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Hent Schoology iCal-linket",
+          "paragraphs": [
+            "Schoology kræver mindst én kalenderpost før deling af værker. Hold iCal-linket privat."
+          ],
+          "steps": [
+            "Log ind på Schoology i en browser. Åbn menuen ved siden af ​​dit navn, og vælg Indstillinger.",
+            "Find Del din Schoology-kalender, og vælg Aktiver. Kopier iCal-linket, der vises."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonner i Google Kalender eller Apple Kalender",
+          "paragraphs": [
+            "Åbn Google Kalender på en computer. Klik på plusset ud for Andre kalendere, vælg Fra webadresse, indsæt linket, og tilføj kalenderen.",
+            "På iPhone skal du åbne Kalender og trykke på Kalendere. Vælg Tilføj kalender og derefter Tilføj abonnementskalender. Indsæt linket og følg vejledningen. Vælg iCloud, hvis du vil have abonnementet på enheder, der bruger den samme Apple-konto."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Tjek manglende poster",
+          "paragraphs": [
+            "Tjek begivenheden i Schoology først. Sørg derefter for, at abonnementet er synligt på den korrekte Google- eller Apple-konto. Hvis hændelsen har ændret sig for nylig, skal du tjekke Schoology direkte for den seneste frist."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vil ændringer i min personlige kalender opdatere Schoology?",
+          "answer": "Abonnementet viser datoer fra Schoology. Tjek opgaven i Schoology for den officielle deadline og afleveringsstatus."
+        }
+      ]
+    },
+    "fi": {
+      "title": "Schoology-kalenterin lisääminen Google- tai Apple-kalenteriin",
+      "description": "Ota kalenterin jakaminen käyttöön Schoology:ssä, kopioi iCal-linkki ja tilaa Google-kalenterissa tai Apple-kalenterissa. Opi tarkistamaan, jos päivämäärät puuttuvat.",
+      "intro": "Kalenteritilauksen avulla näet Schoology-kurssien päivämäärät ja tapahtumat jo tarkistamassasi kalenterissa. Aloita ottamalla käyttöön kalenterin jakaminen Schoology-tilillä, joka näyttää kyseiset tapahtumat.",
+      "answer": "Avaa Schoology:n Asetukset nimesi valikosta. Etsi Jaa Schoology -kalenteri, valitse Ota käyttöön ja kopioi iCal-linkki. Lisää linkki käyttämällä URL-osoitteesta Google-kalenterissa tai Lisää tilauskalenteri iPhonessa.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Hanki Schoology iCal -linkki",
+          "paragraphs": [
+            "Schoology vaatii vähintään yhden kalenterimerkinnän, ennen kuin jakaminen toimii. Pidä iCal-linkki yksityisenä."
+          ],
+          "steps": [
+            "Kirjaudu sisään Schoology:ään selaimessa. Avaa nimesi vieressä oleva valikko ja valitse Asetukset.",
+            "Etsi Jaa Schoology -kalenteri ja valitse Ota käyttöön. Kopioi näkyviin tuleva iCal-linkki."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Tilaa Google-kalenterissa tai Apple-kalenterissa",
+          "paragraphs": [
+            "Avaa Google-kalenteri tietokoneella. Valitse Muut kalenterit -kohdan vierestä plus, valitse URL-osoitteesta, liitä linkki ja lisää kalenteri.",
+            "Avaa iPhonessa Kalenteri ja napauta Kalenterit. Valitse Lisää kalenteri ja sitten Lisää tilauskalenteri. Liitä linkki ja seuraa ohjeita. Valitse iCloud, jos haluat tilauksen laitteissa, jotka käyttävät samaa Apple-tiliä."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Tarkista puuttuvat merkinnät",
+          "paragraphs": [
+            "Tarkista tapahtuma ensin Schoology:stä. Varmista sitten, että tilaus näkyy oikealla Google- tai Apple-tilillä. Jos tapahtuma on muuttunut äskettäin, tarkista viimeisin määräaika suoraan Schoology:stä."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Päivitetäänkö henkilökohtaisen kalenteriini muutokset Schoology?",
+          "answer": "Tilaus näyttää päivämäärät alkaen Schoology. Tarkista tehtävästä Schoology:ssä virallinen määräaika ja lähetystila."
+        }
+      ]
+    },
+    "el": {
+      "title": "Πώς να προσθέσετε το ημερολόγιό σας Schoology στο Ημερολόγιο Google ή στο Ημερολόγιο της Apple",
+      "description": "Ενεργοποιήστε την κοινή χρήση ημερολογίου στο Schoology, αντιγράψτε τον σύνδεσμο iCal και εγγραφείτε στο Ημερολόγιο Google ή στο Ημερολόγιο της Apple. Μάθετε τι πρέπει να ελέγξετε εάν λείπουν ημερομηνίες.",
+      "intro": "Μια συνδρομή ημερολογίου σάς επιτρέπει να βλέπετε ημερομηνίες και συμβάντα μαθημάτων Schoology στο ημερολόγιο που έχετε ήδη ελέγξει. Ξεκινήστε ενεργοποιώντας την κοινή χρήση ημερολογίου στον λογαριασμό Schoology που εμφανίζει αυτά τα συμβάντα.",
+      "answer": "Στο Schoology, ανοίξτε τις Ρυθμίσεις από το μενού δίπλα στο όνομά σας. Βρείτε την επιλογή κοινής χρήσης του ημερολογίου Schoology, επιλέξτε Ενεργοποίηση και αντιγράψτε τον σύνδεσμο iCal. Στο Ημερολόγιο Google επιλέξτε Από τη διεύθυνση URL ή προσθέστε ένα ημερολόγιο συνδρομής στο iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Αποκτήστε τον σύνδεσμο Schoology iCal",
+          "paragraphs": [
+            "Το Schoology απαιτεί τουλάχιστον μία καταχώριση ημερολογίου πριν από την κοινή χρήση. Διατηρήστε τον σύνδεσμο iCal ιδιωτικό."
+          ],
+          "steps": [
+            "Συνδεθείτε στο Schoology σε ένα πρόγραμμα περιήγησης. Ανοίξτε το μενού δίπλα στο όνομά σας και επιλέξτε Ρυθμίσεις.",
+            "Βρείτε την επιλογή κοινής χρήσης του ημερολογίου Schoology και επιλέξτε Ενεργοποίηση. Αντιγράψτε τον σύνδεσμο iCal που εμφανίζεται."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Εγγραφείτε στο Ημερολόγιο Google ή στο Ημερολόγιο της Apple",
+          "paragraphs": [
+            "Σε υπολογιστή, ανοίξτε το Ημερολόγιο Google. Επιλέξτε το συν δίπλα στην επιλογή Άλλα ημερολόγια, επιλέξτε Από τη διεύθυνση URL, επικολλήστε τον σύνδεσμο και προσθέστε το ημερολόγιο.",
+            "Στο iPhone, ανοίξτε το Ημερολόγιο και πατήστε Ημερολόγια. Επιλέξτε Προσθήκη ημερολογίου και, στη συνέχεια, Προσθήκη ημερολογίου συνδρομής. Επικολλήστε τον σύνδεσμο και ακολουθήστε τις οδηγίες. Επιλέξτε iCloud εάν θέλετε τη συνδρομή σε συσκευές που χρησιμοποιούν τον ίδιο λογαριασμό Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Ελέγξτε τις καταχωρήσεις που λείπουν",
+          "paragraphs": [
+            "Ελέγξτε πρώτα το συμβάν στο Schoology. Στη συνέχεια, βεβαιωθείτε ότι η συνδρομή είναι ορατή στον σωστό λογαριασμό Google ή Apple. Εάν το συμβάν άλλαξε πρόσφατα, ελέγξτε απευθείας το Schoology για την πιο πρόσφατη προθεσμία."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Θα ενημερωθούν οι αλλαγές στο προσωπικό μου ημερολόγιο Schoology;",
+          "answer": "Η συνδρομή εμφανίζει ημερομηνίες από το Schoology. Ελέγξτε την εργασία στο Schoology για την επίσημη προθεσμία και την κατάσταση υποβολής."
+        }
+      ]
+    },
+    "hu": {
+      "title": "A Schoology naptár hozzáadása a Google Naptárhoz vagy az Apple Naptárhoz",
+      "description": "Engedélyezze a naptármegosztást a Schoology alkalmazásban, másolja ki az iCal hivatkozást, és iratkozzon fel a Google Naptárban vagy az Apple Calendarban. Ismerje meg, mit érdemes ellenőrizni, ha hiányoznak a dátumok.",
+      "intro": "A naptár-előfizetéssel megtekintheti a Schoology kurzus dátumait és eseményeit a már ellenőrzött naptárban. Először kapcsolja be a naptármegosztást az eseményeket megjelenítő Schoology fiókban.",
+      "answer": "A Schoology felületén nyissa meg a neve melletti menüből a Beállításokat. Keresse meg a Schoology-naptár megosztását, válassza az Engedélyezés lehetőséget, és másolja ki az iCal-linket. A Google Naptárban az URL-ből lehetőséggel, iPhone-on pedig az Előfizetett naptár hozzáadása lehetőséggel adja hozzá a linket.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Szerezze be a Schoology iCal hivatkozást",
+          "paragraphs": [
+            "A Schoology megosztásához legalább egy naptárbejegyzés szükséges. Az iCal linket tartsa privátban."
+          ],
+          "steps": [
+            "Jelentkezzen be a Schoology szolgáltatásba egy böngészőben. Nyissa meg a neve melletti menüt, és válassza a Beállítások lehetőséget.",
+            "Keresse meg a Schoology naptár megosztása lehetőséget, és válassza az Engedélyezés lehetőséget. Másolja ki a megjelenő iCal hivatkozást."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Iratkozzon fel a Google Naptárban vagy az Apple Calendarban",
+          "paragraphs": [
+            "Számítógépen nyissa meg a Google Naptárt. Jelölje be a pluszjelet az Egyéb naptárak mellett, válassza az URL-ből lehetőséget, illessze be a hivatkozást, és adja hozzá a naptárt.",
+            "Az iPhone készüléken nyissa meg a Naptár alkalmazást, és koppintson a Naptárak elemre. Válassza a Naptár hozzáadása, majd az Előfizetési naptár hozzáadása lehetőséget. Illessze be a linket, és kövesse az utasításokat. Válassza a iCloud lehetőséget, ha ugyanazt az Apple fiókot használó eszközökön szeretné előfizetni."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Ellenőrizze a hiányzó bejegyzéseket",
+          "paragraphs": [
+            "Először ellenőrizze az eseményt a Schoology-ben. Ezután győződjön meg arról, hogy az előfizetés látható a megfelelő Google- vagy Apple-fiókban. Ha az esemény a közelmúltban megváltozott, ellenőrizze közvetlenül a Schoology-t a legkésőbbi esedékességért."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Frissülnek-e a személyes naptáramban bekövetkezett változások a Schoology számban?",
+          "answer": "Az előfizetés a Schoology dátumait jeleníti meg. Tekintse meg a Schoology-ben található feladatot a hivatalos határidővel és a beküldés állapotával kapcsolatban."
+        }
+      ]
+    },
+    "ms": {
+      "title": "Cara menambah kalendar Schoology anda pada Kalendar Google atau Kalendar Apple",
+      "description": "Dayakan perkongsian kalendar dalam Schoology, salin pautan iCal dan langgan dalam Kalendar Google atau Kalendar Apple. Ketahui perkara yang perlu diperiksa jika tarikh tiada.",
+      "intro": "Langganan kalendar membolehkan anda melihat tarikh dan acara kursus Schoology dalam kalendar yang telah anda semak. Mulakan dengan menghidupkan perkongsian kalendar dalam akaun Schoology yang menunjukkan acara tersebut.",
+      "answer": "Dalam Schoology, buka Tetapan daripada menu dengan nama anda. Cari Kongsi Kalendar Schoology Anda, pilih Dayakan, dan salin pautan iCal. Tambahkan pautan itu menggunakan URL Daripada dalam Kalendar Google atau Tambah Kalendar Langganan pada iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Dapatkan pautan iCal Schoology",
+          "paragraphs": [
+            "Schoology memerlukan sekurang-kurangnya satu entri kalendar sebelum perkongsian berfungsi. Pastikan pautan iCal peribadi."
+          ],
+          "steps": [
+            "Log masuk ke Schoology dalam penyemak imbas. Buka menu di sebelah nama anda dan pilih Tetapan.",
+            "Cari Kongsi Kalendar Schoology Anda dan pilih Dayakan. Salin pautan iCal yang muncul."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Langgan dalam Kalendar Google atau Kalendar Apple",
+          "paragraphs": [
+            "Pada komputer, buka Kalendar Google. Pilih tambah di sebelah Kalendar lain, pilih Daripada URL, tampal pautan dan tambah kalendar.",
+            "Pada iPhone, buka Kalendar dan ketik Kalendar. Pilih Tambah Kalendar, kemudian Tambah Kalendar Langganan. Tampal pautan dan ikut gesaan. Pilih iCloud jika anda mahu langganan pada peranti yang menggunakan Akaun Apple yang sama."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Semak entri yang tiada",
+          "paragraphs": [
+            "Semak acara di Schoology dahulu. Kemudian pastikan langganan kelihatan dalam akaun Google atau Apple yang betul. Jika acara berubah baru-baru ini, semak terus Schoology untuk masa yang ditetapkan terkini."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Adakah perubahan dalam kalendar peribadi saya kemas kini Schoology?",
+          "answer": "Langganan memaparkan tarikh dari Schoology. Semak tugasan dalam Schoology untuk tarikh akhir rasmi dan status penyerahan."
+        }
+      ]
+    },
+    "nb": {
+      "title": "Slik legger du til Schoology-kalenderen din i Google Kalender eller Apple-kalender",
+      "description": "Aktiver kalenderdeling i Schoology, kopier iCal-koblingen og abonner i Google Kalender eller Apple Kalender. Finn ut hva du skal sjekke hvis datoer mangler.",
+      "intro": "Et kalenderabonnement lar deg se Schoology kursdatoer og hendelser i kalenderen du allerede sjekker. Start med å slå på kalenderdeling i Schoology-kontoen som viser disse hendelsene.",
+      "answer": "I Schoology åpner du Innstillinger fra menyen med navnet ditt. Finn Del din Schoology-kalender, velg Aktiver og kopier iCal-koblingen. Legg til den koblingen ved å bruke Fra URL i Google Kalender eller Legg til abonnementskalender på iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Få Schoology iCal-lenken",
+          "paragraphs": [
+            "Schoology krever minst én kalenderoppføring før deling av verk. Hold iCal-koblingen privat."
+          ],
+          "steps": [
+            "Logg på Schoology i en nettleser. Åpne menyen ved siden av navnet ditt og velg Innstillinger.",
+            "Finn Del din Schoology-kalender og velg Aktiver. Copy the iCal link that appears."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonner i Google Kalender eller Apple Kalender",
+          "paragraphs": [
+            "Åpne Google Kalender på en datamaskin. Velg plusset ved siden av Andre kalendere, velg Fra URL, lim inn koblingen og legg til kalenderen.",
+            "Åpne Kalender på iPhone og trykk på Kalendere. Velg Legg til kalender og deretter Legg til abonnementskalender. Lim inn lenken og følg anvisningene. Velg iCloud hvis du vil se kalenderen på enheter som bruker samme Apple-konto."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Sjekk manglende oppføringer",
+          "paragraphs": [
+            "Check the event in Schoology first. Sørg deretter for at abonnementet er synlig i riktig Google- eller Apple-konto. Hvis hendelsen nylig har endret seg, sjekk Schoology direkte for siste frist."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vil endringer i min personlige kalender oppdatere Schoology?",
+          "answer": "Abonnementet viser datoer fra Schoology. Sjekk oppgaven i Schoology for offisiell frist og innleveringsstatus."
+        }
+      ]
+    },
+    "ro": {
+      "title": "Cum să adăugați calendarul Schoology la Google Calendar sau Apple Calendar",
+      "description": "Activați partajarea calendarului în Schoology, copiați linkul iCal și abonați-vă în Google Calendar sau Apple Calendar. Aflați ce să verificați dacă lipsesc datele.",
+      "intro": "Un abonament la calendar vă permite să vedeți datele cursurilor și evenimentele Schoology în calendarul pe care îl verificați deja. Începeți prin a activa partajarea calendarului în contul Schoology care afișează acele evenimente.",
+      "answer": "În Schoology, deschideți Setări din meniul după numele dvs. Găsiți Partajați calendarul dvs. Schoology, selectați Activare și copiați linkul iCal. Adăugați acel link utilizând De la URL în Google Calendar sau Adăugați un calendar de abonament pe iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Obțineți linkul Schoology iCal",
+          "paragraphs": [
+            "Schoology necesită cel puțin o intrare în calendar înainte de a partaja lucrări. Păstrați legătura iCal privată."
+          ],
+          "steps": [
+            "Conectați-vă la Schoology într-un browser. Deschide meniul de lângă numele tău și alege Setări.",
+            "Găsiți Partajați calendarul dvs. Schoology și selectați Activați. Copiați linkul iCal care apare."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Abonați-vă în Google Calendar sau Apple Calendar",
+          "paragraphs": [
+            "Pe un computer, deschide Google Calendar. Selectați plusul de lângă Alte calendare, alegeți Din URL, inserați linkul și adăugați calendarul.",
+            "Pe iPhone, deschideți Calendar și atingeți Calendare. Alegeți Adăugare calendar, apoi Adăugare calendar de abonament. Lipiți linkul și urmați instrucțiunile. Alegeți iCloud dacă doriți abonamentul pe dispozitive care folosesc același cont Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Verificați intrările lipsă",
+          "paragraphs": [
+            "Verificați mai întâi evenimentul în Schoology. Apoi asigurați-vă că abonamentul este vizibil în contul Google sau Apple corect. Dacă evenimentul s-a schimbat recent, verificați direct Schoology pentru cel mai recent termen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Modificările din calendarul meu personal vor actualiza Schoology?",
+          "answer": "Abonamentul afișează datele de la Schoology. Verificați tema în Schoology pentru termenul limită oficial și starea depunerii."
+        }
+      ]
+    },
+    "hr": {
+      "title": "Kako dodati svoj Schoology kalendar u Google kalendar ili Apple kalendar",
+      "description": "Omogućite dijeljenje kalendara u Schoology, kopirajte iCal vezu i pretplatite se na Google kalendar ili Apple kalendar. Saznajte što provjeriti ako datumi nedostaju.",
+      "intro": "Pretplata na kalendar omogućuje vam da vidite datume i događaje tečajeva Schoology u kalendaru koji već provjerite. Započnite uključivanjem dijeljenja kalendara na Schoology računu koji prikazuje te događaje.",
+      "answer": "U Schoologyju otvorite Postavke iz izbornika pokraj svojeg imena. Pronađite opciju za dijeljenje Schoology kalendara, odaberite Omogući i kopirajte iCal vezu. Dodajte vezu u Google kalendaru odabirom S URL-a ili na iPhoneu dodavanjem pretplatničkog kalendara.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Preuzmite Schoology iCal vezu",
+          "paragraphs": [
+            "Schoology zahtijeva barem jedan unos u kalendar prije nego što dijeljenje počne. Držite iCal vezu privatnom."
+          ],
+          "steps": [
+            "Prijavite se na Schoology u pregledniku. Otvorite izbornik pored svog imena i odaberite Postavke.",
+            "Pronađite opciju za dijeljenje Schoology kalendara i odaberite Omogući. Kopirajte iCal vezu koja se pojavi."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Pretplatite se na Google kalendar ili Apple kalendar",
+          "paragraphs": [
+            "Na računalu otvorite Google kalendar. Kliknite znak plus pokraj stavke Ostali kalendari, odaberite S URL-a, zalijepite vezu i dodajte kalendar.",
+            "Na iPhoneu otvorite Kalendar i dodirnite Kalendari. Odaberite Dodaj kalendar, a zatim Dodaj pretplatnički kalendar. Zalijepite vezu i slijedite upute. Odaberite iCloud ako želite pretplatu na uređajima koji upotrebljavaju isti Apple račun."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Provjerite unose koji nedostaju",
+          "paragraphs": [
+            "Prvo provjerite događaj u Schoology. Then make sure the subscription is visible in the correct Google or Apple account. If the event changed recently, check Schoology directly for the latest due time."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Hoće li se promjene u mojem osobnom kalendaru prenijeti u Schoology?",
+          "answer": "Pretplata prikazuje datume od Schoology. Provjerite zadatak u Schoology za službeni rok i status predaje."
+        }
+      ]
+    },
+    "sk": {
+      "title": "Ako pridať svoj kalendár Schoology do Kalendára Google alebo Kalendára Apple",
+      "description": "Povoľte zdieľanie kalendára v Schoology, skopírujte odkaz iCal a prihláste sa na odber v Kalendári Google alebo Kalendári Apple. Zistite, čo skontrolovať, ak chýbajú dátumy.",
+      "intro": "Predplatné kalendára vám umožní vidieť dátumy a udalosti kurzov Schoology v kalendári, ktorý už kontrolujete. Začnite zapnutím zdieľania kalendára v účte Schoology, ktorý zobrazuje tieto udalosti.",
+      "answer": "V Schoology otvorte Nastavenia z ponuky podľa svojho mena. Nájdite Zdieľať svoj kalendár Schoology, vyberte možnosť Povoliť a skopírujte odkaz iCal. Pridajte tento odkaz pomocou Od URL v Kalendári Google alebo Pridať kalendár odberov na iPhone.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Získajte odkaz Schoology iCal",
+          "paragraphs": [
+            "Schoology vyžaduje na zdieľanie aspoň jeden záznam v kalendári. Ponechajte odkaz iCal súkromný."
+          ],
+          "steps": [
+            "Prihláste sa do Schoology v prehliadači. Otvorte ponuku vedľa svojho mena a vyberte položku Nastavenia.",
+            "Nájdite položku Zdieľať svoj kalendár Schoology a vyberte možnosť Povoliť. Skopírujte odkaz iCal, ktorý sa zobrazí."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Prihláste sa na odber v Kalendári Google alebo Kalendári Apple",
+          "paragraphs": [
+            "V počítači otvorte Kalendár Google. Vyberte znamienko plus vedľa položky Iné kalendáre, vyberte položku Z adresy URL, prilepte prepojenie a pridajte kalendár.",
+            "Na iPhone otvorte Kalendár a klepnite na Kalendáre. Vyberte Pridať kalendár a potom Pridať kalendár odberov. Vložte odkaz a postupujte podľa pokynov. Vyberte iCloud, ak chcete predplatné na zariadeniach s rovnakým účtom Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Skontrolujte chýbajúce položky",
+          "paragraphs": [
+            "Najprv skontrolujte udalosť v Schoology. Potom sa uistite, že predplatné je viditeľné v správnom účte Google alebo Apple. Ak sa udalosť nedávno zmenila, skontrolujte priamo Schoology, kde nájdete najneskorší termín."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Budú zmeny v mojom osobnom kalendári aktualizovať Schoology?",
+          "answer": "Predplatné zobrazuje dátumy od Schoology. Skontrolujte zadanie v Schoology pre oficiálny termín uzávierky a stav odovzdania."
+        }
+      ]
+    },
+    "sl": {
+      "title": "Kako dodati koledar Schoology v Google Koledar ali Apple Koledar",
+      "description": "Omogočite skupno rabo koledarja v Schoology, kopirajte povezavo iCal in se naročite v Google Calendar ali Apple Calendar. Naučite se, kaj preveriti, če datumi manjkajo.",
+      "intro": "Naročnina na koledar vam omogoča ogled datumov in dogodkov tečajev Schoology v koledarju, ki ste ga že preverili. Začnite tako, da vklopite skupno rabo koledarja v računu Schoology, ki prikazuje te dogodke.",
+      "answer": "V Schoologyju v meniju ob svojem imenu odprite Nastavitve. Poiščite možnost za skupno rabo koledarja Schoology, izberite Omogoči in kopirajte povezavo iCal. V Google Koledarju izberite Iz URL-ja, v aplikaciji Koledar v iPhonu pa dodajte naročniški koledar.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Pridobite povezavo Schoology iCal",
+          "paragraphs": [
+            "Schoology requires at least one calendar entry before sharing works. Naj bo povezava iCal zasebna."
+          ],
+          "steps": [
+            "Prijavite se v Schoology v brskalniku. Open the menu next to your name and choose Settings.",
+            "Poiščite Delite svoj koledar Schoology in izberite Omogoči. Kopirajte povezavo iCal, ki se prikaže."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Naročite se v Google Calendar ali Apple Calendar",
+          "paragraphs": [
+            "V računalniku odprite Google Koledar. Izberite plus zraven Drugi koledarji, izberite Iz URL-ja, prilepite povezavo in dodajte koledar.",
+            "V iPhonu odprite Koledar in tapnite Koledarji. Izberite Dodaj koledar in nato Dodaj naročniški koledar. Prilepite povezavo in sledite navodilom. Izberite iCloud, če želite naročnino na napravah, ki uporabljajo isti račun Apple."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "Preverite manjkajoče vnose",
+          "paragraphs": [
+            "Najprej preveri dogodek v Schoology. Nato se prepričajte, da je naročnina vidna v pravem računu Google ali Apple. Če se je dogodek pred kratkim spremenil, preverite neposredno Schoology za zadnji rok."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ali bodo spremembe v mojem osebnem koledarju posodobile Schoology?",
+          "answer": "Naročnina prikazuje datume od Schoology. Za uradni rok in status oddaje preverite nalogo v Schoology."
+        }
+      ]
+    },
+    "gu": {
+      "title": "તમારા Schoology કેલેન્ડરને ગૂગલ કેલેન્ડર અથવા એપલ કેલેન્ડરમાં કેવી રીતે ઉમેરવું",
+      "description": "Schoology માં કૅલેન્ડર શેરિંગ સક્ષમ કરો, iCal લિંક કૉપિ કરો અને Google કૅલેન્ડર અથવા Apple કૅલેન્ડરમાં સબ્સ્ક્રાઇબ કરો. જો તારીખો ખૂટે છે તો શું તપાસવું તે જાણો.",
+      "intro": "કૅલેન્ડર સબ્સ્ક્રિપ્શન તમને Schoology કોર્સની તારીખો અને તમે પહેલેથી જ તપાસો છો તે કૅલેન્ડરમાં ઇવેન્ટ્સ જોવા દે છે. Schoology એકાઉન્ટમાં કૅલેન્ડર શેરિંગ ચાલુ કરીને શરૂ કરો જે તે ઇવેન્ટ્સ બતાવે છે.",
+      "answer": "Schoology માં, તમારા નામ દ્વારા મેનુમાંથી સેટિંગ્સ ખોલો. તમારું Schoology કેલેન્ડર શેર કરો શોધો, સક્ષમ કરો પસંદ કરો અને iCal લિંકની નકલ કરો. Google કેલેન્ડરમાં URL નો ઉપયોગ કરીને તે લિંક ઉમેરો અથવા iPhone પર સબસ્ક્રિપ્શન કેલેન્ડર ઉમેરો.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal લિંક મેળવો",
+          "paragraphs": [
+            "Schoology ને શેરિંગ કામ કરતા પહેલા ઓછામાં ઓછી એક કેલેન્ડર એન્ટ્રીની જરૂર છે. iCal લિંક ખાનગી રાખો."
+          ],
+          "steps": [
+            "બ્રાઉઝરમાં Schoology માં સાઇન ઇન કરો. તમારા નામની બાજુમાં મેનૂ ખોલો અને સેટિંગ્સ પસંદ કરો.",
+            "તમારું Schoology કેલેન્ડર શેર કરો અને સક્ષમ કરો પસંદ કરો. દેખાતી iCal લિંકને કૉપિ કરો."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "ગૂગલ કેલેન્ડર અથવા એપલ કેલેન્ડરમાં સબ્સ્ક્રાઇબ કરો",
+          "paragraphs": [
+            "કમ્પ્યુટર પર, Google Calendar ખોલો. અન્ય કૅલેન્ડર્સની બાજુમાં વત્તા પસંદ કરો, URLમાંથી પસંદ કરો, લિંક પેસ્ટ કરો અને કૅલેન્ડર ઉમેરો.",
+            "iPhone પર, કૅલેન્ડર ખોલો અને કૅલેન્ડર્સ પર ટૅપ કરો. કેલેન્ડર ઉમેરો પસંદ કરો, પછી સબસ્ક્રિપ્શન કેલેન્ડર ઉમેરો. લિંક પેસ્ટ કરો અને પ્રોમ્પ્ટ્સને અનુસરો. જો તમે સમાન Apple એકાઉન્ટનો ઉપયોગ કરીને ઉપકરણો પર સબ્સ્ક્રિપ્શન ઇચ્છતા હોવ તો iCloud પસંદ કરો."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ગુમ થયેલ એન્ટ્રીઓ તપાસો",
+          "paragraphs": [
+            "પહેલા Schoology માં ઇવેન્ટ તપાસો. પછી ખાતરી કરો કે સબ્સ્ક્રિપ્શન યોગ્ય Google અથવા Apple એકાઉન્ટમાં દેખાય છે. જો ઇવેન્ટ તાજેતરમાં બદલાઈ હોય, તો નવીનતમ નિયત સમય માટે સીધા જ Schoology તપાસો."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "શું મારા વ્યક્તિગત કેલેન્ડર અપડેટ Schoology માં ફેરફાર થશે?",
+          "answer": "સબ્સ્ક્રિપ્શન Schoology થી તારીખો દર્શાવે છે. સત્તાવાર સમયમર્યાદા અને સબમિશન સ્થિતિ માટે Schoology માં સોંપણી તપાસો."
+        }
+      ]
+    },
+    "kn": {
+      "title": "ನಿಮ್ಮ Schoology ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು Google ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ Apple ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಹೇಗೆ ಸೇರಿಸುವುದು",
+      "description": "Schoology ನಲ್ಲಿ ಕ್ಯಾಲೆಂಡರ್ ಹಂಚಿಕೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ, iCal ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ ಮತ್ತು Google ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ Apple ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಚಂದಾದಾರರಾಗಿ. ದಿನಾಂಕಗಳು ಕಾಣೆಯಾಗಿದೆಯೇ ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸುವುದು ಏನು ಎಂದು ತಿಳಿಯಿರಿ.",
+      "intro": "ಕ್ಯಾಲೆಂಡರ್ ಚಂದಾದಾರಿಕೆಯು ನೀವು ಈಗಾಗಲೇ ಪರಿಶೀಲಿಸಿರುವ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ Schoology ಕೋರ್ಸ್ ದಿನಾಂಕಗಳು ಮತ್ತು ಈವೆಂಟ್‌ಗಳನ್ನು ನೋಡಲು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ. ಆ ಘಟನೆಗಳನ್ನು ತೋರಿಸುವ Schoology ಖಾತೆಯಲ್ಲಿ ಕ್ಯಾಲೆಂಡರ್ ಹಂಚಿಕೆಯನ್ನು ಆನ್ ಮಾಡುವ ಮೂಲಕ ಪ್ರಾರಂಭಿಸಿ.",
+      "answer": "Schoology ನಲ್ಲಿ, ನಿಮ್ಮ ಹೆಸರಿನ ಮೆನುವಿನಿಂದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ. ನಿಮ್ಮ Schoology ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ ಅನ್ನು ಹುಡುಕಿ, ಸಕ್ರಿಯಗೊಳಿಸಿ ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು iCal ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ. Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ URL ನಿಂದ ಆ ಲಿಂಕ್ ಅನ್ನು ಸೇರಿಸಿ ಅಥವಾ iPhone ನಲ್ಲಿ ಚಂದಾದಾರಿಕೆ ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal ಲಿಂಕ್ ಪಡೆಯಿರಿ",
+          "paragraphs": [
+            "Schoology ಕೃತಿಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಮೊದಲು ಕನಿಷ್ಠ ಒಂದು ಕ್ಯಾಲೆಂಡರ್ ನಮೂದು ಅಗತ್ಯವಿದೆ. iCal ಲಿಂಕ್ ಅನ್ನು ಖಾಸಗಿಯಾಗಿ ಇರಿಸಿ."
+          ],
+          "steps": [
+            "ಬ್ರೌಸರ್‌ನಲ್ಲಿ Schoology ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ನಿಮ್ಮ ಹೆಸರಿನ ಮುಂದೆ ಮೆನು ತೆರೆಯಿರಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+            "ನಿಮ್ಮ Schoology ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ ಮತ್ತು ಸಕ್ರಿಯಗೊಳಿಸಿ ಆಯ್ಕೆಮಾಡಿ. ಕಾಣಿಸಿಕೊಳ್ಳುವ iCal ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ Apple ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಚಂದಾದಾರರಾಗಿ",
+          "paragraphs": [
+            "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ, Google ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ. ಇತರೆ ಕ್ಯಾಲೆಂಡರ್‌ಗಳ ಪಕ್ಕದಲ್ಲಿರುವ ಪ್ಲಸ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, URL ನಿಂದ ಆಯ್ಕೆಮಾಡಿ, ಲಿಂಕ್ ಅನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ.",
+            "iPhone ನಲ್ಲಿ, ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್‌ಗಳನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸು ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಚಂದಾದಾರಿಕೆ ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ. ಲಿಂಕ್ ಅನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಅನುಸರಿಸಿ. ಅದೇ Apple ಖಾತೆಯನ್ನು ಬಳಸುವ ಸಾಧನಗಳಲ್ಲಿ ನೀವು ಚಂದಾದಾರಿಕೆಯನ್ನು ಬಯಸಿದರೆ iCloud ಆಯ್ಕೆಮಾಡಿ."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ಕಾಣೆಯಾದ ನಮೂದುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+          "paragraphs": [
+            "Schoology ನಲ್ಲಿ ಈವೆಂಟ್ ಅನ್ನು ಮೊದಲು ಪರಿಶೀಲಿಸಿ. ನಂತರ ಚಂದಾದಾರಿಕೆಯು ಸರಿಯಾದ Google ಅಥವಾ Apple ಖಾತೆಯಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಈವೆಂಟ್ ಇತ್ತೀಚೆಗೆ ಬದಲಾಗಿದ್ದರೆ, ಇತ್ತೀಚಿನ ಕಾರಣಕ್ಕಾಗಿ ನೇರವಾಗಿ Schoology ಅನ್ನು ಪರಿಶೀಲಿಸಿ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ನನ್ನ ವೈಯಕ್ತಿಕ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳು Schoology ಅನ್ನು ನವೀಕರಿಸುತ್ತದೆಯೇ?",
+          "answer": "ಚಂದಾದಾರಿಕೆಯು Schoology ನಿಂದ ದಿನಾಂಕಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. ಅಧಿಕೃತ ಗಡುವು ಮತ್ತು ಸಲ್ಲಿಕೆ ಸ್ಥಿತಿಗಾಗಿ Schoology ನಲ್ಲಿ ನಿಯೋಜನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+        }
+      ]
+    },
+    "ml": {
+      "title": "നിങ്ങളുടെ Schoology കലണ്ടർ Google കലണ്ടറിലേക്കോ Apple കലണ്ടറിലേക്കോ എങ്ങനെ ചേർക്കാം",
+      "description": "Schoology-ൽ കലണ്ടർ പങ്കിടൽ പ്രവർത്തനക്ഷമമാക്കുക, iCal ലിങ്ക് പകർത്തുക, Google കലണ്ടറിലോ Apple കലണ്ടറിലോ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക. തീയതികൾ നഷ്‌ടമായെങ്കിൽ എന്തെല്ലാം പരിശോധിക്കണമെന്ന് അറിയുക.",
+      "intro": "നിങ്ങൾ ഇതിനകം പരിശോധിച്ച Schoology കോഴ്‌സ് തീയതികളും ഇവൻ്റുകളും കലണ്ടറിൽ കാണാൻ ഒരു കലണ്ടർ സബ്‌സ്‌ക്രിപ്‌ഷൻ നിങ്ങളെ അനുവദിക്കുന്നു. ആ ഇവൻ്റുകൾ കാണിക്കുന്ന Schoology അക്കൗണ്ടിൽ കലണ്ടർ പങ്കിടൽ ഓണാക്കി ആരംഭിക്കുക.",
+      "answer": "Schoology-ൽ, മെനുവിൽ നിന്ന് നിങ്ങളുടെ പേരിൽ ക്രമീകരണങ്ങൾ തുറക്കുക. നിങ്ങളുടെ Schoology കലണ്ടർ പങ്കിടുക കണ്ടെത്തുക, പ്രവർത്തനക്ഷമമാക്കുക തിരഞ്ഞെടുക്കുക, iCal ലിങ്ക് പകർത്തുക. Google കലണ്ടറിൽ നിന്നുള്ള URL ഉപയോഗിച്ച് ആ ലിങ്ക് ചേർക്കുക അല്ലെങ്കിൽ iPhone-ൽ സബ്‌സ്‌ക്രിപ്‌ഷൻ കലണ്ടർ ചേർക്കുക.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal ലിങ്ക് നേടുക",
+          "paragraphs": [
+            "Schoology-ന് പ്രവൃത്തികൾ പങ്കിടുന്നതിന് മുമ്പ് കുറഞ്ഞത് ഒരു കലണ്ടർ എൻട്രി ആവശ്യമാണ്. iCal ലിങ്ക് സ്വകാര്യമായി സൂക്ഷിക്കുക."
+          ],
+          "steps": [
+            "ഒരു ബ്രൗസറിൽ Schoology-ലേക്ക് സൈൻ ഇൻ ചെയ്യുക. നിങ്ങളുടെ പേരിന് അടുത്തുള്ള മെനു തുറന്ന് ക്രമീകരണങ്ങൾ തിരഞ്ഞെടുക്കുക.",
+            "നിങ്ങളുടെ Schoology കലണ്ടർ പങ്കിടുക കണ്ടെത്തി പ്രവർത്തനക്ഷമമാക്കുക തിരഞ്ഞെടുക്കുക. ദൃശ്യമാകുന്ന iCal ലിങ്ക് പകർത്തുക."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google കലണ്ടറിലോ Apple കലണ്ടറിലോ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക",
+          "paragraphs": [
+            "ഒരു കമ്പ്യൂട്ടറിൽ, Google കലണ്ടർ തുറക്കുക. മറ്റ് കലണ്ടറുകൾക്ക് അടുത്തുള്ള പ്ലസ് തിരഞ്ഞെടുക്കുക, URL-ൽ നിന്ന് തിരഞ്ഞെടുക്കുക, ലിങ്ക് ഒട്ടിക്കുക, കലണ്ടർ ചേർക്കുക.",
+            "iPhone-ൽ, കലണ്ടർ തുറന്ന് കലണ്ടറുകൾ ടാപ്പ് ചെയ്യുക. കലണ്ടർ ചേർക്കുക തിരഞ്ഞെടുക്കുക, തുടർന്ന് സബ്സ്ക്രിപ്ഷൻ കലണ്ടർ ചേർക്കുക. ലിങ്ക് ഒട്ടിച്ച് നിർദ്ദേശങ്ങൾ പാലിക്കുക. ഒരേ Apple അക്കൗണ്ട് ഉപയോഗിക്കുന്ന ഉപകരണങ്ങളിൽ നിങ്ങൾക്ക് സബ്‌സ്‌ക്രിപ്‌ഷൻ വേണമെങ്കിൽ iCloud തിരഞ്ഞെടുക്കുക."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "വിട്ടുപോയ എൻട്രികൾ പരിശോധിക്കുക",
+          "paragraphs": [
+            "ആദ്യം Schoology-ൽ ഇവൻ്റ് പരിശോധിക്കുക. തുടർന്ന് ശരിയായ Google അല്ലെങ്കിൽ Apple അക്കൗണ്ടിൽ സബ്‌സ്‌ക്രിപ്‌ഷൻ ദൃശ്യമാണെന്ന് ഉറപ്പാക്കുക. ഇവൻ്റ് അടുത്തിടെ മാറിയെങ്കിൽ, ഏറ്റവും പുതിയ നിശ്ചിത സമയത്തിനായി നേരിട്ട് Schoology പരിശോധിക്കുക."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "എൻ്റെ സ്വകാര്യ കലണ്ടറിലെ മാറ്റങ്ങൾ Schoology അപ്ഡേറ്റ് ചെയ്യുമോ?",
+          "answer": "സബ്‌സ്‌ക്രിപ്‌ഷൻ Schoology-ൽ നിന്നുള്ള തീയതികൾ പ്രദർശിപ്പിക്കുന്നു. ഔദ്യോഗിക സമയപരിധിക്കും സമർപ്പിക്കൽ നിലയ്ക്കും Schoology-ലെ അസൈൻമെൻ്റ് പരിശോധിക്കുക."
+        }
+      ]
+    },
+    "mr": {
+      "title": "तुमचे Schoology कॅलेंडर Google Calendar किंवा Apple Calendar मध्ये कसे जोडावे",
+      "description": "Schoology मध्ये कॅलेंडर शेअरिंग सक्षम करा, iCal लिंक कॉपी करा आणि Google Calendar किंवा Apple Calendar मध्ये सदस्यता घ्या. तारखा गहाळ असल्यास काय तपासायचे ते जाणून घ्या.",
+      "intro": "कॅलेंडर सबस्क्रिप्शन तुम्हाला Schoology कोर्सच्या तारखा आणि तुम्ही आधीच तपासत असलेल्या कॅलेंडरमधील कार्यक्रम पाहू देते. त्या इव्हेंट्स दाखवणाऱ्या Schoology खात्यामध्ये कॅलेंडर शेअरिंग चालू करून सुरुवात करा.",
+      "answer": "Schoology मध्ये, तुमच्या नावाने मेनूमधून सेटिंग्ज उघडा. तुमचे Schoology कॅलेंडर शेअर करा शोधा, सक्षम करा निवडा आणि iCal लिंक कॉपी करा. Google Calendar मधील URL वापरून ती लिंक जोडा किंवा iPhone वर सबस्क्रिप्शन कॅलेंडर जोडा.",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal लिंक मिळवा",
+          "paragraphs": [
+            "Schoology ला काम शेअर करण्यापूर्वी किमान एक कॅलेंडर एंट्री आवश्यक आहे. iCal लिंक खाजगी ठेवा."
+          ],
+          "steps": [
+            "ब्राउझरमध्ये Schoology मध्ये साइन इन करा. तुमच्या नावापुढील मेनू उघडा आणि सेटिंग्ज निवडा.",
+            "तुमचे Schoology कॅलेंडर सामायिक करा शोधा आणि सक्षम करा निवडा. दिसणारी iCal लिंक कॉपी करा."
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "Google Calendar किंवा Apple Calendar मध्ये सदस्यता घ्या",
+          "paragraphs": [
+            "संगणकावर, Google Calendar उघडा. इतर कॅलेंडरच्या पुढील प्लस निवडा, URL मधून निवडा, लिंक पेस्ट करा आणि कॅलेंडर जोडा.",
+            "iPhone वर, Calendar उघडा आणि Calendar वर टॅप करा. कॅलेंडर जोडा निवडा, त्यानंतर सबस्क्रिप्शन कॅलेंडर जोडा. लिंक पेस्ट करा आणि सूचनांचे अनुसरण करा. तुम्हाला समान Apple खाते वापरणाऱ्या डिव्हाइसवर सदस्यता हवी असल्यास iCloud निवडा."
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "गहाळ नोंदी तपासा",
+          "paragraphs": [
+            "प्रथम Schoology मधील इव्हेंट तपासा. नंतर सदस्यता योग्य Google किंवा Apple खात्यामध्ये दृश्यमान असल्याचे सुनिश्चित करा. कार्यक्रम अलीकडे बदलला असल्यास, नवीनतम देय वेळेसाठी थेट Schoology तपासा."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "माझ्या वैयक्तिक कॅलेंडरमध्ये Schoology अपडेट होईल का?",
+          "answer": "सदस्यता Schoology च्या तारखा दाखवते. अधिकृत अंतिम मुदत आणि सबमिशन स्थितीसाठी Schoology मधील असाइनमेंट तपासा."
+        }
+      ]
+    },
+    "or": {
+      "title": "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର କିମ୍ବା ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ଆପଣଙ୍କର Schoology କ୍ୟାଲେଣ୍ଡରକୁ କିପରି ଯୋଡାଯାଏ |",
+      "description": "Schoology ରେ କ୍ୟାଲେଣ୍ଡର ଅଂଶୀଦାର ସକ୍ଷମ କରନ୍ତୁ, iCal ଲିଙ୍କକୁ କପି କରନ୍ତୁ ଏବଂ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର କିମ୍ବା ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ | ତାରିଖଗୁଡିକ ହଜିଯାଇଛି କି ନାହିଁ ଯାଞ୍ଚ କରିବାକୁ ଶିଖନ୍ତୁ |",
+      "intro": "ଏକ କ୍ୟାଲେଣ୍ଡର ସବସ୍କ୍ରିପସନ୍ ଆପଣଙ୍କୁ Schoology ପାଠ୍ୟ ତାରିଖ ଏବଂ ଇଭେଣ୍ଟଗୁଡ଼ିକୁ ଆପଣ ପୂର୍ବରୁ ଯାଞ୍ଚ କରୁଥିବା କ୍ୟାଲେଣ୍ଡରରେ ଦେଖିବା ପାଇଁ ଦେଇଥାଏ | Schoology ଆକାଉଣ୍ଟରେ କ୍ୟାଲେଣ୍ଡର ଅଂଶୀଦାର ଟର୍ନ୍ ଅନ୍ କରି ଆରମ୍ଭ କରନ୍ତୁ ଯାହା ସେହି ଘଟଣାଗୁଡ଼ିକୁ ଦର୍ଶାଏ |",
+      "answer": "Schoology ରେ, ଆପଣଙ୍କ ନାମରୁ ମେନୁରୁ ସେଟିଂସମୂହ ଖୋଲନ୍ତୁ | ଆପଣଙ୍କର Schoology କ୍ୟାଲେଣ୍ଡର ଅଂଶୀଦାର କରନ୍ତୁ, ସକ୍ଷମ କରନ୍ତୁ ଏବଂ iCal ଲିଙ୍କକୁ କପି କରନ୍ତୁ | ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରରେ URL ରୁ ବ୍ୟବହାର କରି ସେହି ଲିଙ୍କ୍ ଯୋଡନ୍ତୁ କିମ୍ବା ଆଇଫୋନରେ ସବସ୍କ୍ରିପସନ୍ କ୍ୟାଲେଣ୍ଡର ଯୋଡନ୍ତୁ |",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal ଲିଙ୍କ୍ ପାଆନ୍ତୁ |",
+          "paragraphs": [
+            "କାର୍ଯ୍ୟ ବାଣ୍ଟିବା ପୂର୍ବରୁ Schoology ଅତିକମରେ ଗୋଟିଏ କ୍ୟାଲେଣ୍ଡର ପ୍ରବେଶ ଆବଶ୍ୟକ କରେ | ICal ଲିଙ୍କକୁ ବ୍ୟକ୍ତିଗତ ରଖନ୍ତୁ |"
+          ],
+          "steps": [
+            "ଏକ ବ୍ରାଉଜରରେ Schoology କୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ | ଆପଣଙ୍କ ନାମ ପାଖରେ ଥିବା ମେନୁ ଖୋଲନ୍ତୁ ଏବଂ ସେଟିଂସମୂହ ବାଛନ୍ତୁ |",
+            "ଆପଣଙ୍କର Schoology କ୍ୟାଲେଣ୍ଡର ଅଂଶୀଦାର କରନ୍ତୁ ଏବଂ ସକ୍ଷମ କରନ୍ତୁ ଚୟନ କରନ୍ତୁ | ଦୃଶ୍ୟମାନ ହେଉଥିବା iCal ଲିଙ୍କ୍ କପି କରନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର କିମ୍ବା ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଏକ କମ୍ପ୍ୟୁଟରରେ, ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ | ଅନ୍ୟ କ୍ୟାଲେଣ୍ଡରଗୁଡ଼ିକର ପରବର୍ତ୍ତୀ ପ୍ଲସ୍ ଚୟନ କରନ୍ତୁ, URL ରୁ ବାଛନ୍ତୁ, ଲିଙ୍କ୍ ଲେପନ କରନ୍ତୁ ଏବଂ କ୍ୟାଲେଣ୍ଡର ଯୋଡନ୍ତୁ |",
+            "ଆଇଫୋନରେ, କ୍ୟାଲେଣ୍ଡର ଖୋଲ ଏବଂ କ୍ୟାଲେଣ୍ଡର ଟ୍ୟାପ୍ କର | କ୍ୟାଲେଣ୍ଡର ଯୋଡନ୍ତୁ ବାଛନ୍ତୁ, ତାପରେ ସଦସ୍ୟତା କ୍ୟାଲେଣ୍ଡର ଯୋଡନ୍ତୁ | ଲିଙ୍କ୍ ଲେପନ କରନ୍ତୁ ଏବଂ ପ୍ରମ୍ପ୍ଟଗୁଡିକ ଅନୁସରଣ କରନ୍ତୁ | ଯଦି ଆପଣ ସମାନ ଆପଲ୍ ଆକାଉଣ୍ଟ୍ ବ୍ୟବହାର କରୁଥିବା ଡିଭାଇସରେ ସବସ୍କ୍ରିପସନ୍ ଚାହୁଁଛନ୍ତି ତେବେ iCloud ବାଛନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ନିଖୋଜ ଏଣ୍ଟ୍ରିଗୁଡିକ ଯାଞ୍ଚ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ପ୍ରଥମେ Schoology ରେ ଇଭେଣ୍ଟ ଯାଞ୍ଚ କରନ୍ତୁ | ତା’ପରେ ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ସବସ୍କ୍ରିପସନ୍ ସଠିକ୍ ଗୁଗୁଲ୍ କିମ୍ବା ଆପଲ୍ ଆକାଉଣ୍ଟରେ ଦୃଶ୍ୟମାନ ହେଉଛି | ଯଦି ଇଭେଣ୍ଟ ସମ୍ପ୍ରତି ବଦଳିଛି, ନୂତନ ସମୟ ପାଇଁ ସିଧାସଳଖ Schoology ଯାଞ୍ଚ କରନ୍ତୁ |"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ମୋର ବ୍ୟକ୍ତିଗତ କ୍ୟାଲେଣ୍ଡରରେ Schoology ଅଦ୍ୟତନ ହେବ କି?",
+          "answer": "ସଦସ୍ୟତା Schoology ରୁ ତାରିଖ ପ୍ରଦର୍ଶନ କରେ | ସରକାରୀ ସମୟସୀମା ଏବଂ ଦାଖଲ ସ୍ଥିତି ପାଇଁ Schoology ରେ ଆସାଇନମେଣ୍ଟ ଯାଞ୍ଚ କରନ୍ତୁ |"
+        }
+      ]
+    },
+    "pa": {
+      "title": "ਆਪਣੇ Schoology ਕੈਲੰਡਰ ਨੂੰ ਗੂਗਲ ਕੈਲੰਡਰ ਜਾਂ ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ ਕਿਵੇਂ ਜੋੜਨਾ ਹੈ",
+      "description": "Schoology ਵਿੱਚ ਕੈਲੰਡਰ ਸ਼ੇਅਰਿੰਗ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ, iCal ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ, ਅਤੇ Google ਕੈਲੰਡਰ ਜਾਂ ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ ਗਾਹਕ ਬਣੋ। ਇਹ ਜਾਣੋ ਕਿ ਕੀ ਤਾਰੀਖਾਂ ਗੁੰਮ ਹਨ ਜਾਂ ਨਹੀਂ।",
+      "intro": "ਇੱਕ ਕੈਲੰਡਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਤੁਹਾਨੂੰ Schoology ਕੋਰਸ ਦੀਆਂ ਤਾਰੀਖਾਂ ਅਤੇ ਕੈਲੰਡਰ ਵਿੱਚ ਇਵੈਂਟਾਂ ਨੂੰ ਦੇਖਣ ਦਿੰਦਾ ਹੈ ਜਿਸਦੀ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਜਾਂਚ ਕਰਦੇ ਹੋ। Schoology ਖਾਤੇ ਵਿੱਚ ਕੈਲੰਡਰ ਸ਼ੇਅਰਿੰਗ ਨੂੰ ਚਾਲੂ ਕਰਕੇ ਸ਼ੁਰੂ ਕਰੋ ਜੋ ਉਹਨਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।",
+      "answer": "Schoology ਵਿੱਚ, ਆਪਣੇ ਨਾਮ ਦੁਆਰਾ ਮੀਨੂ ਤੋਂ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ। ਆਪਣਾ Schoology ਕੈਲੰਡਰ ਸਾਂਝਾ ਕਰੋ, ਯੋਗ ਚੁਣੋ, ਅਤੇ iCal ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ। ਗੂਗਲ ਕੈਲੰਡਰ ਵਿੱਚ URL ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਉਸ ਲਿੰਕ ਨੂੰ ਸ਼ਾਮਲ ਕਰੋ ਜਾਂ iPhone 'ਤੇ ਗਾਹਕੀ ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ।",
+      "sections": [
+        {
+          "id": "get-link",
+          "heading": "Schoology iCal ਲਿੰਕ ਪ੍ਰਾਪਤ ਕਰੋ",
+          "paragraphs": [
+            "Schoology ਨੂੰ ਸਾਂਝਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਕੈਲੰਡਰ ਐਂਟਰੀ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ। iCal ਲਿੰਕ ਨੂੰ ਨਿੱਜੀ ਰੱਖੋ।"
+          ],
+          "steps": [
+            "ਇੱਕ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ Schoology ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ। ਆਪਣੇ ਨਾਮ ਦੇ ਅੱਗੇ ਮੀਨੂ ਖੋਲ੍ਹੋ ਅਤੇ ਸੈਟਿੰਗਾਂ ਚੁਣੋ।",
+            "ਆਪਣਾ Schoology ਕੈਲੰਡਰ ਸਾਂਝਾ ਕਰੋ ਅਤੇ ਯੋਗ ਚੁਣੋ। ਦਿਖਾਈ ਦੇਣ ਵਾਲੇ iCal ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ।"
+          ]
+        },
+        {
+          "id": "subscribe",
+          "heading": "ਗੂਗਲ ਕੈਲੰਡਰ ਜਾਂ ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ ਗਾਹਕ ਬਣੋ",
+          "paragraphs": [
+            "ਕੰਪਿਊਟਰ 'ਤੇ, Google ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ। ਹੋਰ ਕੈਲੰਡਰਾਂ ਦੇ ਅੱਗੇ ਪਲੱਸ ਚੁਣੋ, URL ਤੋਂ ਚੁਣੋ, ਲਿੰਕ ਪੇਸਟ ਕਰੋ, ਅਤੇ ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ।",
+            "ਆਈਫੋਨ 'ਤੇ, ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ ਅਤੇ ਕੈਲੰਡਰ 'ਤੇ ਟੈਪ ਕਰੋ। ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ ਚੁਣੋ, ਫਿਰ ਗਾਹਕੀ ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ। ਲਿੰਕ ਪੇਸਟ ਕਰੋ ਅਤੇ ਪ੍ਰੋਂਪਟ ਦੀ ਪਾਲਣਾ ਕਰੋ। iCloud ਚੁਣੋ ਜੇਕਰ ਤੁਸੀਂ ਉਸੇ ਐਪਲ ਖਾਤੇ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਡਿਵਾਈਸਾਂ 'ਤੇ ਗਾਹਕੀ ਚਾਹੁੰਦੇ ਹੋ।"
+          ]
+        },
+        {
+          "id": "troubleshoot",
+          "heading": "ਗੁੰਮ ਐਂਟਰੀਆਂ ਦੀ ਜਾਂਚ ਕਰੋ",
+          "paragraphs": [
+            "ਪਹਿਲਾਂ Schoology ਵਿੱਚ ਘਟਨਾ ਦੀ ਜਾਂਚ ਕਰੋ. ਫਿਰ ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਗਾਹਕੀ ਸਹੀ Google ਜਾਂ Apple ਖਾਤੇ ਵਿੱਚ ਦਿਖਾਈ ਦੇ ਰਹੀ ਹੈ। ਜੇ ਘਟਨਾ ਹਾਲ ਹੀ ਵਿੱਚ ਬਦਲ ਗਈ ਹੈ, ਤਾਂ ਨਵੀਨਤਮ ਨਿਯਤ ਸਮੇਂ ਲਈ ਸਿੱਧੇ Schoology ਦੀ ਜਾਂਚ ਕਰੋ।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ਕੀ ਮੇਰੇ ਨਿੱਜੀ ਕੈਲੰਡਰ ਅਪਡੇਟ Schoology ਵਿੱਚ ਬਦਲਾਅ ਹੋਵੇਗਾ?",
+          "answer": "ਗਾਹਕੀ Schoology ਤੋਂ ਤਾਰੀਖਾਂ ਨੂੰ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦੀ ਹੈ। ਅਧਿਕਾਰਤ ਅੰਤਮ ਤਾਰੀਖ ਅਤੇ ਸਬਮਿਸ਼ਨ ਸਥਿਤੀ ਲਈ Schoology ਵਿੱਚ ਅਸਾਈਨਮੈਂਟ ਦੀ ਜਾਂਚ ਕਰੋ।"
+        }
+      ]
+    }
+  }
+}

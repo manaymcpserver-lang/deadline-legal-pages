@@ -382,7 +382,7 @@
       "method": "Complete AI-assisted translations with author review and independent in-session review of dates, blocking, platform and break semantics. Slovenian bypass wording corrected; not native-speaker certification."
     },
     "canvas-calendar.json": {
-      "sha256": "dd9759cd805d46348f2061e184af5c6c3694ece27eae677a9d87ccfe01eedcf7",
+      "sha256": "4f09cef9094ae7f6d47a7d3c7f9a480a24640ab90f18a0106cbce6c81ec139b6",
       "status": "reviewed",
       "locales": [
         "en",
@@ -488,7 +488,7 @@
       ]
     },
     "blackboard-calendar.json": {
-      "sha256": "81502d08e388cf4595d5458c18395b536f0cd73dd1cb41de329fe67008c3839c",
+      "sha256": "32eca2261b7b9cb03aa2fb66e04dcd7a07936ea7682b73b2b3610aa61b706d2e",
       "status": "reviewed",
       "locales": [
         "en",
@@ -595,6 +595,59 @@
     },
     "moodle-calendar.json": {
       "sha256": "8246aa2cc512860a0d68d55c0f280ce5945289cddbdf8ab54f56e32574d5cbba",
+      "status": "reviewed",
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ar",
+        "zh-Hans",
+        "pt-BR",
+        "pt-PT",
+        "de",
+        "ja",
+        "id",
+        "ru",
+        "ko",
+        "it",
+        "tr",
+        "vi",
+        "pl",
+        "fa",
+        "th",
+        "nl",
+        "uk",
+        "bn",
+        "ur",
+        "ta",
+        "te",
+        "zh-Hant",
+        "he",
+        "fil",
+        "cs",
+        "sv",
+        "ca",
+        "da",
+        "fi",
+        "el",
+        "hu",
+        "ms",
+        "nb",
+        "ro",
+        "hr",
+        "sk",
+        "sl",
+        "gu",
+        "kn",
+        "ml",
+        "mr",
+        "or",
+        "pa"
+      ]
+    },
+    "schoology-calendar.json": {
+      "sha256": "d4b7c8674674e4e827bbf0b1f75f95f19a75731d8fadc9eb67333ce92ac5e08c",
       "status": "reviewed",
       "locales": [
         "en",
