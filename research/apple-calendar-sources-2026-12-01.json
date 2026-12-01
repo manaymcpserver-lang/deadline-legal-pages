@@ -1,0 +1,38 @@
+{
+  "researched": "2026-12-01",
+  "method": "Production link audit, Google Autocomplete for local-language terminology, and reciprocal alternate checks against Apple Support.",
+  "volume_data": null,
+  "observations": [
+    {
+      "market": "es-ES",
+      "input": "cómo suscribirse a un calendario en iphone",
+      "suggestions": ["como suscribirse a un calendario en iphone"]
+    },
+    {
+      "market": "ar-SA",
+      "input": "اشتراك تقويم ايفون",
+      "suggestions": []
+    },
+    {
+      "market": "ja-JP",
+      "input": "カレンダー 照会 iphone",
+      "selected_suggestions": ["iphone カレンダー 照会 url", "iphone カレンダー 照会 追加"]
+    },
+    {
+      "market": "de-DE",
+      "input": "iphone kalender abonnieren",
+      "selected_suggestions": ["iphone kalender abonnieren", "iphone ical kalender abonnieren"]
+    }
+  ],
+  "pages": [
+    "/guides/add-blackboard-calendar-to-apple-google-calendar/",
+    "/guides/add-schoology-calendar-to-google-calendar-apple/"
+  ],
+  "finding": "All 12 sampled production guide pages linked to the English Apple Support article, including locales with an official equivalent.",
+  "scope": "Link each guide directly to the equivalent Apple Support article in 30 non-English locales. Each destination returned HTTP 200 with a matching page language, a self-canonical URL and a reciprocal alternate to the English article. Keep the language-tagged English link when no equivalent was verified.",
+  "sources": [
+    "https://github.com/AgriciDaniel/chatgpt-seo",
+    "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+    "https://support.apple.com/en-us/102301"
+  ]
+}

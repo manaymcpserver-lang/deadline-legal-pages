@@ -306,5 +306,127 @@
       "url": "https://support.google.com/calendar/answer/37118?hl=mr",
       "label": "Google Calendar मध्ये इव्हेंट इंपोर्ट करा"
     }
+  },
+  "https://support.apple.com/en-us/102301": {
+    "es": {
+      "url": "https://support.apple.com/es-es/102301",
+      "label": "Añadir suscripciones a calendarios en iCloud"
+    },
+    "fr": {
+      "url": "https://support.apple.com/fr-fr/102301",
+      "label": "Ajouter des abonnements à des calendriers dans iCloud"
+    },
+    "ar": {
+      "url": "https://support.apple.com/ar-sa/102301",
+      "label": "إضافة اشتراكات التقويم في iCloud"
+    },
+    "zh-Hans": {
+      "url": "https://support.apple.com/zh-cn/102301",
+      "label": "在 iCloud 中添加日历订阅"
+    },
+    "pt-BR": {
+      "url": "https://support.apple.com/pt-br/102301",
+      "label": "Adicionar assinaturas de calendário no iCloud"
+    },
+    "pt-PT": {
+      "url": "https://support.apple.com/pt-pt/102301",
+      "label": "Adicionar assinaturas de calendário no iCloud"
+    },
+    "de": {
+      "url": "https://support.apple.com/de-de/102301",
+      "label": "Kalenderabonnements in iCloud hinzufügen"
+    },
+    "ja": {
+      "url": "https://support.apple.com/ja-jp/102301",
+      "label": "iCloudに照会カレンダーを追加する"
+    },
+    "id": {
+      "url": "https://support.apple.com/id-id/102301",
+      "label": "Menambahkan langganan kalender di iCloud"
+    },
+    "ru": {
+      "url": "https://support.apple.com/ru-ru/102301",
+      "label": "Добавление подписок на календари в iCloud"
+    },
+    "ko": {
+      "url": "https://support.apple.com/ko-kr/102301",
+      "label": "iCloud에 캘린더 구독 추가하기"
+    },
+    "it": {
+      "url": "https://support.apple.com/it-it/102301",
+      "label": "Aggiungere iscrizioni ai calendari in iCloud"
+    },
+    "tr": {
+      "url": "https://support.apple.com/tr-tr/102301",
+      "label": "Takvim aboneliklerini iCloud'a ekleme"
+    },
+    "vi": {
+      "url": "https://support.apple.com/vi-vn/102301",
+      "label": "Thêm mục đăng ký lịch trong iCloud"
+    },
+    "pl": {
+      "url": "https://support.apple.com/pl-pl/102301",
+      "label": "Dodawanie subskrypcji kalendarza w iCloud"
+    },
+    "th": {
+      "url": "https://support.apple.com/th-th/102301",
+      "label": "เพิ่มการสมัครรับปฏิทินใน iCloud"
+    },
+    "nl": {
+      "url": "https://support.apple.com/nl-nl/102301",
+      "label": "Agenda-abonnementen toevoegen in iCloud"
+    },
+    "uk": {
+      "url": "https://support.apple.com/uk-ua/102301",
+      "label": "Як додати підписні календарі в iCloud"
+    },
+    "zh-Hant": {
+      "url": "https://support.apple.com/zh-tw/102301",
+      "label": "在 iCloud 中加入行事曆訂閱資訊"
+    },
+    "he": {
+      "url": "https://support.apple.com/he-il/102301",
+      "label": "הוספת מינויים ללוחות שנה ב-iCloud"
+    },
+    "cs": {
+      "url": "https://support.apple.com/cs-cz/102301",
+      "label": "Přidání odběrů kalendáře na iCloudu"
+    },
+    "sv": {
+      "url": "https://support.apple.com/sv-se/102301",
+      "label": "Lägga till kalenderabonnemang på iCloud"
+    },
+    "da": {
+      "url": "https://support.apple.com/da-dk/102301",
+      "label": "Tilføj kalenderabonnementer i iCloud"
+    },
+    "fi": {
+      "url": "https://support.apple.com/fi-fi/102301",
+      "label": "Kalenteritilauksien lisääminen iCloudiin"
+    },
+    "el": {
+      "url": "https://support.apple.com/el-gr/102301",
+      "label": "Προσθήκη συνδρομών ημερολογίου στο iCloud"
+    },
+    "hu": {
+      "url": "https://support.apple.com/hu-hu/102301",
+      "label": "Naptár-feliratkozások hozzáadása az iCloudban"
+    },
+    "nb": {
+      "url": "https://support.apple.com/no-no/102301",
+      "label": "Legg til kalenderabonnementer i iCloud"
+    },
+    "ro": {
+      "url": "https://support.apple.com/ro-ro/102301",
+      "label": "Adăugarea abonamentelor Calendar în iCloud"
+    },
+    "hr": {
+      "url": "https://support.apple.com/hr-hr/102301",
+      "label": "Dodajte pretplate na kalendar na iCloud"
+    },
+    "sk": {
+      "url": "https://support.apple.com/sk-sk/102301",
+      "label": "Pridanie odberov kalendára do iCloudu"
+    }
   }
 }
