@@ -5,7 +5,7 @@
   "uiSha256": "d1c511340528b58c8054628055b8821e1befc721c7e1b7b3d73319493bcec684",
   "files": {
     "canvas.json": {
-      "sha256": "43282ea98b8d21838b8d699b39f7777c2650e5fac04680cac94c353dc0a14bc2",
+      "sha256": "1174d11b8dc4dc5469e3bfecc4384986332e826124f35d6c67386378d4758f83",
       "status": "reviewed",
       "locales": [
         "en",
@@ -382,7 +382,7 @@
       "method": "Complete AI-assisted translations with author review and independent in-session review of dates, blocking, platform and break semantics. Slovenian bypass wording corrected; not native-speaker certification."
     },
     "canvas-calendar.json": {
-      "sha256": "4f09cef9094ae7f6d47a7d3c7f9a480a24640ab90f18a0106cbce6c81ec139b6",
+      "sha256": "5ae9539b2be4cb851e99d056f3a9648461d548e55ec4c80ff428909a6ad62214",
       "status": "reviewed",
       "locales": [
         "en",
