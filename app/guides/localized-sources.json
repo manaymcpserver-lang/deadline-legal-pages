@@ -428,5 +428,205 @@
       "url": "https://support.apple.com/sk-sk/102301",
       "label": "Pridanie odberov kalendára do iCloudu"
     }
+  },
+  "https://community.instructure.com/en/en/kb/articles/661207-how-do-i-view-assignments-as-a-student": {
+    "da": {
+      "url": "https://community.instructure.com/da/da/kb/articles/661207-hvordan-ser-jeg-opgaver-som-studerende",
+      "label": "Hvordan ser jeg opgaver som studerende?"
+    },
+    "de": {
+      "url": "https://community.instructure.com/de/de/kb/articles/661207-wie-kann-ich-als-student-meine-aufgaben-einsehen",
+      "label": "Wie kann ich als Student meine Aufgaben einsehen?"
+    },
+    "es": {
+      "url": "https://community.instructure.com/es/es/kb/articles/661207-como-puedo-ver-las-tareas-como-estudiante",
+      "label": "¿Cómo puedo ver las tareas como estudiante?"
+    },
+    "fr": {
+      "url": "https://community.instructure.com/fr/fr/kb/articles/661207-comment-puis-je-consulter-mes-devoirs-en-tant-quetudiant",
+      "label": "Comment puis-je consulter mes devoirs en tant qu'étudiant ?"
+    },
+    "it": {
+      "url": "https://community.instructure.com/it/it/kb/articles/661207-come-posso-visualizzare-i-compiti-assegnati-in-qualita-di-studente",
+      "label": "Come posso visualizzare i compiti assegnati in qualità di studente?"
+    },
+    "nl": {
+      "url": "https://community.instructure.com/nl/nl/kb/articles/661207-hoe-kijk-ik-als-student-naar-opdrachten",
+      "label": "Hoe kijk ik als student naar opdrachten?"
+    },
+    "nb": {
+      "url": "https://community.instructure.com/no/no/kb/articles/661207-hvordan-ser-jeg-oppgaver-som-student",
+      "label": "Hvordan ser jeg oppgaver som student?"
+    },
+    "pt-BR": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/661207-como-posso-visualizar-as-tarefas-enquanto-aluno",
+      "label": "Como posso visualizar as tarefas enquanto aluno?"
+    },
+    "pt-PT": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/661207-como-posso-visualizar-as-tarefas-enquanto-aluno",
+      "label": "Como posso visualizar as tarefas enquanto aluno?"
+    },
+    "sv": {
+      "url": "https://community.instructure.com/sv/sv/kb/articles/661207-hur-ser-jag-uppgifter-som-student",
+      "label": "Hur ser jag uppgifter som student?"
+    },
+    "zh-Hans": {
+      "url": "https://community.instructure.com/zh/zh/kb/articles/661207-%E4%BD%9C%E4%B8%BA%E5%AD%A6%E7%94%9F-%E6%88%91%E5%BA%94%E8%AF%A5%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E4%BD%9C%E4%B8%9A",
+      "label": "学生如何在 Canvas 中查看作业"
+    },
+    "th": {
+      "url": "https://community.instructure.com/th/th/kb/articles/661207-%E0%B9%83%E0%B8%99%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%B0%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%A7%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
+      "label": "วิธีดูงานที่ได้รับมอบหมายใน Canvas สำหรับนักเรียน"
+    }
+  },
+  "https://community.instructure.com/en/en/kb/articles/660663-what-is-the-difference-between-assignment-due-dates-and-availability-dates": {
+    "da": {
+      "url": "https://community.instructure.com/da/da/kb/articles/660663-hvad-er-forskellen-mellem-afleveringsfrister-og-tilgaengelighedsdatoer-for-opgaver",
+      "label": "Hvad er forskellen mellem afleveringsfrister og tilgængelighedsdatoer for opgaver?"
+    },
+    "de": {
+      "url": "https://community.instructure.com/de/de/kb/articles/660663-worin-besteht-der-unterschied-zwischen-abgabeterminen-fuer-aufgaben-und-verfuegbarkeitsterminen",
+      "label": "Worin besteht der Unterschied zwischen Abgabeterminen für Aufgaben und Verfügbarkeitsterminen?"
+    },
+    "es": {
+      "url": "https://community.instructure.com/es/es/kb/articles/660663-cual-es-la-diferencia-entre-las-fechas-limite-de-entrega-de-tareas-y-las-fechas-de-disponibilidad",
+      "label": "¿Cuál es la diferencia entre las fechas límite de entrega de tareas y las fechas de disponibilidad?"
+    },
+    "fr": {
+      "url": "https://community.instructure.com/fr/fr/kb/articles/660663-quelle-est-la-difference-entre-les-dates-de-remise-des-travaux-et-les-dates-de-disponibilite",
+      "label": "Quelle est la différence entre les dates de remise des travaux et les dates de disponibilité ?"
+    },
+    "it": {
+      "url": "https://community.instructure.com/it/it/kb/articles/660663-qual-e-la-differenza-tra-le-date-di-scadenza-dei-compiti-e-le-date-di-disponibilita",
+      "label": "Qual è la differenza tra le date di scadenza dei compiti e le date di disponibilità?"
+    },
+    "nl": {
+      "url": "https://community.instructure.com/nl/nl/kb/articles/660663-wat-is-het-verschil-tussen-een-deadline-voor-een-opdracht-en-beschikbaarheidsdata",
+      "label": "Wat is het verschil tussen een deadline voor een opdracht en beschikbaarheidsdata?"
+    },
+    "nb": {
+      "url": "https://community.instructure.com/no/no/kb/articles/660663-hva-er-forskjellen-mellom-innleveringsfrister-og-tilgjengelighetsdatoer-for-oppgaver",
+      "label": "Hva er forskjellen mellom innleveringsfrister og tilgjengelighetsdatoer for oppgaver?"
+    },
+    "pt-BR": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/660663-qual-a-diferenca-entre-datas-de-entrega-de-tarefas-e-datas-de-disponibilidade",
+      "label": "Qual a diferença entre datas de entrega de tarefas e datas de disponibilidade?"
+    },
+    "pt-PT": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/660663-qual-a-diferenca-entre-datas-de-entrega-de-tarefas-e-datas-de-disponibilidade",
+      "label": "Qual a diferença entre datas de entrega de tarefas e datas de disponibilidade?"
+    },
+    "sv": {
+      "url": "https://community.instructure.com/sv/sv/kb/articles/660663-vad-aer-skillnaden-mellan-foerfallodatum-foer-uppgifter-och-tillgaenglighetsdatum",
+      "label": "Vad är skillnaden mellan förfallodatum för uppgifter och tillgänglighetsdatum?"
+    },
+    "zh-Hans": {
+      "url": "https://community.instructure.com/zh/zh/kb/articles/660663-%E4%BD%9C%E4%B8%9A%E6%88%AA%E6%AD%A2%E6%97%A5%E6%9C%9F%E5%92%8C%E4%BD%9C%E4%B8%9A%E5%AE%8C%E6%88%90%E6%97%A5%E6%9C%9F%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB",
+      "label": "Canvas 作业的截止日期与可提交时段"
+    },
+    "th": {
+      "url": "https://community.instructure.com/th/th/kb/articles/660663-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%9A%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%95%E0%B8%81%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
+      "label": "วันครบกำหนดส่งงานและวันที่พร้อมรับงานแตกต่างกันอย่างไร?"
+    }
+  },
+  "https://community.instructure.com/en/en/kb/articles/662797-how-do-i-subscribe-to-the-calendar-feed-using-google-calendar": {
+    "da": {
+      "url": "https://community.instructure.com/da/da/kb/articles/662797-hvordan-abonnerer-jeg-pa-kalenderfeedet-ved-hjaelp-af-google-kalender",
+      "label": "Hvordan abonnerer jeg på kalenderfeedet ved hjælp af Google Kalender?"
+    },
+    "de": {
+      "url": "https://community.instructure.com/de/de/kb/articles/662797-wie-kann-ich-den-kalender-feed-mit-google-kalender-abonnieren",
+      "label": "Wie kann ich den Kalender-Feed mit Google Kalender abonnieren?"
+    },
+    "es": {
+      "url": "https://community.instructure.com/es/es/kb/articles/662797-como-me-suscribo-al-feed-del-calendario-usando-google-calendar",
+      "label": "¿Cómo me suscribo al feed del calendario usando Google Calendar?"
+    },
+    "fr": {
+      "url": "https://community.instructure.com/fr/fr/kb/articles/662797-comment-puis-je-mabonner-au-flux-agenda-via-google-agenda",
+      "label": "Comment puis-je m'abonner au flux Agenda via Google Agenda ?"
+    },
+    "it": {
+      "url": "https://community.instructure.com/it/it/kb/articles/662797-come-faccio-ad-iscrivermi-al-feed-del-calendario-utilizzando-google-calendar",
+      "label": "Come faccio ad iscrivermi al feed del calendario utilizzando Google Calendar?"
+    },
+    "nl": {
+      "url": "https://community.instructure.com/nl/nl/kb/articles/662797-hoe-kan-ik-me-abonneren-op-de-agendafeed-via-google-agenda",
+      "label": "Hoe kan ik me abonneren op de agendafeed via Google Agenda?"
+    },
+    "nb": {
+      "url": "https://community.instructure.com/no/no/kb/articles/662797-hvordan-abonnerer-jeg-pa-kalenderfeeden-med-google-kalender",
+      "label": "Hvordan abonnerer jeg på kalenderfeeden med Google Kalender?"
+    },
+    "pt-BR": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/662797-como-faco-para-assinar-o-feed-do-calendario-usando-o-google-agenda",
+      "label": "Como faço para assinar o feed do Calendário usando o Google Agenda?"
+    },
+    "pt-PT": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/662797-como-faco-para-assinar-o-feed-do-calendario-usando-o-google-agenda",
+      "label": "Como faço para assinar o feed do Calendário usando o Google Agenda?"
+    },
+    "sv": {
+      "url": "https://community.instructure.com/sv/sv/kb/articles/662797-hur-prenumererar-jag-pa-kalenderfloedet-med-google-kalender",
+      "label": "Hur prenumererar jag på kalenderflödet med Google Kalender?"
+    },
+    "zh-Hans": {
+      "url": "https://community.instructure.com/zh/zh/kb/articles/662797-%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-google-%E6%97%A5%E5%8E%86%E8%AE%A2%E9%98%85%E6%97%A5%E5%8E%86%E6%8E%A8%E9%80%81",
+      "label": "如何在 Google 日历中订阅 Canvas 日历"
+    },
+    "th": {
+      "url": "https://community.instructure.com/th/th/kb/articles/662797-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-google-calendar-%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
+      "label": "ฉันจะสมัครรับข้อมูลปฏิทินผ่าน Google Calendar ได้อย่างไร?"
+    }
+  },
+  "https://community.instructure.com/en/en/kb/articles/662804-how-do-i-view-the-calendar-ical-feed-to-import-and-subscribe-to-an-external-calendar": {
+    "da": {
+      "url": "https://community.instructure.com/da/da/kb/articles/662804-hvordan-kan-jeg-se-kalender-ical-feedet-for-at-importere-og-abonnere-pa-en-ekstern-kalender",
+      "label": "Hvordan kan jeg se Kalender iCal-feedet for at importere og abonnere på en ekstern kalender?"
+    },
+    "de": {
+      "url": "https://community.instructure.com/de/de/kb/articles/662804-wie-kann-ich-den-ical-kalenderfeed-anzeigen-um-einen-externen-kalender-zu-importieren-und-zu-abonnieren",
+      "label": "Wie kann ich den iCal-Kalenderfeed anzeigen, um einen externen Kalender zu importieren und zu abonnieren?"
+    },
+    "es": {
+      "url": "https://community.instructure.com/es/es/kb/articles/662804-como-puedo-ver-el-feed-ical-del-calendario-para-importar-y-suscribirme-a-un-calendario-externo",
+      "label": "¿Cómo puedo ver el feed iCal del calendario para importar y suscribirme a un calendario externo?"
+    },
+    "fr": {
+      "url": "https://community.instructure.com/fr/fr/kb/articles/662804-comment-puis-je-consulter-le-flux-ical-du-calendrier-pour-importer-et-mabonner-a-un-calendrier-externe",
+      "label": "Comment puis-je consulter le flux iCal du calendrier pour importer et m'abonner à un calendrier externe ?"
+    },
+    "it": {
+      "url": "https://community.instructure.com/it/it/kb/articles/662804-come-faccio-a-visualizzare-il-feed-ical-del-calendario-per-importare-e-iscrivermi-a-un-calendario-esterno",
+      "label": "Come faccio a visualizzare il feed iCal del calendario per importare e iscrivermi a un calendario esterno?"
+    },
+    "nl": {
+      "url": "https://community.instructure.com/nl/nl/kb/articles/662804-hoe-kan-ik-de-ical-kalenderfeed-bekijken-om-een-externe-kalender-te-importeren-en-me-erop-te-abonneren",
+      "label": "Hoe kan ik de iCal-kalenderfeed bekijken om een externe kalender te importeren en me erop te abonneren?"
+    },
+    "nb": {
+      "url": "https://community.instructure.com/no/no/kb/articles/662804-hvordan-kan-jeg-vise-ical-feeden-for-kalender-for-a-importere-og-abonnere-pa-en-ekstern-kalender",
+      "label": "Hvordan kan jeg vise iCal-feeden for Kalender for å importere og abonnere på en ekstern kalender?"
+    },
+    "pt-BR": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/662804-como-faco-para-visualizar-o-feed-ical-do-calendario-para-importar-e-assinar-um-calendario-externo",
+      "label": "Como faço para visualizar o feed iCal do calendário para importar e assinar um calendário externo?"
+    },
+    "pt-PT": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/662804-como-faco-para-visualizar-o-feed-ical-do-calendario-para-importar-e-assinar-um-calendario-externo",
+      "label": "Como faço para visualizar o feed iCal do calendário para importar e assinar um calendário externo?"
+    },
+    "sv": {
+      "url": "https://community.instructure.com/sv/sv/kb/articles/662804-hur-visar-jag-kalenderns-ical-floede-foer-att-importera-och-prenumerera-pa-en-extern-kalender",
+      "label": "Hur visar jag Kalenderns iCal-flöde för att importera och prenumerera på en extern kalender?"
+    },
+    "zh-Hans": {
+      "url": "https://community.instructure.com/zh/zh/kb/articles/662804-%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E6%97%A5%E5%8E%86-ical-%E6%BA%90%E4%BB%A5%E5%AF%BC%E5%85%A5%E5%92%8C%E8%AE%A2%E9%98%85%E5%A4%96%E9%83%A8%E6%97%A5%E5%8E%86",
+      "label": "如何查看日历 iCal 源以导入和订阅外部日历？"
+    },
+    "th": {
+      "url": "https://community.instructure.com/th/th/kb/articles/662804-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%94%E0%B8%B9%E0%B8%9F%E0%B8%B5%E0%B8%94%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99-ical-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
+      "label": "ฉันจะดูฟีดปฏิทิน iCal เพื่อนำเข้าและสมัครรับข้อมูลจากปฏิทินภายนอกได้อย่างไร?"
+    }
   }
 }

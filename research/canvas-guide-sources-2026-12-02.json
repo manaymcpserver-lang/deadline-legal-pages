@@ -1,0 +1,24 @@
+{
+  "researched": "2026-12-02",
+  "method": "AgriciDaniel page and technical audit workflows, production link checks, qualitative Google Autocomplete and Instructure documentation.",
+  "volume_data": null,
+  "observations": [
+    {"market": "es-ES", "input": "calendario canvas google", "suggestions": []},
+    {"market": "fr-FR", "input": "calendrier canvas google", "suggestions": ["canva and google calendar", "calendar google canvas"]},
+    {"market": "pt-BR", "input": "calendário canvas google", "suggestions": []},
+    {"market": "de-DE", "input": "canvas kalender google", "suggestions": []}
+  ],
+  "pages": [
+    "/guides/canvas-assignment-planner/",
+    "/guides/add-canvas-to-google-calendar/"
+  ],
+  "finding": "All 10 sampled guide pages used English Instructure links. Two assignment help links redirected. The calendar guide linked to the subscription instructions but did not cite Instructure's dedicated instructions for finding and copying the feed.",
+  "change": "Link directly to canonical Instructure help on viewing assignments, verifying due dates, subscribing in Google Calendar and finding the iCal feed. All four help articles have verified destinations in 12 non-English Nonlate locale variants, including both Portuguese variants.",
+  "verification": "Each accepted destination returned HTTP 200 and matched Instructure's canonical URL, article ID and page language. The general Chinese destination uses Simplified Chinese, and the Portuguese documentation is shared by both site variants.",
+  "sources": [
+    "https://github.com/AgriciDaniel/chatgpt-seo",
+    "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+    "https://community.instructure.com/en/en/kb/articles/662804-how-do-i-view-the-calendar-ical-feed-to-import-and-subscribe-to-an-external-calendar",
+    "https://community.instructure.com/en/en/kb/articles/662797-how-do-i-subscribe-to-the-calendar-feed-using-google-calendar"
+  ]
+}

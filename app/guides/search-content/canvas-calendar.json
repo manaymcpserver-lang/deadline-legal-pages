@@ -11,8 +11,12 @@
   ],
   "sources": [
     {
-      "label": "Instructure: subscribe to the Canvas calendar in Google Calendar",
-      "url": "https://community.instructure.com/en/instructure/kb/articles/662797-how-do-i-subscribe-to-the-calendar-feed-using-google-calendar"
+      "url": "https://community.instructure.com/en/en/kb/articles/662804-how-do-i-view-the-calendar-ical-feed-to-import-and-subscribe-to-an-external-calendar",
+      "label": "Instructure: find and copy the Canvas iCal feed"
+    },
+    {
+      "url": "https://community.instructure.com/en/en/kb/articles/662797-how-do-i-subscribe-to-the-calendar-feed-using-google-calendar",
+      "label": "Instructure: subscribe to the Canvas calendar in Google Calendar"
     },
     {
       "label": "Google Calendar Help: add a calendar from a URL",
