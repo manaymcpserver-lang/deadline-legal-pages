@@ -1,0 +1,1615 @@
+{
+  "slug": "add-google-classroom-to-google-calendar",
+  "published": "2026-12-03",
+  "related": [
+    "google-classroom-assignment-planner",
+    "how-to-keep-track-of-college-assignments",
+    "add-canvas-to-google-calendar"
+  ],
+  "sources": [
+    {
+      "label": "Google Classroom Help: View due dates and events in a calendar",
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=en"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "How to see Google Classroom assignments in Google Calendar",
+      "description": "Open your class calendar from Google Classroom, show it in Google Calendar, and check why an assignment due date might be missing.",
+      "intro": "Google Classroom already creates a shared calendar for each class. If you want to see assignment deadlines beside your personal schedule, start from the class so you open Google Calendar with the right account.",
+      "answer": "On a computer, open your class in Google Classroom. Go to Classwork and choose Google Calendar at the top. In Google Calendar, check that the box next to your class under Other calendars is selected.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Open your class calendar from Google Classroom",
+          "paragraphs": [
+            "Use the Google account you use to join the class. Google Classroom already provides the class calendar, so there is no calendar link or file to import."
+          ],
+          "steps": [
+            "On a computer, sign in to Google Classroom and open the class.",
+            "Open Classwork, then choose Google Calendar at the top.",
+            "With the same account in Google Calendar, go to Other calendars and select the class. Open a deadline to check the details."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Check why an assignment or class is missing",
+          "paragraphs": [
+            "If an assignment is missing, open it in Classroom and check for a due date. Work without a due date does not appear in the calendar. Use Classroom to confirm instructions and submission status.",
+            "If an entire class is missing, check which Google account is active and whether that class calendar is hidden. If Google Calendar is unavailable on your school account, your school may have turned it off. On a computer, use the Calendar view in Classroom to check due work for the week."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will a study session I add in Google Calendar appear in Classroom?",
+          "answer": "No. Add a study session to your personal calendar to reserve time for the work. It stays separate from the assignment and does not change the deadline in Classroom."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo ver las tareas de Google Classroom en Google Calendar",
+      "description": "Abra el calendario de su clase desde Google Classroom, muéstrelo en Google Calendar y compruebe por qué puede faltar la fecha de entrega de una tarea.",
+      "intro": "Google Classroom ya crea un calendario compartido para cada clase. Si desea ver las fechas límite de las tareas además de su horario personal, comience desde la clase para abrir Google Calendar con la cuenta correcta.",
+      "answer": "En una computadora, abre tu clase en Google Classroom. Ve a «Trabajo de clase» y elige Google Calendar en la parte superior. En Google Calendar, marca la casilla de la clase en «Otros calendarios».",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Abre tu calendario de clases desde Google Classroom",
+          "paragraphs": [
+            "Utilice la cuenta de Google que utiliza para unirse a la clase. Google Classroom ya proporciona el calendario de clases, por lo que no hay ningún enlace o archivo de calendario para importar."
+          ],
+          "steps": [
+            "En una computadora, inicie sesión en Google Classroom y abra la clase.",
+            "Abre Trabajo de clase y luego elige Google Calendar en la parte superior.",
+            "Con la misma cuenta en Google Calendar, ve a Otros calendarios y selecciona la clase. Abre un plazo para consultar los detalles."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Comprueba por qué falta una tarea o clase",
+          "paragraphs": [
+            "Si falta una tarea, ábrela en Classroom y verifica la fecha de entrega. El trabajo sin fecha de vencimiento no aparece en el calendario. Utilice Classroom para confirmar las instrucciones y el estado del envío.",
+            "Si falta una clase completa, verifique qué cuenta de Google está activa y si ese calendario de clases está oculto. Si Google Calendar no está disponible en su cuenta escolar, es posible que su escuela lo haya desactivado. En una computadora, usa la vista Calendario en Classroom para verificar el trabajo pendiente de la semana."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Aparecerá en Classroom una sesión de estudio que agregue en Google Calendar?",
+          "answer": "No. Añade una sesión de estudio a tu calendario personal para reservar tiempo para el trabajo. Permanece independiente de la tarea y no cambia la fecha límite en Classroom."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Comment voir les devoirs de Google Classroom dans Google Agenda",
+      "description": "Ouvrez votre calendrier de cours depuis Google Classroom, affichez-le dans Google Agenda et vérifiez pourquoi la date d'échéance d'un devoir peut manquer.",
+      "intro": "Google Classroom crée déjà un calendrier partagé pour chaque classe. Si vous souhaitez voir les dates limites des devoirs à côté de votre emploi du temps personnel, commencez par le cours afin d'ouvrir Google Agenda avec le bon compte.",
+      "answer": "Sur un ordinateur, ouvrez votre classe dans Google Classroom. Accédez à Travaux et devoirs et choisissez Google Agenda en haut. Dans Google Agenda, vérifiez que la case à côté de votre classe sous Autres agendas est cochée.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Ouvrez votre calendrier de cours depuis Google Classroom",
+          "paragraphs": [
+            "Utilisez le compte Google que vous utilisez pour rejoindre le cours. Google Classroom fournit déjà le calendrier de la classe, il n'y a donc aucun lien de calendrier ni fichier à importer."
+          ],
+          "steps": [
+            "Sur un ordinateur, connectez-vous à Google Classroom et ouvrez le cours.",
+            "Ouvrez Travaux et devoirs, puis choisissez Google Agenda en haut.",
+            "Avec le même compte dans Google Agenda, accédez à Autres agendas et sélectionnez le cours. Ouvrez une date limite pour vérifier les détails."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Vérifiez pourquoi un devoir ou un cours est manquant",
+          "paragraphs": [
+            "S’il manque un devoir, ouvrez-le dans Classroom et recherchez une date d’échéance. Les travaux sans date d'échéance n'apparaissent pas dans le calendrier. Utilisez Classroom pour confirmer les instructions et l'état de l'envoi.",
+            "Si un cours entier est manquant, vérifiez quel compte Google est actif et si ce calendrier de cours est masqué. Si Google Agenda n'est pas disponible sur votre compte scolaire, votre école l'a peut-être désactivé. Sur un ordinateur, utilisez la vue Calendrier dans Classroom pour vérifier le travail à rendre pour la semaine."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Une session d'étude que j'ajoute dans Google Agenda apparaîtra-t-elle dans Classroom ?",
+          "answer": "Non. Ajoutez une séance d’étude à votre calendrier personnel pour réserver du temps pour le travail. Il reste distinct du devoir et ne modifie pas la date limite dans Classroom."
+        }
+      ]
+    },
+    "hi": {
+      "title": "Google कैलेंडर में Google Classroom असाइनमेंट कैसे देखें",
+      "description": "Google क्लासरूम से अपना क्लास कैलेंडर खोलें, इसे Google कैलेंडर में दिखाएं, और जांचें कि असाइनमेंट की देय तिथि क्यों गायब हो सकती है।",
+      "intro": "Google Classroom पहले से ही प्रत्येक कक्षा के लिए एक साझा कैलेंडर बनाता है। यदि आप अपने व्यक्तिगत शेड्यूल के अलावा असाइनमेंट की समय सीमा देखना चाहते हैं, तो कक्षा से शुरू करें ताकि आप सही खाते से Google कैलेंडर खोलें।",
+      "answer": "कंप्यूटर पर, Google Classroom में अपनी कक्षा खोलें। क्लासवर्क पर जाएं और शीर्ष पर Google कैलेंडर चुनें। Google कैलेंडर में, जांचें कि अन्य कैलेंडर के अंतर्गत आपकी कक्षा के आगे वाला बॉक्स चयनित है या नहीं।",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google Classroom से अपना क्लास कैलेंडर खोलें",
+          "paragraphs": [
+            "कक्षा में शामिल होने के लिए आप जिस Google खाते का उपयोग करते हैं उसका उपयोग करें। Google क्लासरूम पहले से ही क्लास कैलेंडर प्रदान करता है, इसलिए आयात करने के लिए कोई कैलेंडर लिंक या फ़ाइल नहीं है।"
+          ],
+          "steps": [
+            "कंप्यूटर पर, Google क्लासरूम में साइन इन करें और क्लास खोलें।",
+            "क्लासवर्क खोलें, फिर शीर्ष पर Google कैलेंडर चुनें।",
+            "Google कैलेंडर में उसी खाते के साथ, अन्य कैलेंडर पर जाएं और कक्षा का चयन करें। विवरण जांचने के लिए एक समय सीमा खोलें।"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "जांचें कि कोई असाइनमेंट या क्लास क्यों गायब है",
+          "paragraphs": [
+            "यदि कोई असाइनमेंट छूट गया है, तो उसे कक्षा में खोलें और नियत तारीख की जांच करें। बिना नियत तिथि के कार्य कैलेंडर में प्रदर्शित नहीं होता है। निर्देशों और सबमिशन स्थिति की पुष्टि करने के लिए कक्षा का उपयोग करें।",
+            "यदि पूरी कक्षा गायब है, तो जांचें कि कौन सा Google खाता सक्रिय है और क्या वह कक्षा कैलेंडर छिपा हुआ है। यदि Google कैलेंडर आपके स्कूल खाते पर अनुपलब्ध है, तो हो सकता है कि आपके स्कूल ने इसे बंद कर दिया हो। कंप्यूटर पर, सप्ताह के लिए नियत कार्य की जाँच करने के लिए कक्षा में कैलेंडर दृश्य का उपयोग करें।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "क्या मेरे द्वारा Google कैलेंडर में जोड़ा गया अध्ययन सत्र कक्षा में दिखाई देगा?",
+          "answer": "नहीं, काम के लिए समय आरक्षित करने के लिए अपने व्यक्तिगत कैलेंडर में एक अध्ययन सत्र जोड़ें। यह असाइनमेंट से अलग रहता है और कक्षा में समय सीमा नहीं बदलता है।"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيفية رؤية واجبات Google Classroom في تقويم Google",
+      "description": "افتح تقويم الفصل الخاص بك من Google Classroom، واعرضه في تقويم Google، وتحقق من سبب اختفاء تاريخ استحقاق الواجب.",
+      "intro": "يقوم Google Classroom بالفعل بإنشاء تقويم مشترك لكل فصل. إذا كنت تريد رؤية المواعيد النهائية للواجبات بجانب جدولك الشخصي، فابدأ من الفصل حتى تتمكن من فتح تقويم Google باستخدام الحساب الصحيح.",
+      "answer": "على جهاز الكمبيوتر، افتح فصلك الدراسي في Google Classroom. انتقل إلى Classwork واختر تقويم Google في الأعلى. في تقويم Google، تأكد من تحديد المربع الموجود بجوار فصلك ضمن تقاويم أخرى.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "افتح تقويم الفصل الخاص بك من Google Classroom",
+          "paragraphs": [
+            "استخدم حساب Google الذي تستخدمه للانضمام إلى الفصل. يوفر Google Classroom بالفعل تقويم الفصل الدراسي، لذلك لا يوجد رابط تقويم أو ملف لاستيراده."
+          ],
+          "steps": [
+            "على جهاز الكمبيوتر، قم بتسجيل الدخول إلى Google Classroom وافتح الفصل الدراسي.",
+            "افتح Classwork، ثم اختر تقويم Google في الأعلى.",
+            "باستخدام نفس الحساب في تقويم Google، انتقل إلى تقاويم أخرى وحدد الفصل الدراسي. افتح موعدًا نهائيًا للتحقق من التفاصيل."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "تحقق من سبب فقدان الواجب أو الفصل الدراسي",
+          "paragraphs": [
+            "إذا كانت هناك مهمة مفقودة، فافتحها في Classroom وتحقق من تاريخ التسليم. العمل بدون تاريخ استحقاق لا يظهر في التقويم. استخدم Classroom لتأكيد التعليمات وحالة الإرسال.",
+            "إذا كان الفصل الدراسي بأكمله مفقودًا، فتحقق من حساب Google النشط وما إذا كان تقويم الفصل هذا مخفيًا. إذا لم يكن تقويم Google متاحًا في حساب مدرستك، فربما قامت مدرستك بإيقاف تشغيله. على جهاز الكمبيوتر، استخدم طريقة عرض التقويم في Classroom للتحقق من العمل الواجب لهذا الأسبوع."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "هل ستظهر جلسة الدراسة التي أضفتها في تقويم Google في Classroom؟",
+          "answer": "لا. أضف جلسة دراسية إلى تقويمك الشخصي لحجز الوقت للعمل. ويظل منفصلاً عن المهمة ولا يغير الموعد النهائي في Classroom."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何在 Google 日历中查看 Google 课堂作业",
+      "description": "从 Google 课堂打开您的课程日历，将其显示在 Google 日历中，然后检查作业截止日期可能缺失的原因。",
+      "intro": "Google Classroom 已经为每个班级创建了一个共享日历。如果您想在个人日程安排旁边查看作业截止日期，请从课堂开始，以便使用正确的帐户打开 Google 日历。",
+      "answer": "在计算机上，在 Google 课堂中打开您的课程。转到“课业”并选择顶部的“Google 日历”。在 Google 日历中，检查“其他日历”下班级旁边的框是否处于选中状态。",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "从 Google 课堂打开您的课程日历",
+          "paragraphs": [
+            "使用您用来加入课程的 Google 帐户。 Google Classroom 已提供课程日历，因此无需导入日历链接或文件。"
+          ],
+          "steps": [
+            "在计算机上，登录 Google 课堂并打开课程。",
+            "打开“课业”，然后选择顶部的“Google 日历”。",
+            "使用 Google 日历中的同一帐户，转到其他日历并选择课程。设定截止日期以检查详细信息。"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "检查作业或课程缺失的原因",
+          "paragraphs": [
+            "如果作业丢失，请在“课堂”中打开它并检查截止日期。没有截止日期的工作不会出现在日历中。使用“课堂”确认说明和提交状态。",
+            "如果整个课程丢失，请检查哪个 Google 帐户处于活动状态以及该课程日历是否被隐藏。如果您的学校帐户无法使用 Google 日历，则您的学校可能已将其关闭。在计算机上，使用“课堂”中的日历视图来检查本周的到期作业。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "我在 Google 日历中添加的学习课程会出现在“课堂”中吗？",
+          "answer": "不需要。在您的个人日历中添加学习课程，为工作预留时间。它与作业分开，并且不会更改“课堂”中的截止日期。"
+        }
+      ]
+    },
+    "pt-BR": {
+      "title": "Como ver as tarefas do Google Classroom no Google Agenda",
+      "description": "Abra o calendário da sua aula no Google Classroom, mostre-o no Google Agenda e verifique por que a data de entrega de uma tarefa pode estar faltando.",
+      "intro": "O Google Classroom já cria uma agenda compartilhada para cada turma. Se você quiser ver os prazos das tarefas ao lado de sua programação pessoal, comece na aula para abrir o Google Agenda com a conta certa.",
+      "answer": "Em um computador, abra sua turma no Google Classroom. Vá para Atividades e escolha Google Agenda na parte superior. No Google Agenda, marque a caixa ao lado da sua turma em Outras agendas.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Abra sua agenda de aulas no Google Classroom",
+          "paragraphs": [
+            "Use a conta do Google que você usa para participar da aula. O Google Classroom já fornece o calendário das aulas, portanto não há link de calendário ou arquivo para importar."
+          ],
+          "steps": [
+            "Em um computador, faça login no Google Classroom e abra a turma.",
+            "Abra a aba Atividades e escolha Google Agenda na parte superior.",
+            "Com a mesma conta no Google Agenda, acesse Outras agendas e selecione a turma. Abra um prazo para conferir os detalhes."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Verifique por que uma tarefa ou aula está faltando",
+          "paragraphs": [
+            "Se uma tarefa estiver faltando, abra-a no Google Sala de Aula e verifique a data de entrega. O trabalho sem prazo não aparece no calendário. Use o Google Sala de Aula para confirmar as instruções e o status do envio.",
+            "Se uma aula inteira estiver faltando, verifique qual conta do Google está ativa e se a agenda da aula está oculta. Se o Google Agenda não estiver disponível na sua conta escolar, sua escola pode tê-lo desativado. Em um computador, use a visualização Calendário no Sala de Aula para verificar os trabalhos da semana."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Uma sessão de estudo que eu adicionar no Google Agenda aparecerá no Google Sala de Aula?",
+          "answer": "Não. Adicione uma sessão de estudo ao seu calendário pessoal para reservar tempo para o trabalho. Ele permanece separado da tarefa e não altera o prazo no Google Sala de Aula."
+        }
+      ]
+    },
+    "pt-PT": {
+      "title": "Como ver as tarefas do Google Classroom no Google Calendar",
+      "description": "Abra o calendário da sua aula no Google Classroom, mostre-o no Google Calendar e verifique porque é que a data de entrega de uma tarefa pode estar em falta.",
+      "intro": "O Google Classroom já cria uma agenda partilhada para cada turma. Se quiser ver os prazos das tarefas ao lado do seu horário pessoal, comece na aula para abrir o Google Calendar com a conta certa.",
+      "answer": "Num computador, abra a sua turma no Google Classroom. Vá para Atividades e escolha Google Calendar na parte superior. No Google Calendar, marque a caixa ao lado da sua turma em Outras agendas.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Abra a sua agenda de aulas no Google Classroom",
+          "paragraphs": [
+            "Utilize a conta Google que utiliza para participar na aula. O Google Classroom já disponibiliza o calendário das aulas, pelo que não existe um link de calendário ou ficheiro para importar."
+          ],
+          "steps": [
+            "Num computador, inicie sessão no Google Classroom e abra a turma.",
+            "Abra o separador Atividades e escolha Google Calendar na parte superior.",
+            "Com a mesma conta no Google Calendar, aceda a Outras Agendas e selecione a turma. Abra um prazo para verificar os detalhes."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Verifique por que razão falta uma tarefa ou aula",
+          "paragraphs": [
+            "Se faltar um trabalho, abra-o no Google Classroom e verifique se tem uma data de entrega. Os trabalhos sem data de entrega não aparecem no calendário. Use o Classroom para confirmar as instruções e o estado da entrega.",
+            "Se faltar uma aula inteira, verifique qual a conta Google que está ativa e se a agenda da aula está oculta. Se o Google Calendar não estiver disponível na sua conta da escola, a sua escola pode tê-lo desativado. Num computador, utilize a vista Calendário na Sala de Aula para verificar os trabalhos da semana."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Uma sessão de estudo que adicione no Google Calendar irá aparecer no Google Classroom?",
+          "answer": "Não. Adicione uma sessão de estudo ao seu calendário pessoal para reservar tempo para o trabalho. Mantém-se separado da tarefa e não altera o prazo no Google Classroom."
+        }
+      ]
+    },
+    "de": {
+      "title": "So sehen Sie Google Classroom-Aufgaben in Google Kalender",
+      "description": "Öffnen Sie Ihren Kurskalender in Google Classroom, zeigen Sie ihn in Google Kalender an und prüfen Sie, warum möglicherweise das Fälligkeitsdatum einer Aufgabe fehlt.",
+      "intro": "Google Classroom erstellt bereits für jede Klasse einen gemeinsamen Kalender. Wenn Sie neben Ihrem persönlichen Terminplan auch Aufgabenfristen sehen möchten, beginnen Sie mit dem Kurs, sodass Sie Google Kalender mit dem richtigen Konto öffnen.",
+      "answer": "Öffnen Sie Ihren Kurs auf einem Computer in Google Classroom. Gehen Sie zu „Kursaufgaben“ und wählen Sie oben „Google Kalender“ aus. Überprüfen Sie in Google Kalender, ob das Kontrollkästchen neben Ihrer Klasse unter „Weitere Kalender“ aktiviert ist.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Öffnen Sie Ihren Kurskalender über Google Classroom",
+          "paragraphs": [
+            "Verwenden Sie das Google-Konto, mit dem Sie am Kurs teilnehmen. Google Classroom stellt den Klassenkalender bereits bereit, sodass kein Kalenderlink oder keine Datei importiert werden muss."
+          ],
+          "steps": [
+            "Melden Sie sich auf einem Computer bei Google Classroom an und öffnen Sie den Kurs.",
+            "Öffnen Sie „Kursaufgaben“ und wählen Sie dann oben „Google Kalender“ aus.",
+            "Gehen Sie mit demselben Konto in Google Kalender zu „Weitere Kalender“ und wählen Sie den Kurs aus. Öffnen Sie eine Frist, um die Details zu überprüfen."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Überprüfen Sie, warum eine Aufgabe oder ein Kurs fehlt",
+          "paragraphs": [
+            "Wenn eine Aufgabe fehlt, öffnen Sie sie in Classroom und suchen Sie nach einem Fälligkeitsdatum. Arbeiten ohne Fälligkeitsdatum erscheinen nicht im Kalender. Verwenden Sie Classroom, um Anweisungen und den Einreichungsstatus zu bestätigen.",
+            "Wenn ein ganzer Kurs fehlt, prüfen Sie, welches Google-Konto aktiv ist und ob der Kurskalender ausgeblendet ist. Wenn Google Kalender in Ihrem Schulkonto nicht verfügbar ist, hat Ihre Schule es möglicherweise deaktiviert. Verwenden Sie auf einem Computer die Kalenderansicht in Classroom, um fällige Arbeiten für die Woche zu überprüfen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Wird eine Lernsitzung, die ich in Google Kalender hinzufüge, in Classroom angezeigt?",
+          "answer": "Nein. Fügen Sie Ihrem persönlichen Kalender eine Lernsitzung hinzu, um Zeit für die Arbeit zu reservieren. Es bleibt von der Aufgabe getrennt und ändert nichts an der Frist in Classroom."
+        }
+      ]
+    },
+    "ja": {
+      "title": "Google Classroom の課題を Google カレンダーで確認する方法",
+      "description": "Google Classroom からクラス カレンダーを開いて Google カレンダーに表示し、課題の期限が表示されない理由を確認します。",
+      "intro": "Google Classroom では、クラスごとに共有カレンダーがすでに作成されています。個人のスケジュールの横に課題の期限を表示したい場合は、クラスから開始して、適切なアカウントで Google カレンダーを開きます。",
+      "answer": "コンピュータで、Google Classroom でクラスを開きます。 [授業] に移動し、上部にある [Google カレンダー] を選択します。 Google カレンダーで、[他のカレンダー] の下にあるクラスの横にあるボックスが選択されていることを確認します。",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google Classroomからクラスカレンダーを開きます",
+          "paragraphs": [
+            "クラスへの参加に使用した Google アカウントを使用してください。 Google Classroom にはクラス カレンダーがすでに提供されているため、カレンダーのリンクやファイルをインポートする必要はありません。"
+          ],
+          "steps": [
+            "コンピュータで Google Classroom にサインインし、クラスを開きます。",
+            "[授業] を開き、上部にある [Google カレンダー] を選択します。",
+            "Google カレンダーの同じアカウントで、[他のカレンダー] に移動し、クラスを選択します。期限を設けて詳細を確認してください。"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "課題やクラスが表示されないときの確認項目",
+          "paragraphs": [
+            "課題が見つからない場合は、Classroom で開き、期限を確認してください。期限のない仕事はカレンダーに表示されません。 Classroom を使用して、指示や提出状況を確認します。",
+            "クラス全体が欠落している場合は、どの Google アカウントがアクティブであるか、またそのクラス カレンダーが非表示になっているかどうかを確認してください。学校アカウントで Google カレンダーが利用できない場合は、学校が Google カレンダーを無効にしている可能性があります。コンピューターでは、Classroom のカレンダー ビューを使用して、その週の期限の仕事を確認します。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Google カレンダーに追加した勉強セッションは Classroom に表示されますか?",
+          "answer": "いいえ。個人のカレンダーに勉強セッションを追加して、作業のための時間を予約してください。これは課題とは別のものであり、Classroom の期限は変更されません。"
+        }
+      ]
+    },
+    "id": {
+      "title": "Cara melihat tugas Google Classroom di Google Kalender",
+      "description": "Buka kalender kelas Anda dari Google Kelas, tampilkan di Google Kalender, dan periksa mengapa batas waktu tugas mungkin hilang.",
+      "intro": "Google Classroom sudah membuat kalender bersama untuk setiap kelas. Jika Anda ingin melihat tenggat waktu tugas selain jadwal pribadi Anda, mulailah dari kelas sehingga Anda membuka Google Kalender dengan akun yang tepat.",
+      "answer": "Di komputer, buka kelas Anda di Google Classroom. Buka Tugas Kelas dan pilih Google Kalender di bagian atas. Di Google Kalender, periksa apakah kotak di samping kelas Anda di bawah Kalender lainnya dipilih.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Buka kalender kelas Anda dari Google Classroom",
+          "paragraphs": [
+            "Gunakan akun Google yang Anda gunakan untuk mengikuti kelas. Google Classroom sudah menyediakan kalender kelas, sehingga tidak ada link atau file kalender yang perlu diimpor."
+          ],
+          "steps": [
+            "Di komputer, masuk ke Google Kelas dan buka kelas.",
+            "Buka Tugas Kelas, lalu pilih Google Kalender di bagian atas.",
+            "Dengan akun yang sama di Google Kalender, buka Kalender lain dan pilih kelas. Buka tenggat waktu untuk memeriksa detailnya."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Periksa mengapa tugas atau kelas hilang",
+          "paragraphs": [
+            "Jika ada tugas yang hilang, buka tugas tersebut di Kelas dan periksa tanggal batas waktunya. Pekerjaan tanpa tanggal jatuh tempo tidak muncul di kalender. Gunakan Kelas untuk mengonfirmasi instruksi dan status pengiriman.",
+            "Jika seluruh kelas hilang, periksa akun Google mana yang aktif dan apakah kalender kelas disembunyikan. Jika Google Kalender tidak tersedia di akun sekolah Anda, sekolah Anda mungkin telah menonaktifkannya. Di komputer, gunakan tampilan Kalender di Kelas untuk memeriksa tugas yang harus diselesaikan dalam seminggu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apakah sesi belajar yang saya tambahkan di Google Kalender akan muncul di Kelas?",
+          "answer": "Tidak. Tambahkan sesi belajar ke kalender pribadi Anda untuk menyisihkan waktu untuk bekerja. Tugas tersebut tetap terpisah dari tugas dan tidak mengubah tenggat waktu di Kelas."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как просмотреть задания Google Classroom в Календаре Google",
+      "description": "Откройте календарь занятий в Google Classroom, отобразите его в Календаре Google и проверьте, почему может отсутствовать дата сдачи задания.",
+      "intro": "Google Classroom уже создает общий календарь для каждого класса. Если вы хотите видеть сроки выполнения заданий помимо своего личного расписания, начните с курса и откройте Календарь Google с помощью нужной учетной записи.",
+      "answer": "На компьютере откройте свой класс в Google Classroom. Перейдите в «Задания» и выберите «Календарь Google» вверху. В Календаре Google установите флажок рядом с вашим курсом в разделе «Другие календари».",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Откройте календарь занятий из Google Classroom.",
+          "paragraphs": [
+            "Используйте учетную запись Google, которую вы используете, чтобы присоединиться к классу. Google Classroom уже предоставляет календарь занятий, поэтому нет ссылки на календарь или файла для импорта."
+          ],
+          "steps": [
+            "На компьютере войдите в Google Classroom и откройте курс.",
+            "Откройте «Задания», затем вверху выберите «Календарь Google».",
+            "Используя ту же учетную запись в Календаре Google, перейдите в раздел «Другие календари» и выберите курс. Откройте крайний срок, чтобы проверить детали."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Узнайте, почему отсутствует задание или курс",
+          "paragraphs": [
+            "Если задание отсутствует, откройте его в Классе и проверьте дату выполнения. Работа без срока выполнения не отображается в календаре. Используйте Класс, чтобы подтвердить инструкции и статус отправки.",
+            "Если целый класс отсутствует, проверьте, какая учетная запись Google активна и скрыт ли календарь этого класса. Если Календарь Google недоступен в вашей учетной записи учебного заведения, возможно, школа отключила его. На компьютере используйте представление «Календарь» в Классе, чтобы проверить выполнение заданий на неделю."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Будет ли учебная сессия, добавленная в Календарь Google, отображаться в Классе?",
+          "answer": "Нет. Добавьте учебную сессию в свой личный календарь, чтобы зарезервировать время для работы. Оно остается отдельным от задания и не меняет срок выполнения в Классе."
+        }
+      ]
+    },
+    "ko": {
+      "title": "Google 캘린더에서 Google 클래스룸 과제를 보는 방법",
+      "description": "Google 클래스룸에서 수업 캘린더를 열고 Google 캘린더에 표시하고 과제 마감일이 누락된 이유를 확인하세요.",
+      "intro": "Google 클래스룸은 이미 각 수업에 대한 공유 캘린더를 생성합니다. 개인 일정 외에 과제 마감일을 보려면 수업부터 시작하여 올바른 계정으로 Google 캘린더를 여세요.",
+      "answer": "컴퓨터의 Google 클래스룸에서 수업을 엽니다. 수업 과제로 이동하여 상단에서 Google 캘린더를 선택하세요. Google 캘린더에서 다른 캘린더 아래 수업 옆에 있는 체크박스가 선택되어 있는지 확인하세요.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google 클래스룸에서 수업 캘린더를 엽니다.",
+          "paragraphs": [
+            "수업에 참여하는 데 사용하는 Google 계정을 사용하세요. 구글 클래스룸은 이미 수업 캘린더를 제공하고 있기 때문에 가져올 캘린더 링크나 파일이 없습니다."
+          ],
+          "steps": [
+            "컴퓨터에서 Google 클래스룸에 로그인하고 수업을 엽니다.",
+            "수업 과제를 열고 상단에서 Google 캘린더를 선택하세요.",
+            "Google 캘린더에 동일한 계정을 사용하여 다른 캘린더로 이동하여 수업을 선택하세요. 세부 사항을 확인하려면 마감일을 열어보세요."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "과제나 수업이 누락된 이유 확인",
+          "paragraphs": [
+            "과제가 누락된 경우 클래스룸에서 과제를 열고 마감일을 확인하세요. 마감일이 없는 작업은 달력에 표시되지 않습니다. 클래스룸을 사용하여 지침 및 제출 상태를 확인하세요.",
+            "전체 수업이 누락된 경우 어떤 Google 계정이 활성화되어 있는지, 해당 수업 캘린더가 숨겨져 있는지 확인하세요. 학교 계정에서 Google 캘린더를 사용할 수 없는 경우 학교에서 Google 캘린더를 사용 중지했을 수 있습니다. 컴퓨터에서는 클래스룸의 캘린더 보기를 사용하여 해당 주의 마감 시간을 확인합니다."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Google 캘린더에 추가한 학습 세션이 클래스룸에 표시되나요?",
+          "answer": "아니요. 개인 달력에 학습 세션을 추가하여 작업 시간을 예약하세요. 이는 과제와 별도로 유지되며 클래스룸의 마감일을 변경하지 않습니다."
+        }
+      ]
+    },
+    "it": {
+      "title": "Come visualizzare i compiti di Google Classroom in Google Calendar",
+      "description": "Apri il calendario della tua classe da Google Classroom, mostralo in Google Calendar e controlla perché potrebbe mancare la data di scadenza di un compito.",
+      "intro": "Google Classroom crea già un calendario condiviso per ogni lezione. Se vuoi vedere le scadenze dei compiti accanto al tuo programma personale, inizia dalla lezione in modo da aprire Google Calendar con l'account giusto.",
+      "answer": "Su un computer, apri la tua lezione in Google Classroom. Vai a Lavori del corso e scegli Google Calendar in alto. In Google Calendar, controlla che la casella accanto alla tua classe sotto Altri calendari sia selezionata.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Apri il calendario delle tue lezioni da Google Classroom",
+          "paragraphs": [
+            "Utilizza l'account Google che utilizzi per partecipare alla lezione. Google Classroom fornisce già il calendario della lezione, quindi non è necessario importare alcun collegamento al calendario o file."
+          ],
+          "steps": [
+            "Su un computer, accedi a Google Classroom e apri il corso.",
+            "Apri Lavori del corso, quindi scegli Google Calendar in alto.",
+            "Con lo stesso account in Google Calendar, vai su Altri calendari e seleziona la lezione. Apri una scadenza per verificare i dettagli."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Controlla perché manca un compito o una lezione",
+          "paragraphs": [
+            "Se manca un compito, aprilo in Classroom e controlla la data di scadenza. Il lavoro senza data di scadenza non viene visualizzato nel calendario. Utilizza Classroom per confermare le istruzioni e lo stato di invio.",
+            "Se manca un'intera classe, controlla quale account Google è attivo e se il calendario della classe è nascosto. Se Google Calendar non è disponibile nel tuo account scolastico, la scuola potrebbe averlo disattivato. Su un computer, utilizza la visualizzazione Calendario in Classroom per verificare il lavoro in scadenza per la settimana."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Una sessione di studio che aggiungo in Google Calendar verrà visualizzata in Classroom?",
+          "answer": "No. Aggiungi una sessione di studio al tuo calendario personale per riservare tempo al lavoro. Rimane separato dal compito e non modifica la scadenza in Classroom."
+        }
+      ]
+    },
+    "tr": {
+      "title": "Google Classroom ödevlerini Google Takvim'de nasıl görebilirim?",
+      "description": "Sınıf takviminizi Google Classroom'dan açın, Google Takvim'de gösterin ve ödev teslim tarihinin neden eksik olabileceğini kontrol edin.",
+      "intro": "Google Classroom zaten her sınıf için paylaşılan bir takvim oluşturur. Kişisel programınızın yanında ödev teslim tarihlerini de görmek istiyorsanız sınıftan başlayın ve Google Takvim'i doğru hesapla açın.",
+      "answer": "Bilgisayarda sınıfınızı Google Classroom'da açın. Sınıf Çalışmaları'na gidin ve üst kısımdan Google Takvim'i seçin. Google Takvim'de, Diğer takvimler altında sınıfınızın yanındaki kutunun seçili olup olmadığını kontrol edin.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Sınıf takviminizi Google Classroom'dan açın",
+          "paragraphs": [
+            "Derse katılmak için kullandığınız Google hesabını kullanın. Google Classroom zaten sınıf takvimini sağladığından içe aktarılacak bir takvim bağlantısı veya dosya yoktur."
+          ],
+          "steps": [
+            "Bilgisayarda Google Classroom'da oturum açın ve sınıfı açın.",
+            "Sınıf Çalışmaları'nı açın ve üst kısımdan Google Takvim'i seçin.",
+            "Google Takvim'de aynı hesapla Diğer takvimler'e gidin ve sınıfı seçin. Ayrıntıları kontrol etmek için bir son tarih açın."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Bir ödevin veya sınıfın neden eksik olduğunu kontrol edin",
+          "paragraphs": [
+            "Bir ödev eksikse onu Classroom'da açın ve teslim tarihini kontrol edin. Son tarihi olmayan çalışmalar takvimde görünmez. Talimatları ve gönderim durumunu onaylamak için Classroom'u kullanın.",
+            "Bir sınıfın takvimi hiç görünmüyorsa doğru Google hesabını kullandığınızdan ve sınıf takviminin gizli olmadığından emin olun. Google Takvim okul hesabınızda kullanılamıyorsa okulunuz erişimi kapatmış olabilir. Haftalık teslim tarihlerini bilgisayarda Classroom’un Takvim görünümünden kontrol edin."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Google Takvim'e eklediğim bir çalışma oturumu Classroom'da görünecek mi?",
+          "answer": "Hayır. Çalışmaya zaman ayırmak için kişisel takviminize bir çalışma oturumu ekleyin. Ödevden ayrı kalır ve Classroom'daki son teslim tarihini değiştirmez."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách xem bài tập Google Classroom trong Lịch Google",
+      "description": "Mở lịch lớp học của bạn từ Google Lớp học, hiển thị lịch đó trong Lịch Google và kiểm tra lý do tại sao ngày nộp bài tập có thể bị thiếu.",
+      "intro": "Google Classroom đã tạo lịch dùng chung cho mỗi lớp. Nếu bạn muốn xem thời hạn bài tập bên cạnh lịch trình cá nhân của mình, hãy bắt đầu từ lớp học để mở Lịch Google bằng đúng tài khoản.",
+      "answer": "Trên máy tính, hãy mở lớp học của bạn trong Google Lớp học. Đi tới Bài tập trên lớp và chọn Lịch Google ở ​​trên cùng. Trong Lịch Google, hãy chọn hộp bên cạnh lớp học của bạn trong Lịch khác.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Mở lịch lớp của bạn từ Google Lớp học",
+          "paragraphs": [
+            "Sử dụng tài khoản Google mà bạn sử dụng để tham gia lớp học. Google Lớp học đã cung cấp lịch lớp nên không cần nhập liên kết hoặc tệp lịch."
+          ],
+          "steps": [
+            "Trên máy tính, đăng nhập vào Google Lớp học và mở lớp học.",
+            "Mở Bài tập trên lớp, sau đó chọn Lịch Google ở trên cùng.",
+            "Với cùng một tài khoản trong Lịch Google, hãy chuyển đến Lịch khác và chọn lớp học. Mở thời hạn để kiểm tra chi tiết."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Kiểm tra lý do thiếu bài tập hoặc lớp học",
+          "paragraphs": [
+            "Nếu thiếu bài tập, hãy mở bài tập đó trong Lớp học và kiểm tra ngày đến hạn. Công việc không có ngày đáo hạn sẽ không xuất hiện trong lịch. Sử dụng Lớp học để xác nhận hướng dẫn và trạng thái gửi bài.",
+            "Nếu thiếu toàn bộ lớp học, hãy kiểm tra xem tài khoản Google nào đang hoạt động và liệu lịch lớp đó có bị ẩn hay không. Nếu Lịch Google không có sẵn trên tài khoản trường học của bạn thì trường học của bạn có thể đã tắt tính năng này. Trên máy tính, hãy sử dụng chế độ xem Lịch trong Lớp học để kiểm tra bài tập đến hạn trong tuần."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Buổi học mà tôi thêm vào Lịch Google có xuất hiện trong Lớp học không?",
+          "answer": "Không. Thêm buổi học vào lịch cá nhân của bạn để dành thời gian cho công việc. Nó tách biệt với bài tập và không thay đổi thời hạn trong Lớp học."
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak wyświetlić zadania Google Classroom w Kalendarzu Google",
+      "description": "Otwórz kalendarz zajęć w Google Classroom, pokaż go w Kalendarzu Google i sprawdź, dlaczego może brakować terminu oddania zadania.",
+      "intro": "Google Classroom tworzy już wspólny kalendarz dla każdej klasy. Jeśli chcesz widzieć terminy zadań obok swojego osobistego harmonogramu, zacznij od zajęć, aby otworzyć Kalendarz Google na odpowiednim koncie.",
+      "answer": "Na komputerze otwórz zajęcia w Google Classroom. Przejdź do Zadań i wybierz Kalendarz Google u góry. W Kalendarzu Google zaznacz pole obok swoich zajęć w obszarze Inne kalendarze.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Otwórz kalendarz zajęć w Google Classroom",
+          "paragraphs": [
+            "Użyj konta Google, którego używasz do dołączania do zajęć. Google Classroom udostępnia już kalendarz zajęć, więc nie ma linku do kalendarza ani pliku do zaimportowania."
+          ],
+          "steps": [
+            "Na komputerze zaloguj się w Google Classroom i otwórz zajęcia.",
+            "Otwórz Zadania i wybierz Kalendarz Google u góry.",
+            "Mając to samo konto w Kalendarzu Google, przejdź do opcji Inne kalendarze i wybierz zajęcia. Otwórz termin i sprawdź szczegóły."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Sprawdź, dlaczego brakuje zadania lub zajęć",
+          "paragraphs": [
+            "Jeśli brakuje zadania, otwórz je w Classroom i sprawdź termin. Praca bez terminu nie pojawia się w kalendarzu. Użyj Classroom, aby potwierdzić instrukcje i stan przesłania.",
+            "Jeśli brakuje całych zajęć, sprawdź, które konto Google jest aktywne i czy kalendarz zajęć jest ukryty. Jeśli Kalendarz Google jest niedostępny na Twoim koncie szkolnym, być może szkoła go wyłączyła. Na komputerze użyj widoku Kalendarza w Classroom, aby sprawdzić zadania do wykonania w danym tygodniu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy sesja do nauki dodana w Kalendarzu Google pojawi się w Classroom?",
+          "answer": "Nie. Dodaj sesję studyjną do swojego osobistego kalendarza, aby zarezerwować czas na pracę. Pozostaje odrębna od zadania i nie powoduje zmiany terminu w Classroom."
+        }
+      ]
+    },
+    "fa": {
+      "title": "نحوه مشاهده تکالیف Google Classroom در Google Calendar",
+      "description": "تقویم کلاس خود را از Google Classroom باز کنید، آن را در Google Calendar نشان دهید و بررسی کنید که چرا ممکن است تاریخ سررسید تکلیف وجود نداشته باشد.",
+      "intro": "Google Classroom قبلاً یک تقویم مشترک برای هر کلاس ایجاد می کند. اگر می‌خواهید مهلت‌های تکلیف را در کنار برنامه شخصی‌تان ببینید، از کلاس شروع کنید تا تقویم Google را با حساب مناسب باز کنید.",
+      "answer": "در رایانه، کلاس خود را در Google Classroom باز کنید. به Classwork بروید و Google Calendar را در بالا انتخاب کنید. در «تقویم Google»، بررسی کنید که کادر کنار کلاس شما در «تقویم‌های دیگر» انتخاب شده باشد.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "تقویم کلاس خود را از Google Classroom باز کنید",
+          "paragraphs": [
+            "از حساب Google که برای پیوستن به کلاس استفاده می کنید استفاده کنید. Google Classroom قبلاً تقویم کلاس را ارائه می دهد، بنابراین پیوند یا فایل تقویمی برای وارد کردن وجود ندارد."
+          ],
+          "steps": [
+            "در رایانه، وارد Google Classroom شوید و کلاس را باز کنید.",
+            "Classwork را باز کنید، سپس Google Calendar را در بالا انتخاب کنید.",
+            "با همین حساب در تقویم گوگل، به تقویم های دیگر بروید و کلاس را انتخاب کنید. یک ضرب الاجل برای بررسی جزئیات باز کنید."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "بررسی کنید چرا یک تکلیف یا کلاس وجود ندارد",
+          "paragraphs": [
+            "اگر تکلیفی وجود ندارد، آن را در Classroom باز کنید و سررسید را بررسی کنید. کار بدون سررسید در تقویم ظاهر نمی شود. از Classroom برای تأیید دستورالعمل ها و وضعیت ارسال استفاده کنید.",
+            "اگر کل کلاس وجود ندارد، بررسی کنید کدام حساب Google فعال است و آیا تقویم کلاس پنهان است یا خیر. اگر Google Calendar در حساب مدرسه شما در دسترس نیست، ممکن است مدرسه شما آن را خاموش کرده باشد. در رایانه، از نمای تقویم در Classroom استفاده کنید تا کار مقرر در هفته را بررسی کنید."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "آیا جلسه مطالعه ای که به تقویم Google اضافه می کنم در Classroom ظاهر می شود؟",
+          "answer": "خیر. برای رزرو وقت برای کار، یک جلسه مطالعه را به تقویم شخصی خود اضافه کنید. از تکلیف جدا می ماند و ضرب الاجل را در Classroom تغییر نمی دهد."
+        }
+      ]
+    },
+    "th": {
+      "title": "วิธีดูงาน Google Classroom ใน Google Calendar",
+      "description": "เปิดปฏิทินของชั้นเรียนจาก Google Classroom แสดงใน Google ปฏิทิน และตรวจสอบว่าเหตุใดจึงอาจขาดวันครบกำหนดของงาน",
+      "intro": "Google Classroom ได้สร้างปฏิทินที่แชร์สำหรับแต่ละชั้นเรียนแล้ว หากคุณต้องการดูกำหนดเวลาส่งงานนอกเหนือจากกำหนดการส่วนตัว ให้เริ่มจากชั้นเรียนเพื่อเปิด Google ปฏิทินด้วยบัญชีที่ถูกต้อง",
+      "answer": "ในคอมพิวเตอร์ ให้เปิดชั้นเรียนของคุณใน Google Classroom ไปที่งานของชั้นเรียนแล้วเลือก Google ปฏิทินที่ด้านบน ใน Google ปฏิทิน ให้เลือกช่องข้างชั้นเรียนของคุณใต้ปฏิทินอื่นๆ",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "เปิดปฏิทินชั้นเรียนของคุณจาก Google Classroom",
+          "paragraphs": [
+            "ใช้บัญชี Google ที่คุณใช้เข้าร่วมชั้นเรียน Google Classroom มีปฏิทินของชั้นเรียนอยู่แล้ว ดังนั้นจึงไม่มีลิงก์ปฏิทินหรือไฟล์ที่จะนำเข้า"
+          ],
+          "steps": [
+            "ในคอมพิวเตอร์ ให้ลงชื่อเข้าใช้ Google Classroom และเปิดชั้นเรียน",
+            "เปิด งานของชั้นเรียน จากนั้นเลือก Google ปฏิทินที่ด้านบน",
+            "ด้วยบัญชีเดียวกันใน Google ปฏิทิน ให้ไปที่ปฏิทินอื่นแล้วเลือกชั้นเรียน เปิดกำหนดเวลาเพื่อตรวจสอบรายละเอียด"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "ตรวจสอบสาเหตุที่งานหรือชั้นเรียนขาดหายไป",
+          "paragraphs": [
+            "หากงานหายไป ให้เปิดใน Classroom และตรวจสอบวันที่ครบกำหนด งานที่ไม่มีวันครบกำหนดจะไม่ปรากฏในปฏิทิน ใช้ Classroom เพื่อยืนยันคำแนะนำและสถานะการส่ง",
+            "ถ้าทั้งชั้นเรียนหายไป ให้ตรวจสอบว่าบัญชี Google ใดที่ใช้งานอยู่ และปฏิทินของชั้นเรียนนั้นซ่อนอยู่หรือไม่ หาก Google ปฏิทินไม่พร้อมใช้งานในบัญชีโรงเรียนของคุณ แสดงว่าโรงเรียนของคุณอาจปิดใช้งานแล้ว ในคอมพิวเตอร์ ให้ใช้มุมมองปฏิทินใน Classroom เพื่อตรวจสอบงานที่ครบกำหนดประจำสัปดาห์"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "เซสชันการเรียนที่ฉันเพิ่มใน Google ปฏิทินจะปรากฏใน Classroom หรือไม่",
+          "answer": "ไม่ปรากฏ คุณเพิ่มช่วงเวลาอ่านหนังสือในปฏิทินส่วนตัวเพื่อกันเวลาทำงานได้ กิจกรรมนี้จะแยกจากงานที่ได้รับมอบหมายและไม่เปลี่ยนวันส่งงานใน Classroom"
+        }
+      ]
+    },
+    "nl": {
+      "title": "Hoe u Google Classroom-opdrachten kunt bekijken in Google Agenda",
+      "description": "Open uw lesagenda vanuit Google Classroom, toon deze in Google Agenda en controleer waarom er mogelijk een inleverdatum voor een opdracht ontbreekt.",
+      "intro": "Google Classroom maakt al een gedeelde agenda voor elke klas. Als je de deadlines voor opdrachten naast je persoonlijke rooster wilt zien, begin dan bij de les, zodat je Google Agenda met het juiste account opent.",
+      "answer": "Open uw klas op een computer in Google Classroom. Ga naar Schoolwerk en kies bovenaan Google Agenda. Controleer in Google Agenda of het vakje naast uw klas onder Andere agenda's is geselecteerd.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Open uw lesagenda vanuit Google Classroom",
+          "paragraphs": [
+            "Gebruik het Google-account dat je gebruikt om deel te nemen aan de les. Google Classroom biedt de lesagenda al, dus er is geen agendalink of bestand om te importeren."
+          ],
+          "steps": [
+            "Meld u op een computer aan bij Google Classroom en open de lesgroep.",
+            "Open Schoolwerk en kies bovenaan Google Agenda.",
+            "Ga met hetzelfde account in Google Agenda naar Andere agenda's en selecteer de klas. Stel een deadline in om de details te controleren."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Controleer waarom een opdracht of les ontbreekt",
+          "paragraphs": [
+            "Als een opdracht ontbreekt, open je deze in Classroom en controleer je de inleverdatum. Werk zonder inleverdatum verschijnt niet in de kalender. Gebruik Classroom om instructies en inzendingsstatus te bevestigen.",
+            "Ontbreekt er een hele les, kijk dan welk Google-account actief is en of die lesagenda verborgen is. Als Google Agenda niet beschikbaar is op je schoolaccount, heeft je school dit mogelijk uitgeschakeld. Gebruik op een computer de agendaweergave in Classroom om het werk voor de week te controleren."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zal een studiesessie die ik toevoeg in Google Agenda verschijnen in Classroom?",
+          "answer": "Nee. Voeg een studiesessie toe aan uw persoonlijke agenda om tijd voor het werk te reserveren. Het blijft los van de opdracht en verandert niets aan de deadline in Classroom."
+        }
+      ]
+    },
+    "uk": {
+      "title": "Як переглянути завдання Google Classroom у Google Calendar",
+      "description": "Відкрийте календар свого класу в Google Classroom, покажіть його в Календарі Google і перевірте, чому може бути відсутня дата виконання завдання.",
+      "intro": "Google Classroom уже створює спільний календар для кожного класу. Якщо ви хочете бачити кінцеві терміни виконання завдань поруч із вашим особистим розкладом, почніть із класу, щоб відкрити Календар Google у потрібному обліковому записі.",
+      "answer": "На комп’ютері відкрийте свій клас у Google Classroom. Перейдіть до «Класної роботи» та виберіть «Календар Google» угорі. У Календарі Google перевірте, чи встановлено прапорець біля вашого класу в розділі «Інші календарі».",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Відкрийте свій календар класу в Google Classroom",
+          "paragraphs": [
+            "Використовуйте обліковий запис Google, який ви використовуєте, щоб приєднатися до класу. Google Classroom уже надає календар класу, тому немає посилання на календар або файлу для імпорту."
+          ],
+          "steps": [
+            "На комп’ютері увійдіть у Google Classroom і відкрийте клас.",
+            "Відкрийте Завдання, а потім виберіть Google Calendar угорі.",
+            "З тим самим обліковим записом у Календарі Google перейдіть до Інші календарі та виберіть клас. Відкрийте крайній термін, щоб перевірити деталі."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Перевірте, чому не вистачає завдання чи класу",
+          "paragraphs": [
+            "Якщо завдання відсутнє, відкрийте його в Classroom і перевірте дату виконання. Робота без терміну не відображається в календарі. Використовуйте Classroom, щоб підтвердити інструкції та статус подання.",
+            "Якщо весь клас відсутній, перевірте, який обліковий запис Google активний і чи цей календар класу приховано. Якщо Календар Google недоступний у вашому шкільному обліковому записі, можливо, ваша школа його вимкнула. На комп’ютері скористайтеся поданням «Календар» у Класі, щоб перевірити виконання завдань за тиждень."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Чи з’явиться навчальний сеанс, який я додаю в Календар Google, у Класі?",
+          "answer": "Ні. Додайте навчальну сесію до свого особистого календаря, щоб зарезервувати час для роботи. Воно залишається відокремленим від завдання та не змінює кінцевий термін у Classroom."
+        }
+      ]
+    },
+    "bn": {
+      "title": "গুগল ক্যালেন্ডারে কীভাবে গুগল ক্লাসরুম অ্যাসাইনমেন্ট দেখতে হয়",
+      "description": "Google ক্লাসরুম থেকে আপনার ক্লাস ক্যালেন্ডার খুলুন, এটি Google ক্যালেন্ডারে দেখান এবং কেন একটি অ্যাসাইনমেন্টের শেষ তারিখ অনুপস্থিত হতে পারে তা পরীক্ষা করুন।",
+      "intro": "Google Classroom ইতিমধ্যেই প্রতিটি ক্লাসের জন্য একটি শেয়ার করা ক্যালেন্ডার তৈরি করে। আপনি যদি আপনার ব্যক্তিগত সময়সূচীর পাশে অ্যাসাইনমেন্টের সময়সীমা দেখতে চান, তাহলে ক্লাস থেকে শুরু করুন যাতে আপনি সঠিক অ্যাকাউন্টের সাথে Google ক্যালেন্ডার খুলতে পারেন।",
+      "answer": "কম্পিউটারে, Google Classroom-এ আপনার ক্লাস খুলুন। ক্লাসওয়ার্কে যান এবং শীর্ষে Google ক্যালেন্ডার বেছে নিন। Google ক্যালেন্ডারে, অন্যান্য ক্যালেন্ডারের অধীনে আপনার ক্লাসের পাশের বাক্সটি নির্বাচন করা হয়েছে কিনা তা পরীক্ষা করুন।",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "গুগল ক্লাসরুম থেকে আপনার ক্লাস ক্যালেন্ডার খুলুন",
+          "paragraphs": [
+            "ক্লাসে যোগদানের জন্য আপনি যে Google অ্যাকাউন্টটি ব্যবহার করেন সেটি ব্যবহার করুন। Google Classroom ইতিমধ্যেই ক্লাস ক্যালেন্ডার প্রদান করে, তাই আমদানি করার জন্য কোনো ক্যালেন্ডার লিঙ্ক বা ফাইল নেই।"
+          ],
+          "steps": [
+            "একটি কম্পিউটারে, Google ক্লাসরুমে সাইন ইন করুন এবং ক্লাস খুলুন।",
+            "ক্লাসওয়ার্ক খুলুন, তারপর শীর্ষে Google ক্যালেন্ডার বেছে নিন।",
+            "Google ক্যালেন্ডারে একই অ্যাকাউন্ট দিয়ে, অন্যান্য ক্যালেন্ডারে যান এবং ক্লাস নির্বাচন করুন। বিস্তারিত চেক করতে একটি সময়সীমা খুলুন."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "কেন একটি অ্যাসাইনমেন্ট বা ক্লাস অনুপস্থিত পরীক্ষা করুন",
+          "paragraphs": [
+            "যদি একটি অ্যাসাইনমেন্ট অনুপস্থিত থাকে, এটি ক্লাসরুমে খুলুন এবং একটি নির্দিষ্ট তারিখ পরীক্ষা করুন। নির্ধারিত তারিখ ছাড়া কাজ ক্যালেন্ডারে প্রদর্শিত হয় না। নির্দেশাবলী এবং জমা দেওয়ার স্থিতি নিশ্চিত করতে ক্লাসরুম ব্যবহার করুন।",
+            "যদি একটি সম্পূর্ণ ক্লাস অনুপস্থিত থাকে তবে কোন Google অ্যাকাউন্ট সক্রিয় আছে এবং সেই ক্লাস ক্যালেন্ডারটি লুকানো আছে কিনা তা পরীক্ষা করুন। Google ক্যালেন্ডার আপনার স্কুল অ্যাকাউন্টে অনুপলব্ধ হলে, আপনার স্কুল এটি বন্ধ করে থাকতে পারে। কম্পিউটারে, ক্লাসরুমে ক্যালেন্ডার ভিউ ব্যবহার করে সপ্তাহের জন্য নির্ধারিত কাজ পরীক্ষা করুন।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "আমি Google ক্যালেন্ডারে যোগ করা একটি অধ্যয়ন অধিবেশন কি ক্লাসরুমে প্রদর্শিত হবে?",
+          "answer": "না। কাজের জন্য সময় রিজার্ভ করতে আপনার ব্যক্তিগত ক্যালেন্ডারে একটি স্টাডি সেশন যোগ করুন। এটি অ্যাসাইনমেন্ট থেকে আলাদা থাকে এবং ক্লাসরুমের সময়সীমা পরিবর্তন করে না।"
+        }
+      ]
+    },
+    "ur": {
+      "title": "گوگل کیلنڈر میں گوگل کلاس روم اسائنمنٹس کو کیسے دیکھیں",
+      "description": "گوگل کلاس روم سے اپنا کلاس کیلنڈر کھولیں، اسے گوگل کیلنڈر میں دکھائیں، اور چیک کریں کہ اسائنمنٹ کی آخری تاریخ کیوں غائب ہے۔",
+      "intro": "گوگل کلاس روم پہلے ہی ہر کلاس کے لیے ایک مشترکہ کیلنڈر بناتا ہے۔ اگر آپ اپنے ذاتی شیڈول کے ساتھ اسائنمنٹ کی آخری تاریخ دیکھنا چاہتے ہیں تو کلاس سے شروع کریں تاکہ آپ صحیح اکاؤنٹ کے ساتھ گوگل کیلنڈر کھول سکیں۔",
+      "answer": "کمپیوٹر پر، گوگل کلاس روم میں اپنی کلاس کھولیں۔ کلاس ورک پر جائیں اور سب سے اوپر گوگل کیلنڈر منتخب کریں۔ گوگل کیلنڈر میں، چیک کریں کہ دیگر کیلنڈرز کے تحت آپ کی کلاس کے ساتھ والا باکس منتخب ہے۔",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "گوگل کلاس روم سے اپنا کلاس کیلنڈر کھولیں۔",
+          "paragraphs": [
+            "وہ گوگل اکاؤنٹ استعمال کریں جو آپ کلاس میں شامل ہونے کے لیے استعمال کرتے ہیں۔ Google Classroom پہلے سے ہی کلاس کیلنڈر فراہم کرتا ہے، لہذا درآمد کرنے کے لیے کوئی کیلنڈر لنک یا فائل نہیں ہے۔"
+          ],
+          "steps": [
+            "کمپیوٹر پر، گوگل کلاس روم میں سائن ان کریں اور کلاس کھولیں۔",
+            "کلاس ورک کھولیں، پھر سب سے اوپر گوگل کیلنڈر منتخب کریں۔",
+            "گوگل کیلنڈر میں اسی اکاؤنٹ کے ساتھ، دوسرے کیلنڈرز پر جائیں اور کلاس کو منتخب کریں۔ تفصیلات چیک کرنے کے لیے ایک آخری تاریخ کھولیں۔"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "چیک کریں کہ اسائنمنٹ یا کلاس کیوں غائب ہے۔",
+          "paragraphs": [
+            "اگر کوئی اسائنمنٹ غائب ہے تو اسے کلاس روم میں کھولیں اور مقررہ تاریخ کی جانچ کریں۔ مقررہ تاریخ کے بغیر کام کیلنڈر میں ظاہر نہیں ہوتا ہے۔ ہدایات اور جمع کرانے کی حیثیت کی تصدیق کے لیے کلاس روم کا استعمال کریں۔",
+            "اگر پوری کلاس غائب ہے تو چیک کریں کہ کون سا گوگل اکاؤنٹ فعال ہے اور آیا وہ کلاس کیلنڈر چھپا ہوا ہے۔ اگر گوگل کیلنڈر آپ کے اسکول کے اکاؤنٹ پر دستیاب نہیں ہے، تو ہوسکتا ہے کہ آپ کے اسکول نے اسے بند کردیا ہو۔ کمپیوٹر پر، ہفتے کے لیے مقررہ کام کی جانچ کرنے کے لیے کلاس روم میں کیلنڈر کا منظر استعمال کریں۔"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "کیا میں Google کیلنڈر میں جو اسٹڈی سیشن شامل کرتا ہوں وہ کلاس روم میں ظاہر ہوگا؟",
+          "answer": "نہیں، کام کے لیے وقت محفوظ کرنے کے لیے اپنے ذاتی کیلنڈر میں مطالعاتی سیشن شامل کریں۔ یہ اسائنمنٹ سے الگ رہتا ہے اور کلاس روم میں آخری تاریخ کو تبدیل نہیں کرتا ہے۔"
+        }
+      ]
+    },
+    "ta": {
+      "title": "கூகுள் கேலெண்டரில் கூகுள் கிளாஸ்ரூம் அசைன்மென்ட்களை எப்படி பார்ப்பது",
+      "description": "கூகுள் கிளாஸ்ரூமிலிருந்து உங்கள் வகுப்பு காலெண்டரைத் திறந்து, அதை கூகுள் கேலெண்டரில் காட்டவும், மேலும் அஸைன்மென்ட் காலெண்டரை ஏன் காணவில்லை என்று பார்க்கவும்.",
+      "intro": "Google Classroom ஏற்கனவே ஒவ்வொரு வகுப்பிற்கும் பகிரப்பட்ட காலெண்டரை உருவாக்குகிறது. உங்கள் தனிப்பட்ட கால அட்டவணையுடன் ஒதுக்கீட்டு காலக்கெடுவைக் காண விரும்பினால், வகுப்பில் இருந்து தொடங்கவும், எனவே சரியான கணக்குடன் Google Calendar ஐத் திறக்கவும்.",
+      "answer": "கணினியில், Google வகுப்பறையில் உங்கள் வகுப்பைத் திறக்கவும். கிளாஸ்வொர்க்கிற்குச் சென்று மேலே உள்ள Google Calendarஐத் தேர்ந்தெடுக்கவும். கூகுள் கேலெண்டரில், பிற காலெண்டர்களின் கீழ் உங்கள் வகுப்பிற்கு அடுத்துள்ள பெட்டி தேர்ந்தெடுக்கப்பட்டுள்ளதா என சரிபார்க்கவும்.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "கூகுள் கிளாஸ்ரூமிலிருந்து உங்கள் வகுப்பு காலெண்டரைத் திறக்கவும்",
+          "paragraphs": [
+            "வகுப்பில் சேர நீங்கள் பயன்படுத்தும் Google கணக்கைப் பயன்படுத்தவும். Google Classroom ஏற்கனவே வகுப்பு காலெண்டரை வழங்குகிறது, எனவே இறக்குமதி செய்ய காலண்டர் இணைப்பு அல்லது கோப்பு எதுவும் இல்லை."
+          ],
+          "steps": [
+            "கணினியில், Google வகுப்பறையில் உள்நுழைந்து வகுப்பைத் திறக்கவும்.",
+            "கிளாஸ்வொர்க்கைத் திறந்து, மேலே கூகுள் கேலெண்டரைத் தேர்ந்தெடுக்கவும்.",
+            "Google Calendar இல் உள்ள அதே கணக்குடன், மற்ற காலெண்டர்களுக்குச் சென்று வகுப்பைத் தேர்ந்தெடுக்கவும். விவரங்களைச் சரிபார்க்க காலக்கெடுவைத் திறக்கவும்."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "ஒரு பணி அல்லது வகுப்பு ஏன் இல்லை என்பதைச் சரிபார்க்கவும்",
+          "paragraphs": [
+            "ஒரு அசைன்மென்ட் விடுபட்டால், அதை வகுப்பறையில் திறந்து கடைசி தேதியை சரிபார்க்கவும். காலெண்டரில் காலக்கெடு இல்லாத வேலை தோன்றாது. அறிவுறுத்தல்கள் மற்றும் சமர்ப்பிப்பு நிலையை உறுதிப்படுத்த வகுப்பறையைப் பயன்படுத்தவும்.",
+            "முழு வகுப்பையும் காணவில்லை என்றால், எந்த Google கணக்கு செயலில் உள்ளது மற்றும் அந்த வகுப்பு காலெண்டர் மறைக்கப்பட்டுள்ளதா என்பதைச் சரிபார்க்கவும். உங்கள் பள்ளிக் கணக்கில் Google Calendar இல்லை என்றால், உங்கள் பள்ளி அதை முடக்கியிருக்கலாம். கம்ப்யூட்டரில், வாரத்திற்கான வேலையைச் சரிபார்க்க, வகுப்பறையில் உள்ள காலண்டர் காட்சியைப் பயன்படுத்தவும்."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "கூகுள் கேலெண்டரில் நான் சேர்க்கும் ஆய்வு அமர்வு வகுப்பறையில் தோன்றுமா?",
+          "answer": "இல்லை. வேலைக்கான நேரத்தை ஒதுக்க உங்கள் தனிப்பட்ட காலெண்டரில் ஒரு ஆய்வு அமர்வைச் சேர்க்கவும். இது ஒதுக்கீட்டில் இருந்து தனித்தனியாக இருக்கும் மற்றும் வகுப்பறையில் காலக்கெடுவை மாற்றாது."
+        }
+      ]
+    },
+    "te": {
+      "title": "Google క్యాలెండర్‌లో Google క్లాస్‌రూమ్ అసైన్‌మెంట్‌లను ఎలా చూడాలి",
+      "description": "Google క్లాస్‌రూమ్ నుండి మీ క్లాస్ క్యాలెండర్‌ని తెరిచి, దానిని Google క్యాలెండర్‌లో చూపండి మరియు అసైన్‌మెంట్ గడువు తేదీ ఎందుకు మిస్ అయిందో తనిఖీ చేయండి.",
+      "intro": "Google Classroom ఇప్పటికే ప్రతి తరగతికి భాగస్వామ్య క్యాలెండర్‌ను సృష్టిస్తోంది. మీరు మీ వ్యక్తిగత షెడ్యూల్‌తో పాటు అసైన్‌మెంట్ గడువులను చూడాలనుకుంటే, తరగతి నుండి ప్రారంభించండి, తద్వారా మీరు సరైన ఖాతాతో Google క్యాలెండర్‌ను తెరవండి.",
+      "answer": "కంప్యూటర్‌లో, Google Classroomలో మీ తరగతిని తెరవండి. క్లాస్‌వర్క్‌కి వెళ్లి, ఎగువన ఉన్న Google క్యాలెండర్‌ని ఎంచుకోండి. Google క్యాలెండర్‌లో, ఇతర క్యాలెండర్‌ల క్రింద మీ తరగతి పక్కన ఉన్న పెట్టె ఎంచుకోబడిందో లేదో తనిఖీ చేయండి.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google Classroom నుండి మీ తరగతి క్యాలెండర్‌ను తెరవండి",
+          "paragraphs": [
+            "తరగతిలో చేరడానికి మీరు ఉపయోగించే Google ఖాతాను ఉపయోగించండి. Google Classroom ఇప్పటికే క్లాస్ క్యాలెండర్‌ను అందిస్తుంది, కాబట్టి దిగుమతి చేయడానికి క్యాలెండర్ లింక్ లేదా ఫైల్ లేదు."
+          ],
+          "steps": [
+            "కంప్యూటర్‌లో, Google తరగతి గదికి సైన్ ఇన్ చేసి, తరగతిని తెరవండి.",
+            "క్లాస్‌వర్క్‌ని తెరిచి, ఆపై ఎగువన ఉన్న Google క్యాలెండర్‌ని ఎంచుకోండి.",
+            "Google క్యాలెండర్‌లోని అదే ఖాతాతో, ఇతర క్యాలెండర్‌లకు వెళ్లి, తరగతిని ఎంచుకోండి. వివరాలను తనిఖీ చేయడానికి గడువును తెరవండి."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "అసైన్‌మెంట్ లేదా క్లాస్ ఎందుకు తప్పిపోయిందో తనిఖీ చేయండి",
+          "paragraphs": [
+            "అసైన్‌మెంట్ మిస్ అయినట్లయితే, దాన్ని Classroomలో తెరిచి, గడువు తేదీని తనిఖీ చేయండి. గడువు తేదీ లేని పని క్యాలెండర్‌లో కనిపించదు. సూచనలు మరియు సమర్పణ స్థితిని నిర్ధారించడానికి Classroomను ఉపయోగించండి.",
+            "మొత్తం తరగతి తప్పిపోయినట్లయితే, ఏ Google ఖాతా సక్రియంగా ఉందో మరియు ఆ తరగతి క్యాలెండర్ దాచబడిందో లేదో తనిఖీ చేయండి. మీ పాఠశాల ఖాతాలో Google క్యాలెండర్ అందుబాటులో లేకుంటే, మీ పాఠశాల దానిని ఆఫ్ చేసి ఉండవచ్చు. కంప్యూటర్‌లో, వారంలోని పనిని తనిఖీ చేయడానికి Classroomలో క్యాలెండర్ వీక్షణను ఉపయోగించండి."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Google క్యాలెండర్‌లో నేను జోడించే స్టడీ సెషన్ Classroomలో కనిపిస్తుందా?",
+          "answer": "లేదు. పని కోసం సమయాన్ని రిజర్వ్ చేయడానికి మీ వ్యక్తిగత క్యాలెండర్‌కు అధ్యయన సెషన్‌ను జోడించండి. ఇది అసైన్‌మెంట్ నుండి వేరుగా ఉంటుంది మరియు Classroomలో గడువును మార్చదు."
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何在 Google 日曆中檢視 Google 課堂作業",
+      "description": "從 Google 課堂開啟您的課程日曆，將其顯示在 Google 日曆中，然後檢查作業截止日期可能缺少的原因。",
+      "intro": "Google Classroom 已經為每個班級建立了一個共用行事曆。如果您想在個人日程表旁邊查看作業截止日期，請從課堂開始，以便使用正確的帳戶開啟 Google 日曆。",
+      "answer": "在電腦上，在 Google 課堂中開啟您的課程。前往“課業”並選擇頂部的“Google 日曆”。在 Google 日曆中，檢查「其他日曆」下班級旁邊的方塊是否為選取狀態。",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "從 Google 課堂開啟您的課程日曆",
+          "paragraphs": [
+            "使用您用來加入課程的 Google 帳戶。 Google Classroom 已提供課程日曆，因此無需匯入日曆連結或文件。"
+          ],
+          "steps": [
+            "在電腦上，登入 Google 課堂並開啟課程。",
+            "開啟“課業”，然後選擇頂部的“Google 日曆”。",
+            "使用 Google 日曆中的相同帳戶，前往其他日曆並選擇課程。設定截止日期以檢查詳細資訊。"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "檢查作業或課程缺失的原因",
+          "paragraphs": [
+            "如果作業遺失，請在「課堂」中開啟它並檢查截止日期。沒有截止日期的工作不會出現在日曆中。使用“課堂”確認說明和提交狀態。",
+            "如果整個課程遺失，請檢查哪個 Google 帳戶處於活動狀態以及該課程日曆是否被隱藏。如果您的學校帳戶無法使用 Google 日曆，則您的學校可能已將其關閉。在電腦上，使用「課堂」中的日曆檢視來檢查本週的到期作業。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "我在 Google 日曆中新增的學習課程會出現在「課堂」中嗎？",
+          "answer": "不需要。在您的個人行事曆中新增學習課程，為工作預留時間。它與作業分開，並且不會更改“課堂”中的截止日期。"
+        }
+      ]
+    },
+    "he": {
+      "title": "כיצד לראות מטלות של Google Classroom ביומן Google",
+      "description": "פתח את יומן הכיתה שלך מ-Google Classroom, הצג אותו ביומן Google ובדוק מדוע ייתכן שחסר תאריך יעד של מטלה.",
+      "intro": "Google Classroom כבר יוצר יומן משותף לכל כיתה. אם אתה רוצה לראות מועדים למטלות לצד לוח הזמנים האישי שלך, התחל מהשיעור כדי לפתוח את יומן Google עם החשבון הנכון.",
+      "answer": "במחשב, פתחו את הכיתה שלכם ב-Google Classroom. עברו אל ״עבודה״ ובחרו למעלה את יומן Google. תחת ״יומנים אחרים״, סמנו את התיבה שליד הכיתה.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "פתח את יומן הכיתה שלך מ-Google Classroom",
+          "paragraphs": [
+            "השתמש בחשבון Google שבו אתה משתמש כדי להצטרף לכיתה. Google Classroom כבר מספק את יומן הכיתה, כך שאין קישור ליומן או קובץ לייבא."
+          ],
+          "steps": [
+            "במחשב, היכנס ל-Google Classroom ופתח את הכיתה.",
+            "פתח את 'עבודה' ולאחר מכן בחר יומן Google בחלק העליון.",
+            "עם אותו חשבון ביומן Google, עבור אל יומנים אחרים ובחר את הכיתה. פתח מועד אחרון לבדיקת הפרטים."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "בדוק מדוע חסרה מטלה או שיעור",
+          "paragraphs": [
+            "אם חסרה מטלה, פתח אותה ב-Classroom ובדוק אם יש תאריך יעד. עבודה ללא תאריך יעד לא מופיעה בלוח השנה. השתמש ב-Classroom כדי לאשר את ההוראות ואת סטטוס ההגשה.",
+            "אם חסרה כיתה שלמה, בדוק איזה חשבון Google פעיל והאם יומן הכיתה הזה מוסתר. אם יומן Google אינו זמין בחשבון בית הספר שלך, ייתכן שבית הספר שלך כיבה אותו. במחשב, השתמש בתצוגת היומן ב-Classroom כדי לבדוק את העבודה שנקבעה לשבוע."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "האם מפגש לימוד שאוסיף ביומן Google יופיע ב-Classroom?",
+          "answer": "לא. הוסף מפגש לימוד ללוח השנה האישי שלך כדי לשמור זמן לעבודה. זה נשאר נפרד מהמטלה ואינו משנה את המועד האחרון ב-Classroom."
+        }
+      ]
+    },
+    "fil": {
+      "title": "Paano makita ang mga takdang-aralin sa Google Classroom sa Google Calendar",
+      "description": "Buksan ang kalendaryo ng iyong klase mula sa Google Classroom, ipakita ito sa Google Calendar, at tingnan kung bakit maaaring nawawala ang takdang petsa ng takdang-aralin.",
+      "intro": "Gumagawa na ang Google Classroom ng nakabahaging kalendaryo para sa bawat klase. Kung gusto mong makita ang mga deadline ng pagtatalaga sa tabi ng iyong personal na iskedyul, magsimula sa klase upang mabuksan mo ang Google Calendar gamit ang tamang account.",
+      "answer": "Sa isang computer, buksan ang iyong klase sa Google Classroom. Pumunta sa Classwork at piliin ang Google Calendar sa itaas. Sa Google Calendar, suriin na ang kahon sa tabi ng iyong klase sa ilalim ng Iba pang mga kalendaryo ay napili.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Buksan ang kalendaryo ng iyong klase mula sa Google Classroom",
+          "paragraphs": [
+            "Gamitin ang Google account na ginagamit mo para sumali sa klase. Ibinibigay na ng Google Classroom ang kalendaryo ng klase, kaya walang link sa kalendaryo o file na ii-import."
+          ],
+          "steps": [
+            "Sa isang computer, mag-sign in sa Google Classroom at buksan ang klase.",
+            "Buksan ang Classwork, pagkatapos ay piliin ang Google Calendar sa itaas.",
+            "Gamit ang parehong account sa Google Calendar, pumunta sa Iba pang mga kalendaryo at piliin ang klase. Magbukas ng deadline para suriin ang mga detalye."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Suriin kung bakit walang assignment o klase",
+          "paragraphs": [
+            "Kung may kulang na assignment, buksan ito sa Classroom at tingnan kung may takdang petsa. Ang trabaho nang walang takdang petsa ay hindi lalabas sa kalendaryo. Gamitin ang Classroom para kumpirmahin ang mga tagubilin at status ng pagsusumite.",
+            "Kung kulang ang isang buong klase, tingnan kung aling Google account ang aktibo at kung nakatago ang kalendaryo ng klase. Kung hindi available ang Google Calendar sa iyong account sa paaralan, maaaring na-off ito ng iyong paaralan. Sa isang computer, gamitin ang view ng Kalendaryo sa Classroom upang tingnan ang nararapat na trabaho para sa linggo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Lalabas ba sa Classroom ang isang session ng pag-aaral na idaragdag ko sa Google Calendar?",
+          "answer": "Hindi. Magdagdag ng sesyon ng pag-aaral sa iyong personal na kalendaryo upang magreserba ng oras para sa trabaho. Nananatili itong hiwalay sa takdang-aralin at hindi binabago ang deadline sa Classroom."
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak zobrazit úkoly Učebny Google v Kalendáři Google",
+      "description": "Otevřete svůj kalendář kurzu z Učebny Google, zobrazte jej v Kalendáři Google a zkontrolujte, proč může chybět termín dokončení úkolu.",
+      "intro": "Učebna Google již pro každý kurz vytváří sdílený kalendář. Pokud chcete vidět termíny úkolů vedle svého osobního rozvrhu, začněte od třídy, abyste otevřeli Kalendář Google se správným účtem.",
+      "answer": "Na počítači otevřete svůj kurz v Učebně Google. Přejděte na Práce v kurzu a nahoře vyberte Kalendář Google. V Kalendáři Google zkontrolujte, zda je zaškrtnuto políčko vedle vaší třídy v části Jiné kalendáře.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Otevřete kalendář kurzu z Učebny Google",
+          "paragraphs": [
+            "Použijte účet Google, který používáte pro vstup do kurzu. Učebna Google již nabízí kalendář třídy, takže zde není žádný odkaz na kalendář ani soubor k importu."
+          ],
+          "steps": [
+            "Na počítači se přihlaste do Učebny Google a otevřete kurz.",
+            "Otevřete Práce v kurzu a poté nahoře vyberte Kalendář Google.",
+            "Se stejným účtem v Kalendáři Google přejděte na Jiné kalendáře a vyberte třídu. Otevřete termín a zkontrolujte podrobnosti."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Zkontrolujte, proč chybí úkol nebo kurz",
+          "paragraphs": [
+            "Pokud úkol chybí, otevřete ho v Učebně a zkontrolujte termín dokončení. Práce bez termínu se v kalendáři neobjeví. Pomocí Učebny potvrďte pokyny a stav odevzdání.",
+            "Pokud chybí celý kurz, zkontrolujte, který účet Google je aktivní a zda není tento kalendář kurzu skrytý. Pokud ve vašem školním účtu není Kalendář Google dostupný, vaše škola jej možná vypnula. V počítači použijte zobrazení Kalendář v Učebně a zkontrolujte si práci, kterou jste pro daný týden měli."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zobrazí se studijní sezení, které přidám do Kalendáře Google, v Učebně?",
+          "answer": "Ne. Přidejte si studijní sezení do svého osobního kalendáře, abyste si vyhradili čas na práci. Zůstává oddělené od úkolu a nemění termín v Učebně."
+        }
+      ]
+    },
+    "sv": {
+      "title": "Så här ser du Google Classroom-uppgifter i Google Kalender",
+      "description": "Öppna din klasskalender från Google Classroom, visa den i Google Kalender och kontrollera varför ett inlämningsdatum för en uppgift saknas.",
+      "intro": "Google Classroom skapar redan en delad kalender för varje klass. Om du vill se deadlines för uppdrag bredvid ditt personliga schema, börja från klassen så att du öppnar Google Kalender med rätt konto.",
+      "answer": "Öppna din klass i Google Classroom på en dator. Gå till Klassuppgifter och välj Google Kalender högst upp. I Google Kalender, kontrollera att rutan bredvid din klass under Andra kalendrar är markerad.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Öppna din klasskalender från Google Classroom",
+          "paragraphs": [
+            "Använd det Google-konto du använder för att gå med i klassen. Google Classroom tillhandahåller redan klasskalendern, så det finns ingen kalenderlänk eller fil att importera."
+          ],
+          "steps": [
+            "Logga in på Google Classroom på en dator och öppna klassen.",
+            "Öppna Klassuppgifter och välj sedan Google Kalender högst upp.",
+            "Med samma konto i Google Kalender, gå till Andra kalendrar och välj klass. Öppna en deadline för att kontrollera detaljerna."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Kontrollera varför en uppgift eller klass saknas",
+          "paragraphs": [
+            "Om en uppgift saknas öppnar du den i Classroom och letar efter ett förfallodatum. Arbete utan förfallodatum syns inte i kalendern. Använd Classroom för att bekräfta instruktioner och inlämningsstatus.",
+            "Om en hel klass saknas, kontrollera vilket Google-konto som är aktivt och om den klasskalendern är dold. Om Google Kalender inte är tillgängligt på ditt skolkonto kan din skola ha stängt av det. På en dator kan du använda kalendervyn i Classroom för att kontrollera förfallodagar för veckan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kommer en studiesession jag lägger till i Google Kalender att visas i Classroom?",
+          "answer": "Nej. Lägg till ett studiepass i din personliga kalender för att reservera tid för arbetet. Den förblir åtskild från uppgiften och ändrar inte deadline i Classroom."
+        }
+      ]
+    },
+    "ca": {
+      "title": "Com veure les tasques de Google Classroom a Google Calendar",
+      "description": "Obriu el vostre calendari de classe des de Google Classroom, mostreu-lo a Google Calendar i comproveu per què pot faltar una data de venciment de la tasca.",
+      "intro": "Google Classroom ja crea un calendari compartit per a cada classe. Si voleu veure els terminis de les tasques al costat del vostre horari personal, comenceu des de la classe per obrir Google Calendar amb el compte adequat.",
+      "answer": "En un ordinador, obre la teva classe a Google Classroom. Aneu a Treball de classe i seleccioneu Google Calendar a la part superior. A Google Calendar, comproveu que la casella al costat de la classe a Altres calendaris estigui seleccionada.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Obriu el vostre calendari de classe des de Google Classroom",
+          "paragraphs": [
+            "Utilitzeu el compte de Google que feu servir per unir-vos a la classe. Google Classroom ja proporciona el calendari de la classe, de manera que no hi ha cap enllaç de calendari ni cap fitxer per importar."
+          ],
+          "steps": [
+            "En un ordinador, inicieu la sessió a Google Classroom i obriu la classe.",
+            "Obriu Treballs de classe i, a continuació, trieu Google Calendar a la part superior.",
+            "Amb el mateix compte a Google Calendar, aneu a Altres calendaris i seleccioneu la classe. Obriu un termini per comprovar els detalls."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Comproveu per què falta una tasca o classe",
+          "paragraphs": [
+            "Si falta una tasca, obriu-la a Classroom i comproveu si hi ha una data de venciment. Els treballs sense data de venciment no apareixen al calendari. Utilitzeu Classroom per confirmar les instruccions i l'estat d'enviament.",
+            "Si no trobeu una classe sencera, comproveu quin compte de Google teniu actiu i si el calendari de la classe està amagat. Si Google Calendar no està disponible al compte escolar, és possible que el centre l’hagi desactivat. En un ordinador, feu servir la vista Calendari de Classroom per consultar els lliuraments de la setmana."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Una sessió d'estudi que afegeixo a Google Calendar apareixerà a Classroom?",
+          "answer": "No. Afegiu una sessió d'estudi al vostre calendari personal per reservar temps per al treball. Es manté independent de la tasca i no canvia la data límit a Classroom."
+        }
+      ]
+    },
+    "da": {
+      "title": "Sådan ser du Google Classroom-opgaver i Google Kalender",
+      "description": "Åbn din klassekalender fra Google Classroom, vis den i Google Kalender, og tjek, hvorfor en opgaveafleveringsdato muligvis mangler.",
+      "intro": "Google Classroom opretter allerede en delt kalender for hvert hold. Hvis du vil se deadlines for opgaver ved siden af ​​din personlige tidsplan, skal du starte fra klassen, så du åbner Google Kalender med den rigtige konto.",
+      "answer": "Åbn dit hold i Google Classroom på en computer. Gå til Ressourcer, og vælg Google Kalender øverst. I Google Kalender skal du kontrollere, at feltet ud for din klasse under Andre kalendere er markeret.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Åbn din klassekalender fra Google Classroom",
+          "paragraphs": [
+            "Brug den Google-konto, du bruger til at deltage i klassen. Google Classroom leverer allerede klassekalenderen, så der er ingen kalenderlink eller fil at importere."
+          ],
+          "steps": [
+            "Log ind på Google Classroom på en computer, og åbn klassen.",
+            "Åbn Ressourcer, og vælg derefter Google Kalender øverst.",
+            "Med den samme konto i Google Kalender skal du gå til Andre kalendere og vælge klassen. Åbn en deadline for at tjekke detaljerne."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Tjek, hvorfor en opgave eller klasse mangler",
+          "paragraphs": [
+            "Hvis der mangler en opgave, skal du åbne den i Classroom og tjekke efter en afleveringsdato. Arbejde uden forfaldsdato fremgår ikke af kalenderen. Brug Classroom til at bekræfte instruktioner og indsendelsesstatus.",
+            "Hvis en hel klasse mangler, skal du kontrollere, hvilken Google-konto der er aktiv, og om den pågældende klassekalender er skjult. Hvis Google Kalender ikke er tilgængelig på din skolekonto, kan din skole have slået den fra. På en computer kan du bruge kalendervisningen i Classroom til at tjekke ugen, der skal arbejde."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vil en undervisningssession, jeg tilføjer i Google Kalender, blive vist i Classroom?",
+          "answer": "Nej. Tilføj en studiesession til din personlige kalender for at reservere tid til arbejdet. Den forbliver adskilt fra opgaven og ændrer ikke deadline i Classroom."
+        }
+      ]
+    },
+    "fi": {
+      "title": "Kuinka nähdä Google Classroomin tehtävät Google-kalenterissa",
+      "description": "Avaa kurssikalenteri Google Classroomista, näytä se Google-kalenterissa ja tarkista, miksi tehtävän eräpäivä saattaa puuttua.",
+      "intro": "Google Classroom luo jo jaetun kalenterin jokaiselle kurssille. Jos haluat nähdä tehtävien määräajat henkilökohtaisen aikataulusi rinnalla, aloita luokasta, jotta avaat Google-kalenterin oikealla tilillä.",
+      "answer": "Avaa luokkasi tietokoneella Google Classroomissa. Siirry Tehtävät-osioon ja valitse yläreunasta Google-kalenteri. Tarkista Google-kalenterissa, että luokkasi vieressä oleva Muut kalenterit -kohdan valintaruutu on valittuna.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Avaa kurssikalenteri Google Classroomista",
+          "paragraphs": [
+            "Käytä Google-tiliä, jota käytät luokkaan liittymiseen. Google Classroom tarjoaa jo luokan kalenterin, joten tuotavaa kalenterilinkkiä tai tiedostoa ei ole."
+          ],
+          "steps": [
+            "Kirjaudu tietokoneella Google Classroomiin ja avaa kurssi.",
+            "Avaa Tehtävät ja valitse sitten Google-kalenteri ylhäältä.",
+            "Siirry samalla tilillä Google-kalenterissa kohtaan Muut kalenterit ja valitse luokka. Avaa määräaika tarkistaaksesi tiedot."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Tarkista, miksi tehtävä tai luokka puuttuu",
+          "paragraphs": [
+            "Jos tehtävä puuttuu, avaa se Classroomissa ja tarkista eräpäivä. Työt ilman eräpäivää eivät näy kalenterissa. Käytä Classroomia ohjeet ja lähetyksen tilan vahvistamiseen.",
+            "Jos koko luokka puuttuu, tarkista, mikä Google-tili on aktiivinen ja onko kyseinen luokkakalenteri piilotettu. Jos Google-kalenteri ei ole käytettävissä koulutililläsi, koulusi on saattanut poistaa sen käytöstä. Käytä tietokoneella Classroomin kalenterinäkymää tarkistaaksesi viikon työpäivät."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Näkyykö Google-kalenteriin lisäämäni opintojakso Classroomissa?",
+          "answer": "Ei. Lisää opintojakso henkilökohtaiseen kalenteriisi varataksesi aikaa työhön. Se pysyy erillään tehtävästä eikä muuta Classroomin määräaikaa."
+        }
+      ]
+    },
+    "el": {
+      "title": "Πώς να δείτε τις εργασίες Google Classroom στο Ημερολόγιο Google",
+      "description": "Ανοίξτε το ημερολόγιο της τάξης σας από το Google Classroom, εμφανίστε το στο Ημερολόγιο Google και ελέγξτε γιατί μπορεί να λείπει μια ημερομηνία λήξης της εργασίας.",
+      "intro": "Το Google Classroom δημιουργεί ήδη ένα κοινόχρηστο ημερολόγιο για κάθε τάξη. Εάν θέλετε να δείτε τις προθεσμίες ανάθεσης εκτός από το προσωπικό σας πρόγραμμα, ξεκινήστε από το μάθημα, ώστε να ανοίξετε το Ημερολόγιο Google με τον σωστό λογαριασμό.",
+      "answer": "Σε υπολογιστή, ανοίξτε την τάξη σας στο Google Classroom. Μεταβείτε στην Εργασία και επιλέξτε Ημερολόγιο Google στην κορυφή. Στο Ημερολόγιο Google, ελέγξτε ότι είναι επιλεγμένο το πλαίσιο δίπλα στην τάξη σας στην ενότητα Άλλα ημερολόγια.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Ανοίξτε το ημερολόγιο της τάξης σας από το Google Classroom",
+          "paragraphs": [
+            "Χρησιμοποιήστε τον λογαριασμό Google που χρησιμοποιείτε για να συμμετάσχετε στην τάξη. Το Google Classroom παρέχει ήδη το ημερολόγιο τάξης, επομένως δεν υπάρχει σύνδεσμος ή αρχείο ημερολογίου για εισαγωγή."
+          ],
+          "steps": [
+            "Σε υπολογιστή, συνδεθείτε στο Google Classroom και ανοίξτε την τάξη.",
+            "Ανοίξτε την Εργασία στην τάξη και, στη συνέχεια, επιλέξτε Ημερολόγιο Google στο επάνω μέρος.",
+            "Με τον ίδιο λογαριασμό στο Ημερολόγιο Google, μεταβείτε στα Άλλα ημερολόγια και επιλέξτε την τάξη. Ανοίξτε μια προθεσμία για να ελέγξετε τις λεπτομέρειες."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Ελέγξτε γιατί λείπει μια εργασία ή μια τάξη",
+          "paragraphs": [
+            "Εάν λείπει μια εργασία, ανοίξτε την στο Classroom και ελέγξτε για ημερομηνία λήξης. Η εργασία χωρίς ημερομηνία λήξης δεν εμφανίζεται στο ημερολόγιο. Χρησιμοποιήστε το Classroom για να επιβεβαιώσετε οδηγίες και την κατάσταση υποβολής.",
+            "Εάν λείπει μια ολόκληρη τάξη, ελέγξτε ποιος λογαριασμός Google είναι ενεργός και αν αυτό το ημερολόγιο τάξης είναι κρυφό. Εάν το Ημερολόγιο Google δεν είναι διαθέσιμο στον σχολικό λογαριασμό σας, το σχολείο σας μπορεί να το έχει απενεργοποιήσει. Σε υπολογιστή, χρησιμοποιήστε την προβολή Ημερολογίου στο Classroom για να ελέγξετε την προβλεπόμενη εργασία για την εβδομάδα."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Μια συνεδρία μελέτης που προσθέτω στο Ημερολόγιο Google θα εμφανίζεται στο Classroom;",
+          "answer": "Όχι. Προσθέστε μια συνεδρία μελέτης στο προσωπικό σας ημερολόγιο για να κρατήσετε χρόνο για την εργασία. Παραμένει χωριστά από την εργασία και δεν αλλάζει την προθεσμία στο Classroom."
+        }
+      ]
+    },
+    "hu": {
+      "title": "A Google Tanterem-feladatok megtekintése a Google Naptárban",
+      "description": "Nyissa meg kurzusnaptárát a Google Tanteremből, mutassa meg a Google Naptárban, és ellenőrizze, hogy miért hiányzik a feladat esedékessége.",
+      "intro": "A Google Tanterem már minden osztályhoz létrehoz egy megosztott naptárt. Ha személyes ütemezése mellett szeretné látni a feladatok határidejét, kezdje el az osztályból, hogy a megfelelő fiókkal nyissa meg a Google Naptárt.",
+      "answer": "Számítógépen nyissa meg kurzusát a Google Tanteremben. Nyissa meg a Feladatok oldalt, és válassza felül a Google Naptárat. A Google Naptárban jelölje be, hogy be van-e jelölve az osztálya melletti jelölőnégyzet az Egyéb naptárak alatt.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Nyissa meg osztálynaptárát a Google Tanteremből",
+          "paragraphs": [
+            "Használja azt a Google-fiókot, amelyet a kurzushoz való csatlakozáshoz használ. A Google Tanterem már biztosítja az osztálynaptárt, így nincs importálható naptárhivatkozás vagy fájl."
+          ],
+          "steps": [
+            "Számítógépen jelentkezzen be a Google Tanterembe, és nyissa meg a kurzust.",
+            "Nyissa meg a Feladatokat, majd válassza felül a Google Naptárat.",
+            "Ugyanezzel a fiókkal a Google Naptárban lépjen az Egyéb naptárak oldalra, és válassza ki az osztályt. Nyissa meg a határidőt a részletek ellenőrzésére."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Ellenőrizze, hogy miért hiányzik egy feladat vagy osztály",
+          "paragraphs": [
+            "Ha egy feladat hiányzik, nyissa meg a Tanteremben, és ellenőrizze a határidőt. A határidő nélküli munka nem jelenik meg a naptárban. A Tanterem használatával ellenőrizze az utasításokat és a beküldés állapotát.",
+            "Ha egy egész osztály hiányzik, ellenőrizze, hogy melyik Google-fiók aktív, és hogy az osztálynaptár nincs-e elrejtve. Ha a Google Naptár nem érhető el iskolai fiókjában, előfordulhat, hogy iskolája kikapcsolta. Számítógépen használja a Tanterem Naptár nézetét a héten esedékes munkák ellenőrzéséhez."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Megjelenik a Tanteremben a Google Naptárban hozzáadott tanulmányi munkamenet?",
+          "answer": "Nem. Adjon hozzá egy tanulmányi szekciót személyes naptárához, hogy időt foglaljon a munkára. Külön marad a feladattól, és nem módosítja a határidőt a Tanteremben."
+        }
+      ]
+    },
+    "ms": {
+      "title": "Cara melihat tugasan Bilik Darjah Google dalam Kalendar Google",
+      "description": "Buka kalendar kelas anda daripada Bilik Darjah Google, tunjukkan dalam Kalendar Google dan semak sebab tarikh akhir tugasan mungkin tiada.",
+      "intro": "Bilik Darjah Google sudah pun membuat kalendar kongsi untuk setiap kelas. Jika anda ingin melihat tarikh akhir tugasan di sebelah jadual peribadi anda, mulakan dari kelas supaya anda membuka Kalendar Google dengan akaun yang betul.",
+      "answer": "Pada komputer, buka kelas anda dalam Bilik Darjah Google. Pergi ke Kerja Kelas dan pilih Kalendar Google di bahagian atas. Dalam Kalendar Google, semak bahawa kotak di sebelah kelas anda di bawah Kalendar lain dipilih.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Buka kalendar kelas anda daripada Bilik Darjah Google",
+          "paragraphs": [
+            "Gunakan akaun Google yang anda gunakan untuk menyertai kelas. Bilik Darjah Google sudah menyediakan kalendar kelas, jadi tiada pautan atau fail kalendar untuk diimport."
+          ],
+          "steps": [
+            "Pada komputer, log masuk ke Bilik Darjah Google dan buka kelas.",
+            "Buka Kerja Kelas, kemudian pilih Kalendar Google di bahagian atas.",
+            "Dengan akaun yang sama dalam Kalendar Google, pergi ke Kalendar lain dan pilih kelas. Buka tarikh akhir untuk menyemak butiran."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Semak sebab tugasan atau kelas tiada",
+          "paragraphs": [
+            "Jika tugasan tiada, bukanya dalam Bilik Darjah dan semak tarikh akhir. Kerja tanpa tarikh akhir tidak muncul dalam kalendar. Gunakan Bilik Darjah untuk mengesahkan arahan dan status penyerahan.",
+            "Jika keseluruhan kelas tiada, semak akaun Google yang aktif dan sama ada kalendar kelas itu disembunyikan. Jika Kalendar Google tidak tersedia pada akaun sekolah anda, sekolah anda mungkin telah mematikannya. Pada komputer, gunakan paparan Kalendar dalam Bilik Darjah untuk menyemak kerja yang sepatutnya untuk minggu itu."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Adakah sesi belajar yang saya tambahkan dalam Kalendar Google akan muncul dalam Bilik Darjah?",
+          "answer": "Tidak. Tambahkan sesi belajar pada kalendar peribadi anda untuk menempah masa untuk kerja. Ia kekal berasingan daripada tugasan dan tidak mengubah tarikh akhir dalam Bilik Darjah."
+        }
+      ]
+    },
+    "nb": {
+      "title": "Slik ser du Google Classroom-oppgaver i Google Kalender",
+      "description": "Åpne klassekalenderen din fra Google Classroom, vis den i Google Kalender, og sjekk hvorfor en oppgavefridato kan mangle.",
+      "intro": "Google Classroom oppretter allerede en delt kalender for hver klasse. Hvis du vil se oppgavefrister ved siden av din personlige timeplan, start fra klassen slik at du åpner Google Kalender med riktig konto.",
+      "answer": "Åpne klassen din på en datamaskin i Google Classroom. Gå til Kursarbeid og velg Google Kalender øverst. I Google Kalender, sjekk at boksen ved siden av klassen din under Andre kalendere er valgt.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Åpne klassekalenderen din fra Google Classroom",
+          "paragraphs": [
+            "Bruk Google-kontoen du bruker for å bli med i klassen. Google Classroom har allerede klassekalenderen, så det er ingen kalenderkobling eller fil å importere."
+          ],
+          "steps": [
+            "Logg på Google Classroom på en datamaskin og åpne klassen.",
+            "Åpne Kursarbeid, og velg deretter Google Kalender øverst.",
+            "Med samme konto i Google Kalender, gå til Andre kalendere og velg klassen. Åpne en frist for å sjekke detaljene."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Sjekk hvorfor en oppgave eller klasse mangler",
+          "paragraphs": [
+            "Hvis en oppgave mangler, åpner du den i Classroom og ser etter en forfallsdato. Arbeid uten forfall vises ikke i kalenderen. Bruk Classroom til å bekrefte instruksjoner og innsendingsstatus.",
+            "Hvis en hel klasse mangler, sjekk hvilken Google-konto som er aktiv og om den klassekalenderen er skjult. Hvis Google Kalender ikke er tilgjengelig på skolekontoen din, kan det hende at skolen din har slått den av. På en datamaskin kan du bruke kalendervisningen i Classroom for å sjekke forfalt arbeid for uken."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vil en studieøkt jeg legger til i Google Kalender vises i Classroom?",
+          "answer": "Nei. Legg til en studieøkt i din personlige kalender for å reservere tid til arbeidet. Den forblir atskilt fra oppgaven og endrer ikke tidsfristen i Classroom."
+        }
+      ]
+    },
+    "ro": {
+      "title": "Cum să vedeți temele Google Classroom în Google Calendar",
+      "description": "Deschideți calendarul cursului din Google Classroom, afișați-l în Google Calendar și verificați de ce ar putea lipsi data limită a unei teme.",
+      "intro": "Google Classroom creează deja un calendar comun pentru fiecare clasă. Dacă doriți să vedeți termenele limită ale temelor pe lângă programul dvs. personal, începeți de la curs, astfel încât să deschideți Google Calendar cu contul potrivit.",
+      "answer": "Pe un computer, deschideți cursul în Google Classroom. Accesați Lucrări la clasă și alegeți Google Calendar în partea de sus. În Google Calendar, verificați dacă caseta de lângă cursul dvs. din Alte calendare este selectată.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Deschideți calendarul cursului din Google Classroom",
+          "paragraphs": [
+            "Utilizați contul Google pe care îl utilizați pentru a vă înscrie la curs. Google Classroom oferă deja calendarul cursului, așa că nu există niciun link sau fișier pentru calendar de importat."
+          ],
+          "steps": [
+            "Pe un computer, conectați-vă la Google Classroom și deschideți cursul.",
+            "Deschide Clasă, apoi alege Google Calendar în partea de sus.",
+            "Cu același cont în Google Calendar, accesați Alte calendare și selectați clasa. Deschideți un termen limită pentru a verifica detaliile."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Verificați de ce lipsește o temă sau o clasă",
+          "paragraphs": [
+            "Dacă lipsește o temă, deschideți-o în Classroom și verificați o dată limită. Lucrarea fără termen nu apare în calendar. Utilizați Classroom pentru a confirma instrucțiunile și starea trimiterii.",
+            "Dacă lipsește un întreg curs, verificați ce cont Google este activ și dacă calendarul cursului este ascuns. Dacă Google Calendar nu este disponibil în contul dvs. de școală, este posibil ca școala dvs. să-l fi dezactivat. Pe un computer, utilizați vizualizarea Calendar din Classroom pentru a verifica munca datorată pentru săptămână."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "O sesiune de studiu pe care o adaug în Google Calendar va apărea în Classroom?",
+          "answer": "Nu. Adaugă o sesiune de studiu în calendarul tău personal pentru a rezerva timp pentru muncă. Rămâne separat de temă și nu schimbă termenul limită în Classroom."
+        }
+      ]
+    },
+    "hr": {
+      "title": "Kako vidjeti zadatke Google učionice u Google kalendaru",
+      "description": "Otvorite svoj kalendar razreda iz Google učionice, pokažite ga u Google kalendaru i provjerite zašto rok zadaće nedostaje.",
+      "intro": "Google učionica već stvara zajednički kalendar za svaki razred. Ako želite vidjeti rokove zadataka pored svog osobnog rasporeda, počnite od razreda tako da otvorite Google kalendar s pravim računom.",
+      "answer": "Na računalu otvorite svoj razred u Google učionici. Idite na Školske zadaće i odaberite Google kalendar na vrhu. U Google kalendaru provjerite je li označen okvir pored vašeg razreda pod Ostali kalendari.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Otvorite svoj kalendar razreda iz Google učionice",
+          "paragraphs": [
+            "Upotrijebite Google račun koji koristite za pridruživanje razredu. Google učionica već nudi kalendar razreda, tako da ne postoji veza kalendara ili datoteka za uvoz."
+          ],
+          "steps": [
+            "Na računalu se prijavite u Google učionicu i otvorite razred.",
+            "Otvorite Školsku zadaću, zatim odaberite Google kalendar na vrhu.",
+            "S istim računom u Google kalendaru idite na Ostali kalendari i odaberite razred. Otvorite rok za provjeru pojedinosti."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Provjerite zašto nedostaje zadatak ili razred",
+          "paragraphs": [
+            "Ako zadatak nedostaje, otvorite ga u Učionici i provjerite rok. Rad bez roka ne pojavljuje se u kalendaru. Koristite Učionicu za potvrdu uputa i status predaje.",
+            "Ako nedostaje cijeli razred, provjerite koji je Google račun aktivan i je li taj kalendar razreda skriven. Ako Google kalendar nije dostupan na vašem školskom računu, vaša ga je škola možda isključila. Na računalu upotrijebite kalendarski prikaz u Učionici da provjerite dospjeli zadatak za tjedan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Hoće li se sesija učenja koju dodam u Google kalendar pojaviti u Učionici?",
+          "answer": "Ne. Dodajte sesiju učenja u svoj osobni kalendar kako biste rezervirali vrijeme za posao. Ostaje odvojeno od zadatka i ne mijenja rok u Učionici."
+        }
+      ]
+    },
+    "sk": {
+      "title": "Ako zobraziť úlohy Učebne Google v Kalendári Google",
+      "description": "Otvorte svoj kalendár triedy z Učebne Google, zobrazte ho v Kalendári Google a skontrolujte, prečo môže chýbať termín dokončenia úlohy.",
+      "intro": "Učebňa Google už vytvára zdieľaný kalendár pre každú triedu. Ak chcete vidieť termíny zadania popri svojom osobnom rozvrhu, začnite od triedy, aby ste otvorili Kalendár Google so správnym účtom.",
+      "answer": "V počítači otvorte svoju triedu v Učebni Google. Prejdite na Práca triedy a v hornej časti vyberte Kalendár Google. V Kalendári Google skontrolujte, či je začiarknuté políčko vedľa vašej triedy v časti Iné kalendáre.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Otvorte si kalendár triedy z Učebne Google",
+          "paragraphs": [
+            "Použite účet Google, ktorý používate na vstup do triedy. Učebňa Google už poskytuje kalendár triedy, takže neexistuje žiadny odkaz na kalendár ani súbor na importovanie."
+          ],
+          "steps": [
+            "V počítači sa prihláste do Učebne Google a otvorte triedu.",
+            "Otvorte Práca triedy a potom vyberte Kalendár Google v hornej časti.",
+            "S rovnakým účtom v Kalendári Google prejdite na Iné kalendáre a vyberte triedu. Otvorte termín na kontrolu podrobností."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Skontrolujte, prečo chýba zadanie alebo trieda",
+          "paragraphs": [
+            "Ak zadanie chýba, otvorte ho v Učebni a skontrolujte termín dokončenia. Práca bez termínu sa v kalendári nezobrazuje. Pomocou Učebne potvrďte pokyny a stav odoslania.",
+            "Ak chýba celá trieda, skontrolujte, ktorý účet Google je aktívny a či nie je tento kalendár triedy skrytý. Ak Kalendár Google nie je vo vašom školskom účte k dispozícii, vaša škola ho mohla vypnúť. V počítači použite zobrazenie Kalendár v Učebni na kontrolu naplánovanej práce na daný týždeň."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zobrazí sa študijný program, ktorý pridám do Kalendára Google, v Učebni?",
+          "answer": "Nie. Pridajte si štúdium do svojho osobného kalendára, aby ste si vyhradili čas na prácu. Zostáva oddelená od zadania a nemení termín v Učebni."
+        }
+      ]
+    },
+    "sl": {
+      "title": "Kako videti naloge Google Classroom v Google Koledarju",
+      "description": "Odprite svoj razredni koledar v Google Učilnici, ga pokažite v Google Koledarju in preverite, zakaj morda manjka rok za nalogo.",
+      "intro": "Google Classroom že ustvari skupni koledar za vsak razred. Če želite poleg svojega osebnega urnika videti roke za naloge, začnite pri razredu, tako da odprete Google Koledar s pravim računom.",
+      "answer": "V računalniku odprite svoj razred v Google Učilnici. Pojdite na Delo v razredu in na vrhu izberite Google Koledar. V Google Koledarju preverite, ali je izbrano polje poleg vašega razreda pod Drugi koledarji.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Odprite svoj razredni koledar v Google Učilnici",
+          "paragraphs": [
+            "Uporabite račun Google, ki ga uporabljate, da se pridružite predavanju. Google Učilnica že ponuja koledar razreda, zato ni povezave do koledarja ali datoteke za uvoz."
+          ],
+          "steps": [
+            "V računalniku se prijavite v Google Učilnico in odprite razred.",
+            "Odprite Delo v razredu in nato na vrhu izberite Google Koledar.",
+            "Z istim računom v Google Koledarju pojdite na Drugi koledarji in izberite razred. Odprite rok za preverjanje podrobnosti."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "Preverite, zakaj manjka naloga ali razred",
+          "paragraphs": [
+            "Če naloga manjka, jo odprite v učilnici in preverite rok. Delo brez roka se ne prikaže v koledarju. Za potrditev navodil in stanja oddaje uporabite Učilnico.",
+            "Če manjka celoten razred, preverite, kateri Google račun je aktiven in ali je ta razredni koledar skrit. Če Google Koledar ni na voljo v vašem šolskem računu, ga je vaša šola morda izklopila. V računalniku uporabite pogled Koledar v Učilnici, da preverite rok za delo za teden."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ali bo študijska seja, ki jo dodam v Google Koledar, prikazana v Učilnici?",
+          "answer": "Ne. Dodajte študijsko sejo v svoj osebni koledar, da rezervirate čas za delo. Ostane ločeno od naloge in ne spremeni roka v učilnici."
+        }
+      ]
+    },
+    "gu": {
+      "title": "Google Calendar માં Google Classroom અસાઇનમેન્ટ કેવી રીતે જોવું",
+      "description": "Google Classroomમાંથી તમારું વર્ગ કૅલેન્ડર ખોલો, તેને Google કૅલેન્ડરમાં બતાવો અને તપાસો કે અસાઇનમેન્ટની નિયત તારીખ કેમ ખૂટે છે.",
+      "intro": "Google Classroom પહેલાથી જ દરેક વર્ગ માટે એક શેર કરેલ કૅલેન્ડર બનાવે છે. જો તમે તમારા વ્યક્તિગત શેડ્યૂલની બાજુમાં સોંપણીની સમયમર્યાદા જોવા માંગતા હો, તો વર્ગથી પ્રારંભ કરો જેથી તમે યોગ્ય એકાઉન્ટ સાથે Google કૅલેન્ડર ખોલો.",
+      "answer": "કમ્પ્યુટર પર, Google Classroomમાં તમારો વર્ગ ખોલો. ક્લાસવર્ક પર જાઓ અને ટોચ પર Google કેલેન્ડર પસંદ કરો. Google કૅલેન્ડરમાં, અન્ય કૅલેન્ડર્સ હેઠળ તમારા વર્ગની બાજુમાં બૉક્સ પસંદ થયેલ છે કે નહીં તે ચેક કરો.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "ગૂગલ ક્લાસરૂમમાંથી તમારું ક્લાસ કેલેન્ડર ખોલો",
+          "paragraphs": [
+            "વર્ગમાં જોડાવા માટે તમે જે Google એકાઉન્ટનો ઉપયોગ કરો છો તેનો ઉપયોગ કરો. Google Classroom પહેલેથી જ વર્ગ કેલેન્ડર પ્રદાન કરે છે, તેથી આયાત કરવા માટે કોઈ કૅલેન્ડર લિંક અથવા ફાઇલ નથી."
+          ],
+          "steps": [
+            "કમ્પ્યુટર પર, Google વર્ગખંડમાં સાઇન ઇન કરો અને વર્ગ ખોલો.",
+            "ક્લાસવર્ક ખોલો, પછી ટોચ પર Google કેલેન્ડર પસંદ કરો.",
+            "ગૂગલ કેલેન્ડરમાં સમાન એકાઉન્ટ સાથે, અન્ય કેલેન્ડર્સ પર જાઓ અને વર્ગ પસંદ કરો. વિગતો તપાસવા માટે સમયમર્યાદા ખોલો."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "અસાઇનમેન્ટ અથવા વર્ગ કેમ ખૂટે છે તે તપાસો",
+          "paragraphs": [
+            "જો કોઈ સોંપણી ખૂટે છે, તો તેને વર્ગખંડમાં ખોલો અને નિયત તારીખ માટે તપાસો. નિયત તારીખ વિનાનું કામ કેલેન્ડરમાં દેખાતું નથી. સૂચનાઓ અને સબમિશન સ્થિતિની પુષ્ટિ કરવા માટે વર્ગખંડનો ઉપયોગ કરો.",
+            "જો આખો વર્ગ ખૂટે છે, તો તપાસો કે કયું Google એકાઉન્ટ સક્રિય છે અને તે વર્ગ કેલેન્ડર છુપાયેલું છે કે કેમ. જો તમારા શાળા ખાતા પર Google કેલેન્ડર અનુપલબ્ધ હોય, તો તમારી શાળાએ તેને બંધ કરી દીધું હશે. કમ્પ્યુટર પર, અઠવાડિયા માટે નિયત કાર્ય તપાસવા માટે વર્ગખંડમાં કેલેન્ડર દૃશ્યનો ઉપયોગ કરો."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "શું હું Google કેલેન્ડરમાં ઉમેરાયેલ અભ્યાસ સત્ર વર્ગખંડમાં દેખાશે?",
+          "answer": "ના. કાર્ય માટે સમય અનામત રાખવા માટે તમારા વ્યક્તિગત કેલેન્ડરમાં અભ્યાસ સત્ર ઉમેરો. તે અસાઇનમેન્ટથી અલગ રહે છે અને વર્ગખંડમાં સમયમર્યાદામાં ફેરફાર કરતું નથી."
+        }
+      ]
+    },
+    "kn": {
+      "title": "Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ Google ತರಗತಿಯ ಕಾರ್ಯಯೋಜನೆಗಳನ್ನು ಹೇಗೆ ನೋಡುವುದು",
+      "description": "ನಿಮ್ಮ ತರಗತಿಯ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು Google ಕ್ಲಾಸ್‌ರೂಮ್‌ನಿಂದ ತೆರೆಯಿರಿ, ಅದನ್ನು Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ತೋರಿಸಿ ಮತ್ತು ಅಸೈನ್‌ಮೆಂಟ್ ಗಡುವಿನ ದಿನಾಂಕ ಏಕೆ ಕಾಣೆಯಾಗಿರಬಹುದು ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "intro": "Google Classroom ಈಗಾಗಲೇ ಪ್ರತಿ ತರಗತಿಗೆ ಹಂಚಿಕೊಂಡ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ರಚಿಸುತ್ತದೆ. ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ವೇಳಾಪಟ್ಟಿಯ ಜೊತೆಗೆ ನಿಯೋಜನೆಯ ಗಡುವನ್ನು ನೋಡಲು ನೀವು ಬಯಸಿದರೆ, ತರಗತಿಯಿಂದ ಪ್ರಾರಂಭಿಸಿ ಆದ್ದರಿಂದ ನೀವು ಸರಿಯಾದ ಖಾತೆಯೊಂದಿಗೆ Google ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ತೆರೆಯಿರಿ.",
+      "answer": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ, Google ಕ್ಲಾಸ್‌ರೂಮ್‌ನಲ್ಲಿ ನಿಮ್ಮ ತರಗತಿಯನ್ನು ತೆರೆಯಿರಿ. ಕ್ಲಾಸ್‌ವರ್ಕ್‌ಗೆ ಹೋಗಿ ಮತ್ತು ಮೇಲ್ಭಾಗದಲ್ಲಿ Google ಕ್ಯಾಲೆಂಡರ್ ಆಯ್ಕೆಮಾಡಿ. Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ, ಇತರ ಕ್ಯಾಲೆಂಡರ್‌ಗಳ ಅಡಿಯಲ್ಲಿ ನಿಮ್ಮ ತರಗತಿಯ ಮುಂದಿನ ಬಾಕ್ಸ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google Classroom ನಿಂದ ನಿಮ್ಮ ತರಗತಿಯ ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ",
+          "paragraphs": [
+            "ತರಗತಿಗೆ ಸೇರಲು ನೀವು ಬಳಸುವ Google ಖಾತೆಯನ್ನು ಬಳಸಿ. Google Classroom ಈಗಾಗಲೇ ವರ್ಗ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಒದಗಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಆಮದು ಮಾಡಲು ಯಾವುದೇ ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಅಥವಾ ಫೈಲ್ ಇಲ್ಲ."
+          ],
+          "steps": [
+            "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ, Google ಕ್ಲಾಸ್‌ರೂಮ್‌ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ ಮತ್ತು ತರಗತಿಯನ್ನು ತೆರೆಯಿರಿ.",
+            "ಕ್ಲಾಸ್‌ವರ್ಕ್ ತೆರೆಯಿರಿ, ನಂತರ ಮೇಲ್ಭಾಗದಲ್ಲಿ Google ಕ್ಯಾಲೆಂಡರ್ ಆಯ್ಕೆಮಾಡಿ.",
+            "Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಅದೇ ಖಾತೆಯೊಂದಿಗೆ, ಇತರ ಕ್ಯಾಲೆಂಡರ್‌ಗಳಿಗೆ ಹೋಗಿ ಮತ್ತು ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಗಡುವನ್ನು ತೆರೆಯಿರಿ."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "ನಿಯೋಜನೆ ಅಥವಾ ತರಗತಿ ಏಕೆ ಕಾಣೆಯಾಗಿದೆ ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸಿ",
+          "paragraphs": [
+            "ಅಸೈನ್‌ಮೆಂಟ್ ಕಾಣೆಯಾಗಿದ್ದರೆ, ಅದನ್ನು ತರಗತಿಯಲ್ಲಿ ತೆರೆಯಿರಿ ಮತ್ತು ಅಂತಿಮ ದಿನಾಂಕವನ್ನು ಪರಿಶೀಲಿಸಿ. ನಿಗದಿತ ದಿನಾಂಕವಿಲ್ಲದ ಕೆಲಸ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಕಾಣಿಸುವುದಿಲ್ಲ. ಸೂಚನೆಗಳು ಮತ್ತು ಸಲ್ಲಿಕೆ ಸ್ಥಿತಿಯನ್ನು ಖಚಿತಪಡಿಸಲು Classroom ಬಳಸಿ.",
+            "ಒಂದು ತರಗತಿಯೇ ಕಾಣದಿದ್ದರೆ, ಯಾವ Google ಖಾತೆ ಸಕ್ರಿಯವಾಗಿದೆ ಮತ್ತು ಆ ತರಗತಿಯ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಮರೆಮಾಡಲಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ. ನಿಮ್ಮ ಶಾಲೆಯ ಖಾತೆಯಲ್ಲಿ Google ಕ್ಯಾಲೆಂಡರ್ ಲಭ್ಯವಿಲ್ಲದಿದ್ದರೆ, ಶಾಲೆಯು ಅದನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿರಬಹುದು. ಈ ವಾರ ಸಲ್ಲಿಸಬೇಕಾದ ಕೆಲಸವನ್ನು ನೋಡಲು ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ Classroom‌ನ ಕ್ಯಾಲೆಂಡರ್ ನೋಟವನ್ನು ಬಳಸಿ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Google ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ನಾನು ಸೇರಿಸುವ ಅಧ್ಯಯನದ ಸೆಶನ್ ತರಗತಿಯಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆಯೇ?",
+          "answer": "ಇಲ್ಲ. ಕೆಲಸಕ್ಕಾಗಿ ಸಮಯವನ್ನು ಕಾಯ್ದಿರಿಸಲು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಅಧ್ಯಯನದ ಅವಧಿಯನ್ನು ಸೇರಿಸಿ. ಇದು ನಿಯೋಜನೆಯಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿರುತ್ತದೆ ಮತ್ತು Classroom ನಲ್ಲಿ ಗಡುವನ್ನು ಬದಲಾಯಿಸುವುದಿಲ್ಲ."
+        }
+      ]
+    },
+    "ml": {
+      "title": "Google കലണ്ടറിൽ Google ക്ലാസ്റൂം അസൈൻമെൻ്റുകൾ എങ്ങനെ കാണും",
+      "description": "Google ക്ലാസ്റൂമിൽ നിന്ന് നിങ്ങളുടെ ക്ലാസ് കലണ്ടർ തുറക്കുക, അത് Google കലണ്ടറിൽ കാണിക്കുക, ഒരു അസൈൻമെൻ്റ് ഡ്യൂ ഡേറ്റ് കാണാതെ പോയത് എന്തുകൊണ്ടാണെന്ന് പരിശോധിക്കുക.",
+      "intro": "Google Classroom ഇതിനകം തന്നെ ഓരോ ക്ലാസിനും പങ്കിട്ട കലണ്ടർ സൃഷ്ടിക്കുന്നു. നിങ്ങളുടെ വ്യക്തിഗത ഷെഡ്യൂളിനൊപ്പം അസൈൻമെൻ്റ് ഡെഡ്‌ലൈനുകൾ കാണണമെങ്കിൽ, ക്ലാസിൽ നിന്ന് ആരംഭിക്കുക, അങ്ങനെ നിങ്ങൾ ശരിയായ അക്കൗണ്ട് ഉപയോഗിച്ച് Google കലണ്ടർ തുറക്കും.",
+      "answer": "ഒരു കമ്പ്യൂട്ടറിൽ, Google ക്ലാസ്റൂമിൽ നിങ്ങളുടെ ക്ലാസ് തുറക്കുക. ക്ലാസ് വർക്കിലേക്ക് പോയി മുകളിൽ Google കലണ്ടർ തിരഞ്ഞെടുക്കുക. Google കലണ്ടറിൽ, മറ്റ് കലണ്ടറുകൾക്ക് കീഴിൽ നിങ്ങളുടെ ക്ലാസിന് അടുത്തുള്ള ബോക്സ് തിരഞ്ഞെടുത്തിട്ടുണ്ടോയെന്ന് പരിശോധിക്കുക.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google ക്ലാസ്റൂമിൽ നിന്ന് നിങ്ങളുടെ ക്ലാസ് കലണ്ടർ തുറക്കുക",
+          "paragraphs": [
+            "ക്ലാസിൽ ചേരാൻ നിങ്ങൾ ഉപയോഗിക്കുന്ന Google അക്കൗണ്ട് ഉപയോഗിക്കുക. Google ക്ലാസ്റൂം ഇതിനകം തന്നെ ക്ലാസ് കലണ്ടർ നൽകുന്നു, അതിനാൽ ഇറക്കുമതി ചെയ്യാൻ കലണ്ടർ ലിങ്കോ ഫയലോ ഇല്ല."
+          ],
+          "steps": [
+            "ഒരു കമ്പ്യൂട്ടറിൽ, Google ക്ലാസ്റൂമിൽ സൈൻ ഇൻ ചെയ്‌ത് ക്ലാസ് തുറക്കുക.",
+            "ക്ലാസ് വർക്ക് തുറക്കുക, തുടർന്ന് മുകളിൽ Google കലണ്ടർ തിരഞ്ഞെടുക്കുക.",
+            "Google കലണ്ടറിലെ അതേ അക്കൗണ്ട് ഉപയോഗിച്ച്, മറ്റ് കലണ്ടറുകളിലേക്ക് പോയി ക്ലാസ് തിരഞ്ഞെടുക്കുക. വിശദാംശങ്ങൾ പരിശോധിക്കാൻ ഒരു സമയപരിധി തുറക്കുക."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "ഒരു അസൈൻമെൻ്റോ ക്ലാസോ ഇല്ലാത്തത് എന്തുകൊണ്ടാണെന്ന് പരിശോധിക്കുക",
+          "paragraphs": [
+            "ഒരു അസൈൻമെൻ്റ് നഷ്ടപ്പെട്ടാൽ, അത് ക്ലാസ്റൂമിൽ തുറന്ന് നിശ്ചിത തീയതി പരിശോധിക്കുക. നിശ്ചിത തീയതിയില്ലാത്ത പ്രവൃത്തി കലണ്ടറിൽ ദൃശ്യമാകില്ല. നിർദ്ദേശങ്ങളും സമർപ്പിക്കൽ നിലയും സ്ഥിരീകരിക്കാൻ Classroom ഉപയോഗിക്കുക.",
+            "ഒരു ക്ലാസ് മുഴുവൻ കാണാനില്ലെങ്കിൽ, ഏത് Google അക്കൗണ്ട് സജീവമാണെന്നും ആ ക്ലാസ് കലണ്ടർ മറച്ചിട്ടുണ്ടോ എന്നും പരിശോധിക്കുക. നിങ്ങളുടെ സ്കൂൾ അക്കൗണ്ടിൽ Google കലണ്ടർ ലഭ്യമല്ലെങ്കിൽ, നിങ്ങളുടെ സ്കൂൾ അത് ഓഫാക്കിയിരിക്കാം. ഒരു കമ്പ്യൂട്ടറിൽ, ആഴ്‌ചയിലെ ഡ്യൂ വർക്ക് പരിശോധിക്കാൻ ക്ലാസ് റൂമിലെ കലണ്ടർ കാഴ്‌ച ഉപയോഗിക്കുക."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Google കലണ്ടറിൽ ഞാൻ ചേർക്കുന്ന ഒരു പഠന സെഷൻ ക്ലാസ് റൂമിൽ ദൃശ്യമാകുമോ?",
+          "answer": "ഇല്ല. ജോലിക്കായി സമയം റിസർവ് ചെയ്യുന്നതിനായി നിങ്ങളുടെ സ്വകാര്യ കലണ്ടറിലേക്ക് ഒരു പഠന സെഷൻ ചേർക്കുക. ഇത് അസൈൻമെൻ്റിൽ നിന്ന് വേറിട്ട് നിൽക്കുന്നു, ക്ലാസ്റൂമിലെ സമയപരിധി മാറ്റില്ല."
+        }
+      ]
+    },
+    "mr": {
+      "title": "Google Calendar मध्ये Google Classroom असाइनमेंट कसे पहायचे",
+      "description": "Google Classroom मधून तुमचे वर्ग कॅलेंडर उघडा, ते Google Calendar मध्ये दाखवा आणि असाइनमेंटची अंतिम तारीख का गहाळ आहे ते तपासा.",
+      "intro": "Google Classroom आधीपासून प्रत्येक वर्गासाठी सामायिक कॅलेंडर तयार करते. तुम्हाला तुमच्या वैयक्तिक शेड्युलच्या बाजूला असाइनमेंटची अंतिम मुदत पहायची असल्यास, वर्गापासून सुरुवात करा जेणेकरून तुम्ही योग्य खात्यासह Google Calendar उघडता.",
+      "answer": "संगणकावर, Google Classroom मध्ये तुमचा वर्ग उघडा. वर्गकार्य वर जा आणि शीर्षस्थानी Google Calendar निवडा. Google Calendar मध्ये, इतर कॅलेंडर अंतर्गत तुमच्या वर्गापुढील बॉक्स निवडलेला असल्याचे तपासा.",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "Google Classroom वरून तुमचे वर्ग कॅलेंडर उघडा",
+          "paragraphs": [
+            "वर्गात सामील होण्यासाठी तुम्ही वापरत असलेले Google खाते वापरा. गुगल क्लासरूम आधीपासूनच क्लास कॅलेंडर प्रदान करते, त्यामुळे इंपोर्ट करण्यासाठी कॅलेंडर लिंक किंवा फाइल नाही."
+          ],
+          "steps": [
+            "संगणकावर, Google Classroom मध्ये साइन इन करा आणि वर्ग उघडा.",
+            "क्लासवर्क उघडा, त्यानंतर शीर्षस्थानी Google Calendar निवडा.",
+            "Google Calendar मधील समान खात्यासह, इतर कॅलेंडरवर जा आणि वर्ग निवडा. तपशील तपासण्यासाठी अंतिम मुदत उघडा."
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "असाइनमेंट किंवा वर्ग का गहाळ आहे ते तपासा",
+          "paragraphs": [
+            "एखादे असाइनमेंट गहाळ असल्यास, ते वर्गात उघडा आणि देय तारीख तपासा. देय तारखेशिवाय काम कॅलेंडरमध्ये दिसत नाही. सूचना आणि सबमिशन स्थितीची पुष्टी करण्यासाठी Classroom वापरा.",
+            "संपूर्ण वर्ग गहाळ असल्यास, कोणते Google खाते सक्रिय आहे आणि ते वर्ग कॅलेंडर लपवलेले आहे का ते तपासा. तुमच्या शाळेच्या खात्यावर Google Calendar उपलब्ध नसल्यास, तुमच्या शाळेने ते बंद केले असावे. संगणकावर, आठवड्याचे काम तपासण्यासाठी वर्गातील कॅलेंडर दृश्य वापरा."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "मी Google Calendar मध्ये जोडलेले अभ्यास सत्र वर्गात दिसेल का?",
+          "answer": "नाही. कामासाठी वेळ राखून ठेवण्यासाठी तुमच्या वैयक्तिक कॅलेंडरमध्ये अभ्यास सत्र जोडा. ते असाइनमेंटपासून वेगळे राहते आणि वर्गातील अंतिम मुदत बदलत नाही."
+        }
+      ]
+    },
+    "or": {
+      "title": "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ଗୁଗୁଲ୍ କ୍ଲାସରୁମ୍ ଆସାଇନମେଣ୍ଟଗୁଡିକ କିପରି ଦେଖିବେ |",
+      "description": "ଗୁଗୁଲ୍ କ୍ଲାସରୁମରୁ ଆପଣଙ୍କର ଶ୍ରେଣୀ କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ, ଏହାକୁ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ଦେଖାନ୍ତୁ, ଏବଂ ଏକ ଆସାଇନମେଣ୍ଟ୍ ଧାର୍ଯ୍ୟ ତାରିଖ କାହିଁକି ହଜିଯାଇପାରେ ତାହା ଯାଞ୍ଚ କରନ୍ତୁ |",
+      "intro": "ଗୁଗୁଲ୍ କ୍ଲାସରୁମ୍ ପ୍ରତ୍ୟେକ ଶ୍ରେଣୀ ପାଇଁ ଏକ ଅଂଶୀଦାର କ୍ୟାଲେଣ୍ଡର ସୃଷ୍ଟି କରିସାରିଛି | ଯଦି ତୁମେ ତୁମର ବ୍ୟକ୍ତିଗତ କାର୍ଯ୍ୟସୂଚୀ ପାଖରେ ଆସାଇନମେଣ୍ଟ ସମୟସୀମା ଦେଖିବାକୁ ଚାହୁଁଛ, ଶ୍ରେଣୀରୁ ଆରମ୍ଭ କର ତେଣୁ ତୁମେ ସଠିକ୍ ଆକାଉଣ୍ଟ ସହିତ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର ଖୋଲ |",
+      "answer": "ଏକ କମ୍ପ୍ୟୁଟରରେ, ଗୁଗୁଲ୍ ଶ୍ରେଣୀଗୃହରେ ତୁମର ଶ୍ରେଣୀ ଖୋଲ | କ୍ଲାସୱାର୍କକୁ ଯାଆନ୍ତୁ ଏବଂ ଉପରେ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର ବାଛନ୍ତୁ | ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରରେ, ଯାଞ୍ଚ କରନ୍ତୁ ଯେ ଅନ୍ୟ କ୍ୟାଲେଣ୍ଡରଗୁଡିକ ଅଧୀନରେ ଆପଣଙ୍କ ଶ୍ରେଣୀ ପାଖରେ ଥିବା ବାକ୍ସଟି ଚୟନ କରାଯାଇଛି |",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "ଗୁଗୁଲ୍ ଶ୍ରେଣୀଗୃହରୁ ଆପଣଙ୍କର ଶ୍ରେଣୀ କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ |",
+          "paragraphs": [
+            "ଶ୍ରେଣୀରେ ଯୋଗଦେବା ପାଇଁ ଆପଣ ବ୍ୟବହାର କରୁଥିବା ଗୁଗୁଲ୍ ଆକାଉଣ୍ଟ୍ ବ୍ୟବହାର କରନ୍ତୁ | ଗୁଗୁଲ୍ କ୍ଲାସରୁମ୍ ପୂର୍ବରୁ ଶ୍ରେଣୀ କ୍ୟାଲେଣ୍ଡର ପ୍ରଦାନ କରିଥାଏ, ତେଣୁ ଆମଦାନି କରିବାକୁ କalendar ଣସି କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ କିମ୍ବା ଫାଇଲ୍ ନାହିଁ |"
+          ],
+          "steps": [
+            "ଏକ କମ୍ପ୍ୟୁଟରରେ, ଗୁଗୁଲ୍ କ୍ଲାସରୁମ୍ କୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ଏବଂ କ୍ଲାସ୍ ଖୋଲନ୍ତୁ |",
+            "କ୍ଲାସୱାର୍କ ଖୋଲନ୍ତୁ, ତାପରେ ଶୀର୍ଷରେ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର ବାଛନ୍ତୁ |",
+            "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ସମାନ ଆକାଉଣ୍ଟ୍ ସହିତ, ଅନ୍ୟ କ୍ୟାଲେଣ୍ଡରଗୁଡିକୁ ଯାଆନ୍ତୁ ଏବଂ ଶ୍ରେଣୀ ଚୟନ କରନ୍ତୁ | ବିବରଣୀ ଯାଞ୍ଚ କରିବାକୁ ଏକ ସମୟସୀମା ଖୋଲନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "ଏକ ଆସାଇନମେଣ୍ଟ କିମ୍ବା ଶ୍ରେଣୀ କାହିଁକି ହଜିଯାଉଛି ଯାଞ୍ଚ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଯଦି ଏକ ଆସାଇନମେଣ୍ଟ ହଜିଯାଉଛି, ଏହାକୁ ଶ୍ରେଣୀଗୃହରେ ଖୋଲ ଏବଂ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖ ଯାଞ୍ଚ କର | ନିର୍ଦ୍ଦିଷ୍ଟ ତାରିଖ ବିନା କାମ କ୍ୟାଲେଣ୍ଡରରେ ଦେଖାଯାଏ ନାହିଁ | ନିର୍ଦ୍ଦେଶାବଳୀ ଏବଂ ଦାଖଲ ସ୍ଥିତି ନିଶ୍ଚିତ କରିବାକୁ ଶ୍ରେଣୀଗୃହ ବ୍ୟବହାର କରନ୍ତୁ |",
+            "ଯଦି ଏକ ସମ୍ପୂର୍ଣ୍ଣ ଶ୍ରେଣୀ ଅନୁପସ୍ଥିତ ଅଛି, କେଉଁ ଗୁଗୁଲ୍ ଆକାଉଣ୍ଟ୍ ସକ୍ରିୟ ଅଛି ଏବଂ ସେହି ଶ୍ରେଣୀ କ୍ୟାଲେଣ୍ଡର ଲୁକ୍କାୟିତ ଅଛି କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ | ଯଦି ଆପଣଙ୍କ ସ୍କୁଲ ଆକାଉଣ୍ଟରେ ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡର ଉପଲବ୍ଧ ନାହିଁ, ତେବେ ଆପଣଙ୍କ ବିଦ୍ୟାଳୟ ଏହାକୁ ବନ୍ଦ କରିଦେଇଥାଇପାରେ | ଏକ କମ୍ପ୍ୟୁଟରରେ, ସପ୍ତାହ ପାଇଁ ଉପଯୁକ୍ତ କାର୍ଯ୍ୟ ଯାଞ୍ଚ କରିବାକୁ ଶ୍ରେଣୀଗୃହରେ କ୍ୟାଲେଣ୍ଡର ଦୃଶ୍ୟ ବ୍ୟବହାର କରନ୍ତୁ |"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ଗୁଗୁଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ମୁଁ ଯୋଗ କରୁଥିବା ଏକ ଅଧ୍ୟୟନ ଅଧିବେଶନ ଶ୍ରେଣୀଗୃହରେ ଦେଖାଯିବ କି?",
+          "answer": "ନା। କାର୍ଯ୍ୟ ପାଇଁ ସମୟ ସଂରକ୍ଷଣ କରିବାକୁ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ କ୍ୟାଲେଣ୍ଡରରେ ଏକ ଅଧ୍ୟୟନ ଅଧିବେଶନ ଯୋଡନ୍ତୁ | ଏହା ଆସାଇନମେଣ୍ଟ ଠାରୁ ଅଲଗା ରହିଥାଏ ଏବଂ ଶ୍ରେଣୀଗୃହରେ ସମୟସୀମା ପରିବର୍ତ୍ତନ କରେ ନାହିଁ |"
+        }
+      ]
+    },
+    "pa": {
+      "title": "ਗੂਗਲ ਕੈਲੰਡਰ ਵਿੱਚ ਗੂਗਲ ਕਲਾਸਰੂਮ ਅਸਾਈਨਮੈਂਟਾਂ ਨੂੰ ਕਿਵੇਂ ਵੇਖਣਾ ਹੈ",
+      "description": "Google ਕਲਾਸਰੂਮ ਤੋਂ ਆਪਣਾ ਕਲਾਸ ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ, ਇਸਨੂੰ Google ਕੈਲੰਡਰ ਵਿੱਚ ਦਿਖਾਓ, ਅਤੇ ਜਾਂਚ ਕਰੋ ਕਿ ਅਸਾਈਨਮੈਂਟ ਦੀ ਨਿਯਤ ਮਿਤੀ ਗੁੰਮ ਕਿਉਂ ਹੋ ਸਕਦੀ ਹੈ।",
+      "intro": "Google Classroom ਪਹਿਲਾਂ ਹੀ ਹਰੇਕ ਕਲਾਸ ਲਈ ਸਾਂਝਾ ਕੈਲੰਡਰ ਬਣਾਉਂਦਾ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਆਪਣੇ ਨਿੱਜੀ ਸਮਾਂ-ਸਾਰਣੀ ਦੇ ਨਾਲ ਅਸਾਈਨਮੈਂਟ ਦੀਆਂ ਸਮਾਂ-ਸੀਮਾਵਾਂ ਦੇਖਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਕਲਾਸ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਸਹੀ ਖਾਤੇ ਨਾਲ Google ਕੈਲੰਡਰ ਖੋਲ੍ਹ ਸਕੋ।",
+      "answer": "ਕੰਪਿਊਟਰ 'ਤੇ, Google Classroom ਵਿੱਚ ਆਪਣੀ ਕਲਾਸ ਖੋਲ੍ਹੋ। ਕਲਾਸਵਰਕ 'ਤੇ ਜਾਓ ਅਤੇ ਸਿਖਰ 'ਤੇ Google ਕੈਲੰਡਰ ਚੁਣੋ। ਗੂਗਲ ਕੈਲੰਡਰ ਵਿੱਚ, ਚੈੱਕ ਕਰੋ ਕਿ ਹੋਰ ਕੈਲੰਡਰਾਂ ਦੇ ਅਧੀਨ ਤੁਹਾਡੀ ਕਲਾਸ ਦੇ ਅੱਗੇ ਵਾਲਾ ਬਾਕਸ ਚੁਣਿਆ ਗਿਆ ਹੈ।",
+      "sections": [
+        {
+          "id": "open-class-calendar",
+          "heading": "ਗੂਗਲ ਕਲਾਸਰੂਮ ਤੋਂ ਆਪਣਾ ਕਲਾਸ ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ",
+          "paragraphs": [
+            "ਉਸ Google ਖਾਤੇ ਦੀ ਵਰਤੋਂ ਕਰੋ ਜੋ ਤੁਸੀਂ ਕਲਾਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਲਈ ਵਰਤਦੇ ਹੋ। ਗੂਗਲ ਕਲਾਸਰੂਮ ਪਹਿਲਾਂ ਹੀ ਕਲਾਸ ਕੈਲੰਡਰ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ, ਇਸਲਈ ਆਯਾਤ ਕਰਨ ਲਈ ਕੋਈ ਕੈਲੰਡਰ ਲਿੰਕ ਜਾਂ ਫਾਈਲ ਨਹੀਂ ਹੈ।"
+          ],
+          "steps": [
+            "ਕੰਪਿਊਟਰ 'ਤੇ, Google Classroom ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ ਅਤੇ ਕਲਾਸ ਖੋਲ੍ਹੋ।",
+            "ਕਲਾਸਵਰਕ ਖੋਲ੍ਹੋ, ਫਿਰ ਸਿਖਰ 'ਤੇ Google ਕੈਲੰਡਰ ਚੁਣੋ।",
+            "ਗੂਗਲ ਕੈਲੰਡਰ ਵਿੱਚ ਉਸੇ ਖਾਤੇ ਦੇ ਨਾਲ, ਹੋਰ ਕੈਲੰਡਰਾਂ 'ਤੇ ਜਾਓ ਅਤੇ ਕਲਾਸ ਨੂੰ ਚੁਣੋ। ਵੇਰਵਿਆਂ ਦੀ ਜਾਂਚ ਕਰਨ ਲਈ ਇੱਕ ਅੰਤਮ ਤਾਰੀਖ ਖੋਲ੍ਹੋ।"
+          ]
+        },
+        {
+          "id": "missing-due-dates",
+          "heading": "ਜਾਂਚ ਕਰੋ ਕਿ ਅਸਾਈਨਮੈਂਟ ਜਾਂ ਕਲਾਸ ਕਿਉਂ ਗੁੰਮ ਹੈ",
+          "paragraphs": [
+            "ਜੇਕਰ ਕੋਈ ਅਸਾਈਨਮੈਂਟ ਗੁੰਮ ਹੈ, ਤਾਂ ਇਸਨੂੰ ਕਲਾਸਰੂਮ ਵਿੱਚ ਖੋਲ੍ਹੋ ਅਤੇ ਨਿਯਤ ਮਿਤੀ ਦੀ ਜਾਂਚ ਕਰੋ। ਨਿਯਤ ਮਿਤੀ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕੈਲੰਡਰ ਵਿੱਚ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦਾ। ਹਦਾਇਤਾਂ ਅਤੇ ਸਪੁਰਦਗੀ ਸਥਿਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਕਲਾਸਰੂਮ ਦੀ ਵਰਤੋਂ ਕਰੋ।",
+            "ਜੇਕਰ ਪੂਰੀ ਕਲਾਸ ਗੁੰਮ ਹੈ, ਤਾਂ ਜਾਂਚ ਕਰੋ ਕਿ ਕਿਹੜਾ Google ਖਾਤਾ ਕਿਰਿਆਸ਼ੀਲ ਹੈ ਅਤੇ ਕੀ ਉਹ ਕਲਾਸ ਕੈਲੰਡਰ ਲੁਕਿਆ ਹੋਇਆ ਹੈ। ਜੇਕਰ ਤੁਹਾਡੇ ਸਕੂਲ ਖਾਤੇ 'ਤੇ Google ਕੈਲੰਡਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ, ਤਾਂ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਤੁਹਾਡੇ ਸਕੂਲ ਨੇ ਇਸਨੂੰ ਬੰਦ ਕਰ ਦਿੱਤਾ ਹੋਵੇ। ਇੱਕ ਕੰਪਿਊਟਰ 'ਤੇ, ਹਫ਼ਤੇ ਲਈ ਬਕਾਇਆ ਕੰਮ ਦੀ ਜਾਂਚ ਕਰਨ ਲਈ ਕਲਾਸਰੂਮ ਵਿੱਚ ਕੈਲੰਡਰ ਦ੍ਰਿਸ਼ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ਕੀ ਮੇਰੇ ਵੱਲੋਂ ਗੂਗਲ ਕੈਲੰਡਰ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ ਅਧਿਐਨ ਸੈਸ਼ਨ ਕਲਾਸਰੂਮ ਵਿੱਚ ਦਿਖਾਈ ਦੇਵੇਗਾ?",
+          "answer": "ਨਹੀਂ। ਕੰਮ ਲਈ ਸਮਾਂ ਰਾਖਵਾਂ ਕਰਨ ਲਈ ਆਪਣੇ ਨਿੱਜੀ ਕੈਲੰਡਰ ਵਿੱਚ ਇੱਕ ਅਧਿਐਨ ਸੈਸ਼ਨ ਸ਼ਾਮਲ ਕਰੋ। ਇਹ ਅਸਾਈਨਮੈਂਟ ਤੋਂ ਵੱਖ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਕਲਾਸਰੂਮ ਵਿੱਚ ਅੰਤਮ ਤਾਰੀਖ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ ਹੈ।"
+        }
+      ]
+    }
+  }
+}

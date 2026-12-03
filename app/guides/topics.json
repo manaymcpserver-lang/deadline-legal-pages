@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "topics": {
     "school": [
       "how-to-keep-track-of-college-assignments",
@@ -9,7 +9,8 @@
       "sync-brightspace-calendar-to-outlook-google",
       "add-moodle-calendar-to-google-calendar-outlook",
       "add-schoology-calendar-to-google-calendar-apple",
-      "google-classroom-assignment-planner"
+      "google-classroom-assignment-planner",
+      "add-google-classroom-to-google-calendar"
     ],
     "focus": [
       "block-distracting-apps-until-tasks-are-done",
