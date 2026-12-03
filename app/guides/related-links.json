@@ -19,6 +19,7 @@
     "add-blackboard-calendar-to-apple-google-calendar",
     "sync-brightspace-calendar-to-outlook-google",
     "add-moodle-calendar-to-google-calendar-outlook",
-    "add-schoology-calendar-to-google-calendar-apple"
+    "add-schoology-calendar-to-google-calendar-apple",
+    "add-google-classroom-to-google-calendar"
   ]
 }

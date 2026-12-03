@@ -58,7 +58,7 @@
       ]
     },
     "classroom.json": {
-      "sha256": "e3a1cce8b1748f34085a4a2ae2fae03ba7d920a12c88b7fe6a333e659c904c28",
+      "sha256": "b1196d9977faa81cef5eff4993f699e679c38a6e6af379b3d143ecf0d7484e6f",
       "status": "reviewed",
       "locales": [
         "en",
@@ -435,7 +435,7 @@
       ]
     },
     "college-assignments.json": {
-      "sha256": "2e3bc99d96c184627b688d702cd42ff42f85fb8f51f1f17e0650fbbeb37e9bf3",
+      "sha256": "0ff6424b3f5fb7d0fbddde86a5f268fb43d2779e8e6a2393191d84ed9c338fa0",
       "status": "reviewed",
       "locales": [
         "en",
@@ -648,6 +648,59 @@
     },
     "schoology-calendar.json": {
       "sha256": "d4b7c8674674e4e827bbf0b1f75f95f19a75731d8fadc9eb67333ce92ac5e08c",
+      "status": "reviewed",
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ar",
+        "zh-Hans",
+        "pt-BR",
+        "pt-PT",
+        "de",
+        "ja",
+        "id",
+        "ru",
+        "ko",
+        "it",
+        "tr",
+        "vi",
+        "pl",
+        "fa",
+        "th",
+        "nl",
+        "uk",
+        "bn",
+        "ur",
+        "ta",
+        "te",
+        "zh-Hant",
+        "he",
+        "fil",
+        "cs",
+        "sv",
+        "ca",
+        "da",
+        "fi",
+        "el",
+        "hu",
+        "ms",
+        "nb",
+        "ro",
+        "hr",
+        "sk",
+        "sl",
+        "gu",
+        "kn",
+        "ml",
+        "mr",
+        "or",
+        "pa"
+      ]
+    },
+    "classroom-calendar.json": {
+      "sha256": "e1ec14af83398e3e527b2d024e040ea32274ed7d12c96753c115412706f0cf7b",
       "status": "reviewed",
       "locales": [
         "en",

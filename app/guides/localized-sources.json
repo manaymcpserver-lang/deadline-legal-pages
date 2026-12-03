@@ -628,5 +628,123 @@
       "url": "https://community.instructure.com/th/th/kb/articles/662804-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%94%E0%B8%B9%E0%B8%9F%E0%B8%B5%E0%B8%94%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99-ical-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
       "label": "ฉันจะดูฟีดปฏิทิน iCal เพื่อนำเข้าและสมัครรับข้อมูลจากปฏิทินภายนอกได้อย่างไร?"
     }
+  },
+  "https://support.google.com/edu/classroom/answer/6272985?hl=en": {
+    "es": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=es",
+      "label": "Ver fechas de vencimiento y eventos en un calendario"
+    },
+    "fr": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=fr",
+      "label": "Afficher les dates limites et les événements dans un agenda"
+    },
+    "hi": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=hi",
+      "label": "कैलेंडर में, असाइनमेंट के पूरा होने की तारीखें और इवेंट देखना"
+    },
+    "ar": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=ar",
+      "label": "عرض تواريخ التسليم والأحداث في تقويم"
+    },
+    "zh-Hans": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=zh-CN",
+      "label": "在日历中查看截止日期和活动"
+    },
+    "pt-BR": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=pt-BR",
+      "label": "Ver eventos e datas de entrega na sua agenda"
+    },
+    "pt-PT": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=pt-PT",
+      "label": "Ver eventos e datas de entrega na sua agenda"
+    },
+    "de": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=de",
+      "label": "Abgabe- und andere Termine im Kalender ansehen"
+    },
+    "ja": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=ja",
+      "label": "カレンダーで期限と予定を確認する"
+    },
+    "id": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=id",
+      "label": "Melihat batas waktu dan acara di kalender"
+    },
+    "ru": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=ru",
+      "label": "Как просматривать сроки выполнения заданий и мероприятия в календаре"
+    },
+    "ko": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=ko",
+      "label": "캘린더에서 마감일 및 일정 보기"
+    },
+    "it": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=it",
+      "label": "Visualizzare le date di scadenza e gli eventi di un calendario"
+    },
+    "tr": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=tr",
+      "label": "Teslim tarihlerini ve etkinlikleri bir takvimde görüntüleme"
+    },
+    "vi": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=vi",
+      "label": "Xem ngày đến hạn và sự kiện trong lịch"
+    },
+    "pl": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=pl",
+      "label": "Wyświetlanie terminów i wydarzeń w kalendarzu"
+    },
+    "th": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=th",
+      "label": "ดูวันที่ครบกําหนดและกิจกรรมในปฏิทิน"
+    },
+    "nl": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=nl",
+      "label": "Inleverdatums en afspraken bekijken in een agenda"
+    },
+    "uk": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=uk",
+      "label": "Як переглядати терміни виконання завдань і події в календарі"
+    },
+    "ur": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=ur",
+      "label": "کیلنڈر میں آخری تاریخیں اور ایونٹس دیکھیں"
+    },
+    "zh-Hant": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=zh-TW",
+      "label": "在日曆中查看截止日和活動"
+    },
+    "he": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=he",
+      "label": "להציג תאריכי יעד ואירועים ביומן"
+    },
+    "fil": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=fil",
+      "label": "Tingnan ang mga takdang petsa at event sa isang kalendaryo"
+    },
+    "cs": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=cs",
+      "label": "Zobrazení termínů dokončení a událostí v kalendáři"
+    },
+    "sv": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=sv",
+      "label": "Visa slutdatum och händelser i en kalender"
+    },
+    "da": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=da",
+      "label": "Se afleveringsfrister og begivenheder i en kalender"
+    },
+    "fi": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=fi",
+      "label": "Määräpäivien ja tapahtumien näyttäminen kalenterissa"
+    },
+    "ms": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=ms",
+      "label": "Lihat tarikh tamat dan acara dalam kalendar"
+    },
+    "nb": {
+      "url": "https://support.google.com/edu/classroom/answer/6272985?hl=no",
+      "label": "Se frister og aktiviteter i kalenderen din"
+    }
   }
 }

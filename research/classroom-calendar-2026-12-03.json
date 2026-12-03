@@ -1,0 +1,45 @@
+{
+  "researched": "2026-12-03",
+  "method": "AgriciDaniel content brief workflow, qualitative Google Autocomplete and primary Google Classroom Help.",
+  "volume_data": null,
+  "observations": [
+    {
+      "market": "en-US",
+      "input": "how to add google classroom",
+      "selected_suggestions": [
+        "how to add google classroom to google calendar",
+        "how to add google classroom assignments to google calendar"
+      ]
+    },
+    {
+      "market": "en-US",
+      "input": "google classroom assignments in google calendar",
+      "suggestions": []
+    },
+    {
+      "market": "es-ES",
+      "input": "calendario google classroom",
+      "suggestions": ["calendario google classroom"]
+    },
+    {
+      "market": "fr-FR",
+      "input": "calendrier google classroom",
+      "suggestions": ["agenda google classroom", "calendar google classroom", "due date google classroom"]
+    },
+    {
+      "market": "pt-BR",
+      "input": "calendário google classroom",
+      "suggestions": ["calendario google classroom"]
+    }
+  ],
+  "page": "/guides/add-google-classroom-to-google-calendar/",
+  "scope": "Student workflow for finding the existing class calendar and diagnosing missing assignments or whole classes. The existing Classroom assignment planner guide covers organizing work in Nonlate.",
+  "sources": [
+    "https://github.com/AgriciDaniel/chatgpt-seo",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://support.google.com/edu/classroom/answer/6272985?hl=en",
+    "https://support.google.com/edu/classroom/answer/6272985?hl=es",
+    "https://support.google.com/edu/classroom/answer/6272985?hl=fr"
+  ],
+  "translation_review": "Machine-assisted translations checked through back-translation, terminology review and targeted edits."
+}
