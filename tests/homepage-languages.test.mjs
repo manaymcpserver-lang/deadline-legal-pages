@@ -101,6 +101,10 @@ test("all language homepages preserve sections, videos, downloads and localized 
     const html = await read(`out${path}index.html`);
     assert.doesNotMatch(html, /\/Users\/manay\/|"localFile"|"sourceFile"/, `${locale}: local artwork provenance must not ship in the client payload`);
     const body = stripScripts(html);
+    const navigation = body.match(/<nav class="primary-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+    const guidePath = `/guides${path}`;
+    const guideLabel = locale === "en" ? "Guides" : JSON.parse(await read(`translations/homepage/${locale}.json`)).strings.Guides;
+    assert.ok(navigation?.includes(`<a href="${guidePath}">${guideLabel}</a>`), `${locale}: missing localized Guides link in the primary navigation`);
     assert.match(html, new RegExp(`<html[^>]*\\blang="${locale}"`), `${locale}: initial document language`);
     if (["ar", "fa", "he", "ur"].includes(locale)) assert.match(html, /<html[^>]*\bdir="rtl"/);
     assert.match(html, new RegExp(`<link rel="canonical" href="https://nonlate.app${path}"`));

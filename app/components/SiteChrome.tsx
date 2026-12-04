@@ -32,6 +32,7 @@ export function SiteHeader() {
           {t(navigation.map((item) => (<Link href={localHref(item.href)} key={item.href} onClick={() => setOpen(false)}>
               {t(item.label)}
             </Link>)))}
+          <a href={localHref("/guides/")} onClick={() => setOpen(false)}>{t("Guides")}</a>
         </nav>
 
         <div className="nav-actions">
