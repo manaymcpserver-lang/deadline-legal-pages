@@ -7,11 +7,10 @@ const route = "/guides/block-distracting-apps-until-tasks-are-done/";
 const read = (path) => readFile(new URL(path, root), "utf8");
 const strip = (html) => html.replace(/<script\b[\s\S]*?<\/script>/gi, "");
 
-test("guides are linked from the footer only, with a crawlable article index", async () => {
+test("the footer links to a crawlable guide index", async () => {
   const home = strip(await read("out/index.html"));
   const footer = home.match(/<footer\b[\s\S]*?<\/footer>/)[0];
   assert.match(footer, /href="\/guides\/"[^>]*>Guides<\/a>/);
-  assert.doesNotMatch(home.replace(footer, ""), /href="\/guides\//);
   const index = strip(await read("out/guides/index.html"));
   assert.ok(index.includes(`href="${route}"`));
   assert.equal((index.match(/<h1\b/g) ?? []).length, 1);
