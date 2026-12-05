@@ -22,8 +22,11 @@ test("productivity guide publishes all 47 complete, matching-language articles",
     assert.ok(html.includes(`rel="canonical" href="https://nonlate.app${route(locale)}"`));
     assert.match(html, /property="og:type" content="article"/);
     assert.ok(sitemap.includes(`https://nonlate.app${route(locale)}`));
+    const footerMenu = visible.match(/<details[^>]*data-language-switcher[^>]*>([\s\S]*?)<\/details>/)?.[1];
+    assert.ok(footerMenu, `${locale}: missing footer language menu`);
     for (const other of locales) {
       assert.ok(visible.includes(`href="${route(other)}"`), `${locale} -> ${other}`);
+      assert.ok(footerMenu.includes(`href="${route(other)}"`), `${locale} footer -> ${other}`);
       assert.ok(html.includes(`href="https://nonlate.app${route(other)}"`));
     }
     assert.match(visible, /https:\/\/apps.apple.com\/app\/id6759996284/);
