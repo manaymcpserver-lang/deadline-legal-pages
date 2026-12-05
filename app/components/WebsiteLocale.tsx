@@ -4,13 +4,18 @@ import { createContext, useContext, useEffect, useMemo, type ReactNode } from "r
 import { usePathname } from "next/navigation";
 import locales from "../guides/locales.json";
 import languageNames from "../guides/language-names.json";
-import { firstGuide, planningGuide } from "../guides/guide-data";
+import { firstGuide, planningGuide, productivityGuide } from "../guides/guide-data";
 import planningLocales from "../guides/planning-locales.json";
 import mediaLabels from "../../translations/media-labels.json";
 import playMediaLabels from "../../translations/play-media-labels.json";
 
 // Fixed names keep static HTML and client hydration identical across ICU versions.
 const nativeLanguageNames: Record<string, string> = languageNames;
+const articleLocales = new Map([
+  [firstGuide.href, locales],
+  [planningGuide.href, planningLocales],
+  [productivityGuide.href, locales],
+]);
 
 export type WebsiteStrings = Record<string, string>;
 export type WebsiteScreenshot = { src: string; language: string; kind?: string; width?: number; height?: number };
@@ -66,12 +71,15 @@ export function WebsiteLanguageMenu() {
   const pathname = usePathname();
   let guideSuffix = pathname.startsWith("/guides/") ? pathname.slice("/guides/".length) : null;
   if (guideSuffix !== null && locales.includes(guideSuffix.split("/")[0])) guideSuffix = guideSuffix.split("/").slice(1).join("/");
-  // Article translation availability is explicit. Other language choices go
-  // to their guide index, never a missing or falsely localized article route.
-  const isPlanningArticle = guideSuffix?.replace(/\/$/, "") === planningGuide.href.slice("/guides/".length).replace(/\/$/, "");
-  const isEnglishArticle = guideSuffix !== null && guideSuffix !== "" && guideSuffix.replace(/\/$/, "") !== firstGuide.href.slice("/guides/".length).replace(/\/$/, "");
+  const availableLocales = guideSuffix ? articleLocales.get(`/guides/${guideSuffix.replace(/\/$/, "")}/`) : undefined;
   const policy = ["/privacy/", "/terms/", "/support/", "/data-deletion/"].find(route => pathname.replace(/\/$/, "").endsWith(route.replace(/\/$/, "")));
-  const destination = (code: string) => policy ? `${code === "en" ? "" : `/${code}`}${policy}` : guideSuffix === null ? homePath(code) : `/guides/${code === "en" ? "" : `${code}/`}${isEnglishArticle && code !== "en" && !(isPlanningArticle && planningLocales.includes(code)) ? "" : guideSuffix}`;
+  const destination = (code: string) => {
+    const prefix = code === "en" ? "" : `/${code}`;
+    if (policy) return `${prefix}${policy}`;
+    if (guideSuffix === null) return homePath(code);
+    const suffix = code === "en" || availableLocales?.includes(code) ? guideSuffix : "";
+    return `/guides${prefix}/${suffix}`;
+  };
   const name = (code: string) => nativeLanguageNames[code] ?? code;
   return <details className="website-languages" data-language-switcher>
     <summary>{t("Language")} · <span lang={locale}>{name(locale)}</span></summary>
