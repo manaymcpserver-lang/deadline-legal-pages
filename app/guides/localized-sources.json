@@ -746,5 +746,131 @@
       "url": "https://support.google.com/edu/classroom/answer/6272985?hl=no",
       "label": "Se frister og aktiviteter i kalenderen din"
     }
+  },
+  "https://support.microsoft.com/en-us/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web": {
+    "es": {
+      "url": "https://support.microsoft.com/es-es/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importar un calendario o suscribirse a él en Outlook en la web"
+    },
+    "fr": {
+      "url": "https://support.microsoft.com/fr-fr/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importer un calendrier ou s’y abonner dans Outlook.com ou Outlook sur le web"
+    },
+    "ar": {
+      "url": "https://support.microsoft.com/ar-sa/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "استيراد تقويم أو الاشتراك فيه في Outlook.com أو Outlook على الويب"
+    },
+    "zh-Hans": {
+      "url": "https://support.microsoft.com/zh-cn/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "在 Outlook.com 或 Outlook 网页版中导入或订阅日历"
+    },
+    "pt-BR": {
+      "url": "https://support.microsoft.com/pt-br/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importar ou assinar um calendário no Outlook.com ou no Outlook na Web"
+    },
+    "pt-PT": {
+      "url": "https://support.microsoft.com/pt-pt/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importar ou subscrever um calendário no Outlook.com ou no Outlook na Web"
+    },
+    "de": {
+      "url": "https://support.microsoft.com/de-de/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importieren oder Abonnieren eines Kalenders in Outlook.com oder Outlook im Web"
+    },
+    "ja": {
+      "url": "https://support.microsoft.com/ja-jp/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Outlook.com または Outlook on the web で予定表をインポートまたは購読する"
+    },
+    "id": {
+      "url": "https://support.microsoft.com/id-id/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Mengimpor atau berlangganan kalender di Outlook.com atau Outlook di web"
+    },
+    "ru": {
+      "url": "https://support.microsoft.com/ru-ru/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Импорт календаря или подписка на него в Outlook.com или Outlook в Интернете"
+    },
+    "ko": {
+      "url": "https://support.microsoft.com/ko-kr/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Outlook.com 또는 웹용 Outlook에서 일정 가져오기 또는 구독"
+    },
+    "it": {
+      "url": "https://support.microsoft.com/it-it/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importare o sottoscrivere un calendario in Outlook.com o Outlook sul Web"
+    },
+    "tr": {
+      "url": "https://support.microsoft.com/tr-tr/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Outlook.com’da veya Web üzerinde Outlook’ta takvimi içeri aktarma veya takvime abone olma"
+    },
+    "vi": {
+      "url": "https://support.microsoft.com/vi-vn/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Nhập hoặc đăng ký lịch trong Outlook.com hoặc Outlook trên web"
+    },
+    "pl": {
+      "url": "https://support.microsoft.com/pl-pl/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importowanie lub subskrybowanie kalendarza w usłudze Outlook.com lub aplikacji Outlook w sieci Web"
+    },
+    "th": {
+      "url": "https://support.microsoft.com/th-th/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "นำเข้าหรือสมัครใช้งานปฏิทินใน Outlook.com หรือ Outlook บนเว็บ"
+    },
+    "nl": {
+      "url": "https://support.microsoft.com/nl-nl/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Een agenda importeren of u abonneren op een agenda in Outlook.com of in de webversie van Outlook"
+    },
+    "uk": {
+      "url": "https://support.microsoft.com/uk-ua/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Імпорт календаря або підписка на календар у службі Outlook.com або в інтернет-версії Outlook"
+    },
+    "zh-Hant": {
+      "url": "https://support.microsoft.com/zh-tw/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "在 Outlook.com 或是 Outlook 網頁版中匯入或訂閱行事曆"
+    },
+    "he": {
+      "url": "https://support.microsoft.com/he-il/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "ייבוא לוח שנה או הרשמה למינוי ב-Outlook באינטרנט"
+    },
+    "cs": {
+      "url": "https://support.microsoft.com/cs-cz/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Import nebo přihlášení k odběru kalendáře ve službě Outlook.com nebo v Outlooku na webu"
+    },
+    "sv": {
+      "url": "https://support.microsoft.com/sv-se/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importera och prenumerera på kalendrar i Outlook.com eller Outlook på webben"
+    },
+    "da": {
+      "url": "https://support.microsoft.com/da-dk/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importér eller abonner på en kalender i Outlook.com eller Outlook på internettet"
+    },
+    "fi": {
+      "url": "https://support.microsoft.com/fi-fi/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Kalenterin tuominen tai tilaaminen Outlook.comissa tai Outlookin verkkoversiossa"
+    },
+    "el": {
+      "url": "https://support.microsoft.com/el-gr/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Εισαγωγή ή εγγραφή σε ημερολόγιο στο Outlook.com ή στο Outlook στο web"
+    },
+    "hu": {
+      "url": "https://support.microsoft.com/hu-hu/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Naptár importálása vagy feliratkozás naptárra az Outlook.com-on és a Webes Outlookban"
+    },
+    "nb": {
+      "url": "https://support.microsoft.com/nb-no/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importer eller abonner på en kalender i Outlook.com eller Outlook på nettet"
+    },
+    "ro": {
+      "url": "https://support.microsoft.com/ro-ro/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importul unui calendar sau abonarea la un calendar în Outlook.com sau Outlook pe web"
+    },
+    "hr": {
+      "url": "https://support.microsoft.com/hr-hr/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Uvoz ili pretplata na kalendar na servisu Outlook.com u programu Outlook na webu"
+    },
+    "sk": {
+      "url": "https://support.microsoft.com/sk-sk/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Importovanie alebo prihlásenie na odber kalendára v službe Outlook.com alebo Outlook na webe"
+    },
+    "sl": {
+      "url": "https://support.microsoft.com/sl-si/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
+      "label": "Uvoz koledarja ali naročanje na koledar v storitvi Outlook.com ali v Outlooku v spletu"
+    }
   }
 }
