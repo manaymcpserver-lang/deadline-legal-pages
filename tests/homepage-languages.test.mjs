@@ -95,6 +95,7 @@ test("website does not promise free on-device syncing or an obsolete Planner plu
 test("all language homepages preserve sections, videos, downloads and localized FAQ schema", async () => {
   const english = await read("out/index.html");
   const expectedMedia = mediaSources(english);
+  const englishSoftware = jsonLd(english)[0]["@graph"].find((data) => data["@type"] === "SoftwareApplication");
   assert.ok(expectedMedia.length, "English homepage must retain its videos");
   for (const locale of locales) {
     const path = pathFor(locale);
@@ -103,7 +104,9 @@ test("all language homepages preserve sections, videos, downloads and localized 
     const body = stripScripts(html);
     const navigation = body.match(/<nav class="primary-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
     const guidePath = `/guides${path}`;
-    const guideLabel = locale === "en" ? "Guides" : JSON.parse(await read(`translations/homepage/${locale}.json`)).strings.Guides;
+    const strings = locale === "en" ? {} : JSON.parse(await read(`translations/homepage/${locale}.json`)).strings;
+    const translated = (text) => strings[text] ?? text;
+    const guideLabel = translated("Guides");
     assert.ok(navigation?.includes(`<a href="${guidePath}">${guideLabel}</a>`), `${locale}: missing localized Guides link in the primary navigation`);
     assert.match(html, new RegExp(`<html[^>]*\\blang="${locale}"`), `${locale}: initial document language`);
     if (["ar", "fa", "he", "ur"].includes(locale)) assert.match(html, /<html[^>]*\bdir="rtl"/);
@@ -119,6 +122,19 @@ test("all language homepages preserve sections, videos, downloads and localized 
     }
     const graph = jsonLd(html).flatMap((data) => data["@graph"] ?? [data]);
     const software = graph.find((data) => data["@type"] === "SoftwareApplication");
+    assert.equal(software.description, translated(englishSoftware.description));
+    assert.deepEqual(software.featureList, englishSoftware.featureList.map(translated));
+    assert.equal(software.offers.name, translated(englishSoftware.offers.name));
+    const website = graph.find((data) => data["@type"] === "WebSite");
+    assert.equal(website["@id"], "https://nonlate.app/#website");
+    assert.equal(website.url, "https://nonlate.app/");
+    assert.deepEqual(website.inLanguage, locales);
+    const page = graph.find((data) => data["@type"] === "WebPage");
+    assert.equal(page["@id"], `https://nonlate.app${path}#webpage`);
+    assert.equal(page.url, `https://nonlate.app${path}`);
+    assert.equal(page.inLanguage, locale);
+    assert.equal(page.isPartOf["@id"], website["@id"]);
+    assert.equal(page.mainEntity["@id"], software["@id"]);
     const gallery = body.match(/id="app-screen-rail"([\s\S]*?)<\/section>/)?.[1];
     assert.ok(gallery, `${locale}: localized app gallery is present`);
     const galleryImages = [...gallery.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)]
@@ -126,6 +142,8 @@ test("all language homepages preserve sections, videos, downloads and localized 
     assert.equal(galleryImages.length, 6, locale);
     assert.deepEqual(software?.screenshot, galleryImages, `${locale}: app schema matches the visible gallery`);
     const faq = graph.find((data) => data["@type"] === "FAQPage");
+    assert.equal(faq.inLanguage, locale);
+    assert.equal(faq.isPartOf["@id"], page["@id"]);
     assert.equal(faq?.mainEntity?.length, 10, `${locale}: all ten Q&A entries required`);
     const visibleText = body.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"');
     for (const entry of faq.mainEntity) {
