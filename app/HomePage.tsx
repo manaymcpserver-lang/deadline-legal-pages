@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "
 import type { MouseEvent as ReactMouseEvent } from "react";
 import { SiteFooter, SiteHeader } from "./components/SiteChrome";
 import { MascotVignette } from "./components/MascotVignette";
+import locales from "./guides/locales.json";
 import { appStoreUrl, playStoreUrl, demoPhases, faqEntries, previewIntegrations, integrationGroups, planTiers, type Platform, } from "./site-data";
 const demoTasks = [
     { title: "Submit biology lab", due: "Overdue", source: "Canvas", icon: "/assets/integrations/canvas.png", urgent: true },
@@ -315,6 +316,8 @@ export default function Home() {
         window.sessionStorage.removeItem("nonlate-demo-break-until");
         setBreakLeft(0);
     }, []);
+    const pageUrl = `https://nonlate.app${localHref("/")}`;
+    const pageId = `${pageUrl}#webpage`;
     const structuredData = {
         "@context": "https://schema.org",
         "@graph": [
@@ -327,12 +330,20 @@ export default function Home() {
             },
             {
                 "@type": "WebSite",
-                inLanguage: locale,
+                inLanguage: locales,
                 "@id": "https://nonlate.app/#website",
                 name: "Nonlate",
                 url: "https://nonlate.app/",
                 publisher: { "@id": "https://nonlate.app/#organization" },
                 about: { "@id": "https://nonlate.app/#software" },
+            },
+            {
+                "@type": "WebPage",
+                "@id": pageId,
+                url: pageUrl,
+                inLanguage: locale,
+                isPartOf: { "@id": "https://nonlate.app/#website" },
+                mainEntity: { "@id": "https://nonlate.app/#software" },
             },
             {
                 "@type": "SoftwareApplication",
@@ -342,30 +353,31 @@ export default function Home() {
                 url: "https://nonlate.app/",
                 applicationCategory: "UtilitiesApplication",
                 operatingSystem: ["iOS", "Android"],
-                description: "Nonlate combines manual and synced deadlines, helps you plan and schedule them, and blocks selected distractions when work is due.",
+                description: t("Nonlate combines manual and synced deadlines, helps you plan and schedule them, and blocks selected distractions when work is due."),
                 publisher: { "@id": "https://nonlate.app/#organization" },
                 image: "https://nonlate.app/assets/brand/icon-512.png",
                 downloadUrl: [appStoreUrl, playStoreUrl],
                 installUrl: [appStoreUrl, playStoreUrl],
                 screenshot: screenGallery.map((screen) => `https://nonlate.app${screenshot(screen.src).src}`),
                 featureList: [
-                    "Manual tasks and connected-source deadlines",
-                    "Deadline-aware blocking of selected distractions",
-                    "Daily Planner and timed Schedule",
-                    "Widgets and supported iOS Live Activities",
-                    "Custom intercept messages and Daily Wisdom",
-                    "Themes and Focus Pulse insights",
+                    t("Manual tasks and connected-source deadlines"),
+                    t("Deadline-aware blocking of selected distractions"),
+                    t("Daily Planner and timed Schedule"),
+                    t("Widgets and supported iOS Live Activities"),
+                    t("Custom intercept messages and Daily Wisdom"),
+                    t("Themes and Focus Pulse insights"),
                 ],
-                offers: { "@type": "Offer", name: "Free download with optional Plus and Pro subscriptions", price: "0", priceCurrency: "USD", url: `https://nonlate.app/${locale === "en" ? "" : `${locale}/`}#plans` },
+                offers: { "@type": "Offer", name: t("Free download with optional Plus and Pro subscriptions"), price: "0", priceCurrency: "USD", url: `${pageUrl}#plans` },
             },
             {
                 "@type": "FAQPage",
                 inLanguage: locale,
-                "@id": `https://nonlate.app/${locale === "en" ? "" : `${locale}/`}#faq`,
+                "@id": `${pageUrl}#faq`,
+                isPartOf: { "@id": pageId },
                 mainEntity: faqEntries.map((entry) => ({
                     "@type": "Question",
-                    name: entry.question,
-                    acceptedAnswer: { "@type": "Answer", text: entry.answer },
+                    name: t(entry.question),
+                    acceptedAnswer: { "@type": "Answer", text: t(entry.answer) },
                 })),
             },
         ],
@@ -578,7 +590,7 @@ export default function Home() {
           </section>
         </main>
         <SiteFooter />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData, (key, value) => typeof value === "string" ? t(value) : value).replace(/</g, "\\u003c") }}/>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}/>
       </div>
 
       {t(interceptOpen ? <InterceptDialog onClose={closeIntercept} onViewTasks={viewTasks} onBreak={startBreak}/> : null)}
