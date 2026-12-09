@@ -1,0 +1,28 @@
+:root { color-scheme: light; --paper: #f6f2e7; --ink: #242326; --blue: #203eb4; --line: #cec9bc; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.08rem/1.65 system-ui, sans-serif; }
+main, header, footer { width: min(65rem, 89%); margin: auto; }
+header, footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.4rem 0; }
+header { border-bottom: 1px solid var(--line); }
+footer { border-top: 1px solid var(--line); flex-wrap: wrap; font-size: .95rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; font: bold 2rem Georgia, serif; color: var(--ink); text-decoration: none; }
+.brand img { border-radius: 12px; }
+a { color: var(--blue); text-underline-offset: .22em; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+h1, h2 { font-family: Georgia, serif; letter-spacing: -.04em; line-height: 1.06; text-wrap: balance; }
+h1 { margin: 0 0 1.15rem; font-size: clamp(3rem, 7vw, 5.9rem); }
+h2 { margin: 0 0 .65rem; font-size: clamp(1.65rem, 3.2vw, 2.45rem); }
+p { margin: .35rem 0 1rem; }
+.hero { padding: clamp(2.4rem, 7vw, 5.5rem) 0; display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 3rem; }
+.hero p { max-width: 37rem; }
+.sheet { padding: 2rem 1.6rem 1.6rem 2rem; border: 1px solid #d6d2c8; border-radius: 3px; background: linear-gradient(90deg, transparent 1.15rem, #df9d92 1.15rem 1.22rem, transparent 1.22rem), repeating-linear-gradient(#fffefa 0 33px, #dbe1ec 33px 34px); box-shadow: 0 4px 12px #3e352318; transform: rotate(-1.2deg); }
+.sheet strong { display: block; font: bold 2.1rem Georgia, serif; }
+.sheet small { color: #595750; }
+.sheet ul { padding: 0; margin: 1rem 0 0; list-style: none; }
+.sheet li { padding: .45rem 0; }
+.sheet li::before { content: '□'; color: var(--blue); margin-right: .65rem; }
+.features { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; border-top: 1px solid var(--line); padding: 2rem 0; }
+.policy { max-width: 44rem; padding: 3rem 0; margin: 0; }
+.policy h1 { font-size: clamp(2.8rem, 6vw, 4.8rem); }
+.policy h2 { margin-top: 2rem; }
+@media (max-width: 46rem) { .hero, .features { grid-template-columns: 1fr; gap: 1.4rem; } .sheet { margin: .2rem .3rem; } }
