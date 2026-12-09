@@ -60,6 +60,12 @@ test("search guides publish reviewed, complete translations with matching visibl
   assert.equal(createHash("sha256").update(uiSource).digest("hex"), reviews.uiSha256);
   const ui = JSON.parse(uiSource);
   const localizedSources = JSON.parse(await read("app/guides/localized-sources.json"));
+  const pillar = "block-distracting-apps-until-tasks-are-done";
+  const pillarTitle = "How to block distracting apps until your tasks are done";
+  const guideStrings = Object.fromEntries(await Promise.all(locales.map(async locale => [
+    locale,
+    locale === "en" ? { Integrations: "Integrations", [pillarTitle]: pillarTitle } : JSON.parse(await read(`translations/guides/${locale}.json`)).strings,
+  ])));
   assert.deepEqual(Object.keys(ui).sort(), [...locales].sort());
   for (const copy of Object.values(ui)) {
     assert.deepEqual(Object.keys(copy).sort(), Object.keys(ui.en).sort());
@@ -107,8 +113,14 @@ test("search guides publish reviewed, complete translations with matching visibl
         assert.ok(body.includes(escaped(faq.answer)), route);
       }
       const sources = html.match(/<section id="sources"[\s\S]*?<\/section>/)?.[0] ?? "";
+      const home = locale === "en" ? "https://nonlate.app/" : `https://nonlate.app/${locale}/`;
+      const internalSources = {
+        "https://nonlate.app/#plans": { url: home + "#plans", label: ui[locale].plans },
+        "https://nonlate.app/#integrations": { url: home + "#integrations", label: guideStrings[locale].Integrations },
+        [`https://nonlate.app/guides/${pillar}/`]: { url: "https://nonlate.app" + searchGuidePath(locale, pillar), label: guideStrings[locale][pillarTitle] },
+      };
       for (const source of guide.sources ?? []) {
-        const localized = localizedSources[source.url]?.[locale];
+        const localized = internalSources[source.url] ?? localizedSources[source.url]?.[locale];
         const { url, label } = localized ?? source;
         const language = localized ? locale : "en";
         const expected = `<a href="${escapedAttr(url)}" lang="${language}" hreflang="${hreflang(language)}" dir="${direction(language)}">${escaped(label)}</a>`;

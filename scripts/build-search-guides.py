@@ -9,6 +9,7 @@ import html
 import importlib.util
 import json
 import re
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,6 +19,7 @@ spec.loader.exec_module(g)
 DATA = ROOT / "app/guides/search-content"
 ORIGIN = "https://nonlate.app"
 PILLAR = "block-distracting-apps-until-tasks-are-done"
+PILLAR_TITLE = "How to block distracting apps until your tasks are done"
 PLANNING = "a-deadline-is-not-a-plan"
 PLANNING_LOCALES = json.loads((ROOT / "app/guides/planning-locales.json").read_text())
 RELATED_LINKS = json.loads((ROOT / "app/guides/related-links.json").read_text())
@@ -37,6 +39,13 @@ def route(locale, slug=""):
 
 def hreflang(locale):
     return "tl" if locale == "fil" else locale
+
+
+@cache
+def guide_strings(locale):
+    if locale == "en":
+        return {PILLAR_TITLE: PILLAR_TITLE, "Integrations": "Integrations"}
+    return json.loads((ROOT / "translations/guides" / f"{locale}.json").read_text())["strings"]
 
 
 def fragment(markup):
@@ -135,6 +144,8 @@ def load_guides():
 def article_markup(guide, locale, guides_by_slug):
     t, ui = guide["locales"][locale], UI[locale]
     home = "/" if locale == "en" else f"/{locale}/"
+    strings = guide_strings(locale)
+    pillar_title = strings[PILLAR_TITLE]
     updated = guide.get("updated", guide["published"])
     parts = [language_menu(guide, locale), f'<nav class="guide-breadcrumb" aria-label="{ui["guides"]}"><a href="{home}">{ui["home"]}</a><span aria-hidden="true">/</span><a href="{route(locale)}">{ui["guides"]}</a></nav>', '<article class="guide-article">', f'<header class="guides-heading"><p class="eyebrow">Nonlate · iPhone &amp; Android</p><h1>{esc(t["title"])}</h1><p>{esc(t["intro"])}</p><p class="guide-byline">Nonlate · <time datetime="{updated}">{updated}</time></p><p class="guide-disclosure">{esc(ui["disclosure"])}</p></header>', f'<section class="guide-answer" id="quick-answer"><h2>{ui["answer"]}</h2><p>{esc(t["answer"])}</p></section>', f'<nav class="guide-toc" aria-label="{ui["toc"]}"><h2>{ui["toc"]}</h2><ul>']
     parts.extend(f'<li><a href="#{s["id"]}">{esc(s["heading"])}</a></li>' for s in t["sections"])
@@ -151,18 +162,21 @@ def article_markup(guide, locale, guides_by_slug):
     parts.append(f'<nav id="related" class="guide-toc" aria-label="{ui["related"]}"><h2>{ui["related"]}</h2><ul>')
     for slug in guide["related"]:
         if slug == PILLAR:
-            title = "How to block distracting apps until your tasks are done"
-            if locale != "en":
-                pillar = ROOT / "translations/guides" / f"{locale}.json"
-                title = json.loads(pillar.read_text())["strings"][title]
+            title = pillar_title
         else:
             title = guides_by_slug[slug]["locales"][locale]["title"]
         parts.append(f'<li><a href="{route(locale, slug)}" hreflang="{hreflang(locale)}">{esc(title)}</a></li>')
     parts.append('</ul></nav>')
     if guide.get("sources"):
+        local_sources = {
+            ORIGIN + "/#plans": {"url": ORIGIN + home + "#plans", "label": ui["plans"]},
+            ORIGIN + "/#integrations": {"url": ORIGIN + home + "#integrations", "label": strings["Integrations"]},
+            ORIGIN + route("en", PILLAR): {"url": ORIGIN + route(locale, PILLAR), "label": pillar_title},
+        }
         parts.append(f'<section id="sources" class="guide-notes"><h2>{ui["sources"]}</h2><ul>')
         for source in guide["sources"]:
-            localized = LOCALIZED_SOURCES.get(source["url"], {}).get(locale)
+            url = source["url"]
+            localized = local_sources.get(url) or LOCALIZED_SOURCES.get(url, {}).get(locale)
             link, language = (localized, locale) if localized else (source, "en")
             direction = "rtl" if language in g.RTL else "ltr"
             parts.append(
