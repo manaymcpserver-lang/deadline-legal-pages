@@ -180,7 +180,7 @@ test("original guides and Support link to related articles in every available la
 });
 
 test("localized guide indexes expose descriptive topic navigation and one card per guide", async () => {
-  const { topics, labels, updated } = JSON.parse(await read("app/guides/topics.json"));
+  const { topics, labels, summaries, updated } = JSON.parse(await read("app/guides/topics.json"));
   const sitemap = await read("out/sitemap.xml");
   for (const locale of locales) {
     const route = locale === "en" ? "/guides/" : `/guides/${locale}/`;
@@ -189,6 +189,11 @@ test("localized guide indexes expose descriptive topic navigation and one card p
     assert.ok(html.includes(`<h1>${title}</h1>`), route);
     assert.ok(sitemap.includes(`<loc>https://nonlate.app${route}</loc><lastmod>${updated}</lastmod>`), route);
     const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+    const heading = main.match(/<header class="guides-heading">([\s\S]*?)<\/header>/)[1];
+    assert.ok(heading.includes(`<p>${escaped(summaries[locale])}</p>`), route);
+    for (const key of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+      assert.ok(html.includes(`<meta ${key} content="${escapedAttr(summaries[locale])}"`), `${route}: ${key}`);
+    }
     for (const [topic, slugs] of Object.entries(topics)) {
       const label = escaped(labels[locale][topic]);
       assert.ok(main.includes(`<a href="#${topic}">${label}</a>`), route);
