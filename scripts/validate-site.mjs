@@ -15,6 +15,7 @@ const publicPages = new Map([
   ["/privacy/", "privacy/index.html"],
   ["/terms/", "terms/index.html"],
   ["/support/", "support/index.html"],
+  ["/publisher/", "publisher/index.html"],
   ["/data-deletion/", "data-deletion/index.html"],
   ["/guides/", "guides/index.html"],
   ["/guides/best-productivity-app/", "guides/best-productivity-app/index.html"],
