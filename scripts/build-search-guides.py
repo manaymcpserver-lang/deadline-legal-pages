@@ -282,14 +282,24 @@ def search_card(guide, locale):
     return fragment(html)[0]
 
 
+def apply_index_summary(tree, header, summary):
+    intro = next(node for node in header.children if node.tag == "p" and "eyebrow" not in node.attrs.get("class", "").split())
+    intro.children = [g.Node(text=summary)]
+    for node in g.descendants(tree):
+        if node.tag == "meta" and node.attrs.get("name", node.attrs.get("property")) in {"description", "og:description", "twitter:description"}:
+            node.attrs["content"] = summary
+
+
 def build_index(locale, guides):
     path = ROOT / "out" / route(locale).strip("/") / "index.html"
     tree = g.Tree(path.read_text()).root
     static_shell(tree, locale)
     main = next(node for node in g.descendants(tree) if node.tag == "main")
     title = next(node for node in g.descendants(tree) if node.tag == "title")
-    heading = next(node for node in g.descendants(main) if node.tag == "h1")
+    header = next(node for node in main.children if "guides-heading" in node.attrs.get("class", "").split())
+    heading = next(node for node in header.children if node.tag == "h1")
     heading.children = [g.Node(text=g.text_content(title).removesuffix(" | Nonlate"))]
+    apply_index_summary(tree, header, INDEX["summaries"][locale])
     cards = {guide["slug"]: search_card(guide, locale) for guide in guides}
     # Move the original cards after localization so their language labels and
     # links, including any explicit English fallback, stay intact.
@@ -321,6 +331,8 @@ def build_index(locale, guides):
 def main():
     guides = load_guides()
     guides_by_slug = {guide["slug"]: guide for guide in guides}
+    if set(INDEX["summaries"]) != set(g.LOCALES) or any(not summary.strip() for summary in INDEX["summaries"].values()):
+        raise ValueError("Guide indexes require a summary in every supported locale")
     if set(INDEX["labels"]) != set(g.LOCALES) or any(
         set(labels) != set(INDEX["topics"]) or any(not label.strip() for label in labels.values())
         for labels in INDEX["labels"].values()
