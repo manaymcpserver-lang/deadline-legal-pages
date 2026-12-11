@@ -111,6 +111,7 @@ test("all language homepages preserve sections, videos, downloads and localized 
     assert.match(html, new RegExp(`<html[^>]*\\blang="${locale}"`), `${locale}: initial document language`);
     if (["ar", "fa", "he", "ur"].includes(locale)) assert.match(html, /<html[^>]*\bdir="rtl"/);
     assert.match(html, new RegExp(`<link rel="canonical" href="https://nonlate.app${path}"`));
+    assert.match(html, /<link rel="icon"(?=[^>]*href="\/assets\/brand\/icon-192\.png")(?=[^>]*sizes="192x192")(?=[^>]*type="image\/png")[^>]*>/, `${locale}: missing 192px favicon`);
     assert.equal((body.match(/<h1\b/g) ?? []).length, 1);
     assert.deepEqual(mediaSources(html), expectedMedia, `${locale}: videos must not change`);
     for (const id of ["moment", "product", "tasks", "integrations", "plans", "privacy", "faq", "coming-soon"]) assert.ok(body.includes(`id="${id}"`), `${locale}: missing section ${id}`);
