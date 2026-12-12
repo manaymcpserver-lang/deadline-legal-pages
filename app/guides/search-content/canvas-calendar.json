@@ -7,7 +7,8 @@
     "sync-brightspace-calendar-to-outlook-google",
     "block-apps-while-studying",
     "add-moodle-calendar-to-google-calendar-outlook",
-    "add-schoology-calendar-to-google-calendar-apple"
+    "add-schoology-calendar-to-google-calendar-apple",
+    "add-canvas-calendar-to-apple-calendar"
   ],
   "sources": [
     {

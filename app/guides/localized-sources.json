@@ -872,5 +872,55 @@
       "url": "https://support.microsoft.com/sl-si/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web",
       "label": "Uvoz koledarja ali naročanje na koledar v storitvi Outlook.com ali v Outlooku v spletu"
     }
+  },
+  "https://community.instructure.com/en/en/kb/articles/661639-how-do-i-subscribe-to-the-canvas-calendar-in-the-canvas-app-on-my-ios-device": {
+    "da": {
+      "url": "https://community.instructure.com/da/da/kb/articles/661639-hvordan-abonnerer-jeg-pa-canvas-kalenderen-i-canvas-appen-pa-min-ios-enhed",
+      "label": "Hvordan abonnerer jeg på Canvas-kalenderen i Canvas-appen på min iOS-enhed?"
+    },
+    "de": {
+      "url": "https://community.instructure.com/de/de/kb/articles/661639-wie-kann-ich-den-canvas-kalender-in-der-canvas-app-auf-meinem-ios-geraet-abonnieren",
+      "label": "Wie kann ich den Canvas-Kalender in der Canvas-App auf meinem iOS-Gerät abonnieren?"
+    },
+    "es": {
+      "url": "https://community.instructure.com/es/es/kb/articles/661639-como-me-suscribo-al-calendario-de-canvas-en-la-aplicacion-canvas-de-mi-dispositivo-ios",
+      "label": "¿Cómo me suscribo al calendario de Canvas en la aplicación Canvas de mi dispositivo iOS?"
+    },
+    "fr": {
+      "url": "https://community.instructure.com/fr/fr/kb/articles/661639-comment-puis-je-mabonner-au-calendrier-canvas-dans-lapplication-canvas-sur-mon-appareil-ios",
+      "label": "Comment puis-je m'abonner au calendrier Canvas dans l'application Canvas sur mon appareil iOS ?"
+    },
+    "it": {
+      "url": "https://community.instructure.com/it/it/kb/articles/661639-come-faccio-ad-iscrivermi-al-calendario-di-canvas-nellapp-canvas-sul-mio-dispositivo-ios",
+      "label": "Come faccio ad iscrivermi al calendario di Canvas nell'app Canvas sul mio dispositivo iOS?"
+    },
+    "nl": {
+      "url": "https://community.instructure.com/nl/nl/kb/articles/661639-hoe-kan-ik-me-abonneren-op-de-canvas-kalender-in-de-canvas-app-op-mijn-ios-apparaat",
+      "label": "Hoe kan ik me abonneren op de Canvas-kalender in de Canvas-app op mijn iOS-apparaat?"
+    },
+    "nb": {
+      "url": "https://community.instructure.com/no/no/kb/articles/661639-hvordan-abonnerer-jeg-pa-canvas-kalenderen-i-canvas-appen-pa-ios-enheten-min",
+      "label": "Hvordan abonnerer jeg på Canvas-kalenderen i Canvas-appen på iOS-enheten min?"
+    },
+    "pt-BR": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/661639-como-faco-para-me-inscrever-no-calendario-do-canvas-no-aplicativo-canvas-em-meu-dispositivo-ios",
+      "label": "Como faço para me inscrever no calendário do Canvas no aplicativo Canvas em meu dispositivo iOS?"
+    },
+    "pt-PT": {
+      "url": "https://community.instructure.com/pt/pt/kb/articles/661639-como-faco-para-me-inscrever-no-calendario-do-canvas-no-aplicativo-canvas-em-meu-dispositivo-ios",
+      "label": "Como faço para me inscrever no calendário do Canvas no aplicativo Canvas em meu dispositivo iOS?"
+    },
+    "sv": {
+      "url": "https://community.instructure.com/sv/sv/kb/articles/661639-hur-prenumererar-jag-pa-canvas-kalendern-i-canvas-appen-pa-min-ios-enhet",
+      "label": "Hur prenumererar jag på Canvas-kalendern i Canvas-appen på min iOS-enhet?"
+    },
+    "th": {
+      "url": "https://community.instructure.com/th/th/kb/articles/661639-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99-canvas-%E0%B9%83%E0%B8%99%E0%B9%81%E0%B8%AD%E0%B8%9B-canvas-%E0%B8%9A%E0%B8%99%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C-ios-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
+      "label": "ฉันจะสมัครใช้งานปฏิทิน Canvas ในแอป Canvas บนอุปกรณ์ iOS ของฉันได้อย่างไร?"
+    },
+    "zh-Hans": {
+      "url": "https://community.instructure.com/zh/zh/kb/articles/661639-%E5%A6%82%E4%BD%95%E5%9C%A8%E6%88%91%E7%9A%84-ios-%E8%AE%BE%E5%A4%87%E4%B8%8A%E7%9A%84-canvas-%E5%BA%94%E7%94%A8%E4%B8%AD%E8%AE%A2%E9%98%85-canvas-%E6%97%A5%E5%8E%86",
+      "label": "如何在我的 iOS 设备上的 Canvas 应用中订阅 Canvas 日历？"
+    }
   }
 }

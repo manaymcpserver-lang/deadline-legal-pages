@@ -5,7 +5,7 @@
   "uiSha256": "d1c511340528b58c8054628055b8821e1befc721c7e1b7b3d73319493bcec684",
   "files": {
     "canvas.json": {
-      "sha256": "1174d11b8dc4dc5469e3bfecc4384986332e826124f35d6c67386378d4758f83",
+      "sha256": "278f085fd21d8415a7bc8e6539c25ace5d41e02a7bc188384ad3fb460d067fbc",
       "status": "reviewed",
       "locales": [
         "en",
@@ -382,7 +382,7 @@
       "method": "Complete AI-assisted translations with author review and independent in-session review of dates, blocking, platform and break semantics. Slovenian bypass wording corrected; not native-speaker certification."
     },
     "canvas-calendar.json": {
-      "sha256": "5ae9539b2be4cb851e99d056f3a9648461d548e55ec4c80ff428909a6ad62214",
+      "sha256": "33f70fac485e2be65ff68db642760422d1848a2a557689a0bf3873ba90f18e2e",
       "status": "reviewed",
       "locales": [
         "en",
@@ -701,6 +701,59 @@
     },
     "classroom-calendar.json": {
       "sha256": "e1ec14af83398e3e527b2d024e040ea32274ed7d12c96753c115412706f0cf7b",
+      "status": "reviewed",
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ar",
+        "zh-Hans",
+        "pt-BR",
+        "pt-PT",
+        "de",
+        "ja",
+        "id",
+        "ru",
+        "ko",
+        "it",
+        "tr",
+        "vi",
+        "pl",
+        "fa",
+        "th",
+        "nl",
+        "uk",
+        "bn",
+        "ur",
+        "ta",
+        "te",
+        "zh-Hant",
+        "he",
+        "fil",
+        "cs",
+        "sv",
+        "ca",
+        "da",
+        "fi",
+        "el",
+        "hu",
+        "ms",
+        "nb",
+        "ro",
+        "hr",
+        "sk",
+        "sl",
+        "gu",
+        "kn",
+        "ml",
+        "mr",
+        "or",
+        "pa"
+      ]
+    },
+    "canvas-apple-calendar.json": {
+      "sha256": "ef1bfe93cd0279b775789417243edfcb8633717538bb00db22def9f69d834899",
       "status": "reviewed",
       "locales": [
         "en",
