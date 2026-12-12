@@ -1,0 +1,31 @@
+{
+  "researched": "2026-12-12",
+  "method": "AgriciDaniel content brief workflow, qualitative Google Autocomplete, and primary Instructure and Apple documentation.",
+  "volume_data": null,
+  "observations": [
+    {
+      "market": "en-US",
+      "input": "how to add canvas calendar to",
+      "selected_suggestions": [
+        "how to add canvas calendar to apple calendar",
+        "how to add canvas calendar to apple calendar on mac",
+        "how to add canvas calendar to apple calendar on iphone",
+        "how to add canvas calendar to iphone"
+      ]
+    },
+    {"market": "es-ES", "input": "calendario canvas iphone", "suggestions": []},
+    {"market": "fr-FR", "input": "agenda canvas iphone", "suggestions": []},
+    {"market": "pt-BR", "input": "calendário canvas iphone", "suggestions": []}
+  ],
+  "page": "/guides/add-canvas-calendar-to-apple-calendar/",
+  "scope": "Apple Calendar setup for Canvas on iPhone and Mac, plus a private feed URL and missing-deadline checks. The existing Canvas calendar guide covers Google Calendar.",
+  "sources": [
+    "https://github.com/AgriciDaniel/chatgpt-seo",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://community.instructure.com/en/en/kb/articles/661639-how-do-i-subscribe-to-the-canvas-calendar-in-the-canvas-app-on-my-ios-device",
+    "https://community.instructure.com/en/en/kb/articles/662804-how-do-i-view-the-calendar-ical-feed-to-import-and-subscribe-to-an-external-calendar",
+    "https://support.apple.com/en-us/102301",
+    "https://support.apple.com/guide/calendar/share-calendars-icl32362/mac"
+  ],
+  "translation_review": "Machine-assisted translations checked through back-translation, terminology review and targeted edits."
+}

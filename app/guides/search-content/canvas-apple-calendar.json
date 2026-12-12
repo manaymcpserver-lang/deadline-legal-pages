@@ -1,0 +1,1999 @@
+{
+  "slug": "add-canvas-calendar-to-apple-calendar",
+  "published": "2026-12-12",
+  "related": [
+    "add-canvas-to-google-calendar",
+    "canvas-assignment-planner",
+    "add-blackboard-calendar-to-apple-google-calendar"
+  ],
+  "sources": [
+    {
+      "label": "Instructure: subscribe from the Canvas app on iOS",
+      "url": "https://community.instructure.com/en/en/kb/articles/661639-how-do-i-subscribe-to-the-canvas-calendar-in-the-canvas-app-on-my-ios-device"
+    },
+    {
+      "label": "Instructure: find and copy the Canvas iCal feed",
+      "url": "https://community.instructure.com/en/en/kb/articles/662804-how-do-i-view-the-calendar-ical-feed-to-import-and-subscribe-to-an-external-calendar"
+    },
+    {
+      "label": "Apple Support: add a calendar subscription",
+      "url": "https://support.apple.com/en-us/102301"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "How to add your Canvas calendar to Apple Calendar",
+      "description": "Show Canvas assignment due dates in Apple Calendar. Subscribe from the Canvas app on iPhone, or use the Canvas calendar link on a Mac.",
+      "intro": "Bring Canvas course dates into the calendar you already check. You can start from the Canvas app on iPhone or copy a private calendar link from Canvas in a browser.",
+      "answer": "On iPhone, open the Canvas app menu, choose Settings, and tap Subscribe to Calendar Feed. Follow the Apple Calendar prompts. On Mac, copy your Canvas calendar link, then choose File and New Calendar Subscription in Calendar.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Subscribe from the Canvas app on iPhone",
+          "paragraphs": [
+            "Use the Canvas account where you see your courses."
+          ],
+          "steps": [
+            "Open the Canvas app. From the Dashboard, open the menu and tap Settings.",
+            "Tap Subscribe to Calendar Feed. Follow the prompts in Apple Calendar to add the calendar.",
+            "Open the Calendars list in Apple Calendar and check that your Canvas calendar is visible."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Use the Canvas calendar link on Mac",
+          "paragraphs": [
+            "In Canvas on the web, open Calendar and choose Calendar Feed. Copy the iCal URL and keep it private.",
+            "In Calendar on a Mac, choose File, then New Calendar Subscription. Paste the URL and subscribe. Choose iCloud as the location if you want to view the calendar on devices using the same Apple Account.",
+            "You can also use the link on iPhone. In Apple Calendar, open Calendars, then choose Add Calendar and Add Subscription Calendar. Paste the URL and follow the prompts."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Check a missing deadline",
+          "paragraphs": [
+            "Check that the subscribed calendar is visible and that the due date appears in Canvas. Canvas leaves items from its To Do list out of the feed. For a deadline that matters today, open the assignment in Canvas to confirm the time."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I change a Canvas due date from Apple Calendar?",
+          "answer": "The subscription is read-only. Use Canvas to check the official deadline and submit your assignment."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo añadir el calendario de Canvas al Calendario de Apple",
+      "description": "Mostrar las fechas de entrega de las tareas de Canvas en Apple Calendar. Suscríbase desde la aplicación Canvas en iPhone o use el enlace del calendario de Canvas en una Mac.",
+      "intro": "Incorpore las fechas de los cursos de Canvas al calendario que ya consulta. Puede comenzar desde la aplicación Canvas en iPhone o copiar un enlace de calendario privado desde Canvas en un navegador.",
+      "answer": "En iPhone, abra el menú de la aplicación Canvas, elija Configuración y toque Suscribirse al feed del calendario. Siga las indicaciones del Calendario de Apple. En Mac, copie el enlace de su calendario de Canvas, luego elija Archivo y Nueva suscripción a calendario en Calendario.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Suscríbete desde la aplicación Canvas en iPhone",
+          "paragraphs": [
+            "Utilice la cuenta de Canvas donde ve sus cursos."
+          ],
+          "steps": [
+            "Abre la app de Canvas. Desde el Panel, abre el menú y toca Configuración.",
+            "Toque Suscribirse al feed del calendario. Siga las indicaciones en Apple Calendar para agregar el calendario.",
+            "Abra la lista de Calendarios en Apple Calendar y verifique que su calendario Canvas esté visible."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Utilice el enlace del calendario de Canvas en Mac",
+          "paragraphs": [
+            "En Canvas en la web, abra Calendario y elija Feed de calendario. Copie la URL de iCal y manténgala privada.",
+            "En la app Calendario del Mac, elige Archivo y luego Nueva suscripción a calendario. Pega la URL y suscríbete. Elige iCloud como ubicación si quieres ver el calendario en otros dispositivos con la misma Cuenta de Apple.",
+            "También puedes utilizar el enlace en iPhone. En Apple Calendar, abra Calendarios, luego elija Agregar calendario y Agregar calendario de suscripción. Pega la URL y sigue las indicaciones."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Verifique una fecha límite faltante",
+          "paragraphs": [
+            "Comprueba que el calendario suscrito esté visible y que la fecha de vencimiento aparezca en Canvas. Canvas deja los elementos de su lista de tareas pendientes fuera del feed. Para una fecha límite que importa hoy, abra la tarea en Canvas para confirmar la hora."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo cambiar una fecha de vencimiento de Canvas desde Apple Calendar?",
+          "answer": "La suscripción es de sólo lectura. Utilice Canvas para consultar la fecha límite oficial y enviar su tarea."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Comment ajouter le calendrier Canvas à Calendrier d’Apple",
+      "description": "Afficher les dates d’échéance des devoirs Canvas dans le calendrier Apple. Abonnez-vous depuis l'application Canvas sur iPhone ou utilisez le lien du calendrier Canvas sur un Mac.",
+      "intro": "Insérez les dates des cours Canvas dans le calendrier que vous consultez déjà. Vous pouvez démarrer à partir de l'application Canvas sur iPhone ou copier un lien de calendrier privé depuis Canvas dans un navigateur.",
+      "answer": "Sur iPhone, ouvrez le menu de l'application Canvas, choisissez Paramètres, puis appuyez sur S'abonner au flux du calendrier. Suivez les invites du calendrier Apple. Sur Mac, copiez le lien de votre calendrier Canvas, puis choisissez Fichier et Nouvel abonnement au calendrier dans Calendrier.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Abonnez-vous depuis l'application Canvas sur iPhone",
+          "paragraphs": [
+            "Utilisez le compte Canvas où vous voyez vos cours."
+          ],
+          "steps": [
+            "Ouvrez l'application Canvas. Depuis le tableau de bord, ouvrez le menu et appuyez sur Paramètres.",
+            "Appuyez sur S'abonner au flux du calendrier. Suivez les invites dans Apple Calendar pour ajouter le calendrier.",
+            "Ouvrez la liste Calendriers dans Apple Calendar et vérifiez que votre calendrier Canvas est visible."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Utiliser le lien du calendrier Canvas sur Mac",
+          "paragraphs": [
+            "Dans Canvas sur le Web, ouvrez Calendrier et choisissez Flux de calendrier. Copiez l'URL iCal et gardez-la privée.",
+            "Dans Calendrier sur Mac, choisissez Fichier, puis Nouvel abonnement au calendrier. Collez l'URL et abonnez-vous. Choisissez iCloud comme emplacement si vous souhaitez afficher le calendrier sur les appareils utilisant le même compte Apple.",
+            "Vous pouvez également utiliser le lien sur iPhone. Dans Apple Calendar, ouvrez Calendriers, puis choisissez Ajouter un calendrier et Ajouter un calendrier d'abonnement. Collez l'URL et suivez les invites."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Vérifier une date limite manquante",
+          "paragraphs": [
+            "Vérifiez que le calendrier auquel vous êtes abonné est visible et que la date d'échéance apparaît dans Canvas. Canvas laisse les éléments de sa liste de tâches hors du flux. Pour une date limite qui compte aujourd'hui, ouvrez le devoir dans Canvas pour confirmer l'heure."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Puis-je modifier une date de remise Canvas dans Calendrier d’Apple ?",
+          "answer": "L'abonnement est en lecture seule. Utilisez Canvas pour vérifier la date limite officielle et soumettre votre devoir."
+        }
+      ]
+    },
+    "hi": {
+      "title": "अपने Canvas कैलेंडर को Apple कैलेंडर में कैसे जोड़ें",
+      "description": "Apple कैलेंडर में Canvas असाइनमेंट की देय तिथियाँ दिखाएँ। iPhone पर Canvas ऐप से सदस्यता लें, या Mac पर Canvas कैलेंडर लिंक का उपयोग करें।",
+      "intro": "Canvas पाठ्यक्रम की तारीखें उस कैलेंडर में लाएँ जिसे आप पहले ही देख चुके हैं। आप iPhone पर Canvas ऐप से शुरुआत कर सकते हैं या ब्राउज़र में Canvas से एक निजी कैलेंडर लिंक कॉपी कर सकते हैं।",
+      "answer": "iPhone पर, Canvas ऐप मेनू खोलें, सेटिंग्स चुनें और कैलेंडर फ़ीड की सदस्यता लें पर टैप करें। Apple कैलेंडर संकेतों का पालन करें. मैक पर, अपने Canvas कैलेंडर लिंक को कॉपी करें, फिर कैलेंडर में फ़ाइल और नया कैलेंडर सदस्यता चुनें।",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone पर Canvas ऐप से सदस्यता लें",
+          "paragraphs": [
+            "Canvas खाते का उपयोग करें जहां आप अपने पाठ्यक्रम देखते हैं।"
+          ],
+          "steps": [
+            "Canvas ऐप खोलें. डैशबोर्ड से, मेनू खोलें और सेटिंग्स टैप करें।",
+            "कैलेंडर फ़ीड की सदस्यता लें पर टैप करें. कैलेंडर जोड़ने के लिए Apple Calendar में दिए गए संकेतों का पालन करें।",
+            "Apple कैलेंडर में कैलेंडर सूची खोलें और जांचें कि आपका Canvas कैलेंडर दिखाई दे रहा है।"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "मैक पर Canvas कैलेंडर लिंक का उपयोग करें",
+          "paragraphs": [
+            "वेब पर Canvas में, कैलेंडर खोलें और कैलेंडर फ़ीड चुनें। iCal URL को कॉपी करें और इसे निजी रखें।",
+            "Mac पर कैलेंडर में, फ़ाइल चुनें, फिर नया कैलेंडर सदस्यता चुनें। यूआरएल चिपकाएँ और सदस्यता लें। यदि आप उसी Apple खाते का उपयोग करने वाले उपकरणों पर कैलेंडर देखना चाहते हैं तो स्थान के रूप में iCloud चुनें।",
+            "आप iPhone पर भी लिंक का उपयोग कर सकते हैं. Apple कैलेंडर में, कैलेंडर खोलें, फिर कैलेंडर जोड़ें और सदस्यता कैलेंडर जोड़ें चुनें। यूआरएल चिपकाएँ और संकेतों का पालन करें।"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "न दिख रही समय-सीमा की जाँच करें",
+          "paragraphs": [
+            "जांचें कि सब्स्क्राइब्ड कैलेंडर दिखाई दे रहा है और नियत तारीख Canvas में दिखाई दे रही है। Canvas अपनी कार्य सूची से आइटम को फ़ीड से बाहर कर देता है। आज जो समय-सीमा मायने रखती है, उसके लिए समय की पुष्टि के लिए Canvas में असाइनमेंट खोलें।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "क्या मैं Apple कैलेंडर से Canvas की देय तिथि बदल सकता हूँ?",
+          "answer": "सदस्यता केवल पढ़ने के लिए है. आधिकारिक समय सीमा की जांच करने और अपना असाइनमेंट जमा करने के लिए Canvas का उपयोग करें।"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيفية إضافة تقويم Canvas الخاص بك إلى تقويم Apple",
+      "description": "إظهار تواريخ استحقاق مهمة Canvas في تقويم Apple. اشترك من تطبيق Canvas على iPhone، أو استخدم رابط تقويم Canvas على جهاز Mac.",
+      "intro": "قم بإحضار تواريخ دورة Canvas إلى التقويم الذي قمت بمراجعته بالفعل. يمكنك البدء من تطبيق Canvas على iPhone أو نسخ رابط تقويم خاص من Canvas في المتصفح.",
+      "answer": "على iPhone، افتح قائمة تطبيق Canvas، واختر الإعدادات، ثم اضغط على الاشتراك في موجز التقويم. اتبع مطالبات تقويم Apple. على نظام Mac، انسخ رابط تقويم Canvas، ثم اختر ملف واشتراك تقويم جديد في التقويم.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "اشترك من تطبيق Canvas على الايفون",
+          "paragraphs": [
+            "استخدم حساب Canvas حيث ترى دوراتك."
+          ],
+          "steps": [
+            "افتح تطبيق Canvas. من لوحة التحكم، افتح القائمة، ثم اضغط على الإعدادات.",
+            "اضغط على الاشتراك في موجز التقويم. اتبع المطالبات في تقويم Apple لإضافة التقويم.",
+            "افتح قائمة التقويمات في تقويم Apple وتأكد من أن تقويم Canvas الخاص بك مرئي."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "استخدم رابط تقويم Canvas على نظام Mac",
+          "paragraphs": [
+            "في Canvas على الويب، افتح التقويم واختر موجز التقويم. انسخ عنوان URL الخاص بـ iCal واحتفظ به خاصًا.",
+            "في التقويم على جهاز Mac، اختر ملف، ثم اشتراك تقويم جديد. الصق عنوان URL واشترك. اختر iCloud كموقع إذا كنت تريد عرض التقويم على الأجهزة التي تستخدم حساب Apple نفسه.",
+            "يمكنك أيضًا استخدام الرابط على iPhone. في Apple Calendar، افتح التقويمات، ثم اختر \"إضافة تقويم\" ثم \"إضافة تقويم الاشتراك\". الصق عنوان URL واتبع المطالبات."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "تحقق من الموعد النهائي المفقود",
+          "paragraphs": [
+            "تأكد من أن التقويم المشترك مرئي وأن تاريخ الاستحقاق يظهر في Canvas. يترك Canvas العناصر من قائمة المهام الخاصة به خارج الموجز. بالنسبة للموعد النهائي المهم اليوم، افتح المهمة في Canvas لتأكيد الوقت."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "هل يمكنني تغيير تاريخ استحقاق Canvas من تقويم Apple؟",
+          "answer": "الاشتراك للقراءة فقط. استخدم Canvas للتحقق من الموعد النهائي الرسمي وإرسال مهمتك."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何将 Canvas 日历添加到 Apple 日历",
+      "description": "在 Apple 日历中显示 Canvas 作业的截止日期。从 iPhone 上的 Canvas 应用程序订阅，或使用 Mac 上的 Canvas 日历链接。",
+      "intro": "将 Canvas 课程日期添加到您已查看的日历中。您可以从 iPhone 上的 Canvas 应用程序启动，或从浏览器中的 Canvas 复制私人日历链接。",
+      "answer": "在 iPhone 上，打开 Canvas 应用程序菜单，选择“设置”，然后点击“订阅日历源”。按照 Apple 日历的提示进行操作。在 Mac 上，复制 Canvas 日历链接，然后在日历中选择“文件”和“新建日历订阅”。",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "从 iPhone 上的 Canvas 应用程序订阅",
+          "paragraphs": [
+            "使用 Canvas 帐户查看您的课程。"
+          ],
+          "steps": [
+            "打开Canvas应用程序。从仪表板中，打开菜单并点击设置。",
+            "点击订阅日历源。按照 Apple 日历中的提示添加日历。",
+            "打开 Apple 日历中的日历列表，然后检查您的 Canvas 日历是否可见。"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "在 Mac 上使用 Canvas 日历链接",
+          "paragraphs": [
+            "在网页版 Canvas 中，打开日历并选择日历源。复制 iCal URL 并将其保密。",
+            "在 Mac 上的“日历”中，选取“文件”，然后选取“新建日历订阅”。粘贴 URL 并订阅。如果您想在使用同一 Apple 帐户的设备上查看日历，请选择 iCloud 作为位置。",
+            "您还可以在 iPhone 上使用该链接。在 Apple 日历中，打开“日历”，然后选取“添加日历”和“添加订阅日历”。粘贴 URL 并按照提示进行操作。"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "检查缺少的截止日期",
+          "paragraphs": [
+            "检查订阅的日历是否可见，并且截止日期是否显示在 Canvas 中。 Canvas 将其待办事项列表中的项目从提要中删除。对于今天重要的截止日期，请在 Canvas 中打开作业以确认时间。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "我可以从 Apple 日历更改 Canvas 截止日期吗？",
+          "answer": "订阅是只读的。使用 Canvas 查看官方截止日期并提交作业。"
+        }
+      ]
+    },
+    "pt-BR": {
+      "title": "Como adicionar seu calendário Canvas ao Apple Calendar",
+      "description": "Mostrar datas de vencimento das tarefas do Canvas no Apple Calendar. Assine pelo aplicativo Canvas no iPhone ou use o link do calendário do Canvas em um Mac.",
+      "intro": "Traga as datas dos cursos do Canvas para o calendário que você já verifica. Você pode iniciar no aplicativo Canvas no iPhone ou copiar um link de calendário privado do Canvas em um navegador.",
+      "answer": "No iPhone, abra o menu do aplicativo Canvas, escolha Configurações e toque em Assinar Feed de Calendário. Siga as instruções do Apple Calendar. No Mac, copie o link do calendário do Canvas e escolha Arquivo e Nova Assinatura de Calendário no Calendário.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Assine pelo aplicativo Canvas no iPhone",
+          "paragraphs": [
+            "Use a conta do Canvas onde você vê seus cursos."
+          ],
+          "steps": [
+            "Abra o aplicativo Canvas. No Painel, abra o menu e toque em Configurações.",
+            "Toque em Inscrever-se no feed do calendário. Siga as instruções no Apple Calendar para adicionar o calendário.",
+            "Abra a lista Calendários no Apple Calendar e verifique se o calendário do Canvas está visível."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Use o link do calendário Canvas no Mac",
+          "paragraphs": [
+            "No Canvas na web, abra Calendário e escolha Feed de calendário. Copie o URL do iCal e mantenha-o privado.",
+            "No Calendário em um Mac, escolha Arquivo e Nova Assinatura de Calendário. Cole o URL e inscreva-se. Escolha iCloud como local se quiser visualizar o calendário em dispositivos que usam a mesma conta Apple.",
+            "Você também pode usar o link no iPhone. No Apple Calendar, abra Calendários e escolha Adicionar Calendário e Adicionar Calendário de Assinatura. Cole o URL e siga as instruções."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Verifique um prazo perdido",
+          "paragraphs": [
+            "Verifique se o calendário assinado está visível e se a data de vencimento aparece no Canvas. O Canvas deixa itens de sua lista de tarefas fora do feed. Para um prazo que importa hoje, abra a tarefa no Canvas para confirmar o horário."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Posso alterar a data de vencimento do Canvas no Apple Calendar?",
+          "answer": "A assinatura é somente leitura. Use o Canvas para verificar o prazo oficial e enviar sua tarefa."
+        }
+      ]
+    },
+    "pt-PT": {
+      "title": "Como adicionar o seu calendário Canvas ao Apple Calendar",
+      "description": "Mostrar datas de entrega das tarefas do Canvas no Apple Calendar. Subscreva através da aplicação Canvas no iPhone ou utilize o link do calendário do Canvas num Mac.",
+      "intro": "Traga as datas dos cursos do Canvas para o calendário que já verifica. Pode iniciar na aplicação Canvas no iPhone ou copiar um link de calendário privado do Canvas para um navegador.",
+      "answer": "No iPhone, abra o menu da aplicação Canvas, escolha Definições e toque em Subscrever Feed de Calendário. Siga as instruções do Apple Calendar. No Mac, copie o link do calendário do Canvas e escolha Ficheiro e Nova Assinatura de Calendário no Calendário.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Subscreva através da aplicação Canvas no iPhone",
+          "paragraphs": [
+            "Utilize a conta do Canvas onde vê os seus cursos."
+          ],
+          "steps": [
+            "Abra a aplicação Canvas. No Painel, abra o menu e toque em Definições.",
+            "Toque em Subscrever o feed do calendário. Siga as instruções no Apple Calendar para adicionar o calendário.",
+            "Abra a lista Calendários no Calendário da Apple e verifique se o calendário do Canvas está visível."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Utilize o link do calendário Canvas no Mac",
+          "paragraphs": [
+            "No Canvas na web, abra o Calendário e escolha Feed de calendário. Copie o URL do iCal e mantenha-o privado.",
+            "Na app Calendário do Mac, escolha Ficheiro e depois Nova assinatura de calendário. Cole o URL e subscreva o calendário. Escolha iCloud como localização se quiser ver o calendário noutros dispositivos com a mesma conta Apple.",
+            "Também pode usar o link no iPhone. No Apple Calendar, abra Calendários e escolha Adicionar Calendário e Adicionar Calendário de Subscrição. Cole o URL e siga as instruções."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Verifique um prazo perdido",
+          "paragraphs": [
+            "Verifique se o calendário assinado está visível e se a data de validade aparece no Canvas. O Canvas deixa os itens da sua lista de tarefas fora do feed. Para um prazo que importa hoje, abra a tarefa no Canvas para confirmar o horário."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Posso alterar a data de validade do Canvas no Apple Calendar?",
+          "answer": "A assinatura é de leitura apenas. Utilize o Canvas para verificar o prazo oficial e submeter a sua tarefa."
+        }
+      ]
+    },
+    "de": {
+      "title": "So fügen Sie Ihren Canvas-Kalender zum Apple-Kalender hinzu",
+      "description": "Fälligkeitstermine für Canvas-Aufgaben im Apple Kalender anzeigen. Abonnieren Sie über die Canvas-App auf dem iPhone oder verwenden Sie den Canvas-Kalenderlink auf einem Mac.",
+      "intro": "Fügen Sie Canvas-Kurstermine in den Kalender ein, den Sie bereits überprüft haben. Sie können über die Canvas-App auf dem iPhone starten oder einen privaten Kalenderlink von Canvas in einen Browser kopieren.",
+      "answer": "Öffnen Sie auf dem iPhone das Canvas-App-Menü, wählen Sie „Einstellungen“ und tippen Sie auf „Kalender-Feed abonnieren“. Befolgen Sie die Anweisungen des Apple-Kalenders. Kopieren Sie auf dem Mac Ihren Canvas-Kalenderlink und wählen Sie dann „Datei“ und „Neues Kalenderabonnement“ im Kalender.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Abonnieren Sie über die Canvas-App auf dem iPhone",
+          "paragraphs": [
+            "Verwenden Sie das Canvas-Konto, in dem Sie Ihre Kurse sehen."
+          ],
+          "steps": [
+            "Öffnen Sie die Canvas-App. Öffnen Sie im Dashboard das Menü und tippen Sie auf Einstellungen.",
+            "Tippen Sie auf Kalender-Feed abonnieren. Befolgen Sie die Anweisungen in Apple Kalender, um den Kalender hinzuzufügen.",
+            "Öffnen Sie die Kalenderliste in Apple Calendar und prüfen Sie, ob Ihr Canvas-Kalender sichtbar ist."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Verwenden Sie den Canvas-Kalenderlink auf dem Mac",
+          "paragraphs": [
+            "Öffnen Sie in Canvas im Web den Kalender und wählen Sie „Kalender-Feed“. Kopieren Sie die iCal-URL und halten Sie sie privat.",
+            "Wählen Sie im Kalender auf einem Mac „Datei“ und dann „Neues Kalenderabonnement“. Fügen Sie die URL ein und abonnieren Sie. Wählen Sie iCloud als Speicherort, wenn Sie den Kalender auf Geräten anzeigen möchten, die dasselbe Apple-Konto verwenden.",
+            "Sie können den Link auch auf dem iPhone verwenden. Öffnen Sie in Apple Kalender „Kalender“ und wählen Sie dann „Kalender hinzufügen“ und „Abonnementkalender hinzufügen“. Fügen Sie die URL ein und befolgen Sie die Anweisungen."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Überprüfen Sie eine fehlende Frist",
+          "paragraphs": [
+            "Überprüfen Sie, ob der abonnierte Kalender sichtbar ist und das Fälligkeitsdatum im Canvas angezeigt wird. Canvas lässt Elemente aus seiner To-Do-Liste aus dem Feed. Für einen Termin, der heute wichtig ist, öffnen Sie die Aufgabe in Canvas, um die Zeit zu bestätigen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kann ich ein Canvas-Fälligkeitsdatum im Apple Kalender ändern?",
+          "answer": "Das Abonnement ist schreibgeschützt. Verwenden Sie Canvas, um die offizielle Frist zu überprüfen und Ihre Aufgabe einzureichen."
+        }
+      ]
+    },
+    "ja": {
+      "title": "Canvas のカレンダーを Apple のカレンダーに追加する方法",
+      "description": "Canvas の課題の締め切りを Apple のカレンダーで確認できます。iPhone の Canvas アプリから照会するか、Mac で Canvas のカレンダーリンクを使います。",
+      "intro": "すでにチェックしているカレンダーに Canvas コースの日付を入力します。 iPhone の Canvas アプリから開始することも、ブラウザの Canvas からプライベート カレンダー リンクをコピーすることもできます。",
+      "answer": "iPhone の Canvas アプリでメニューを開き、「設定」からカレンダーフィードを照会します。Apple のカレンダーに表示される案内に従ってください。Mac では Canvas のリンクをコピーし、カレンダーで「ファイル」から「新規照会カレンダー」を選びます。",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhoneのCanvasアプリから購読する",
+          "paragraphs": [
+            "コースを表示するには Canvas アカウントを使用します。"
+          ],
+          "steps": [
+            "Canvas アプリを開きます。ダッシュボードからメニューを開き、「設定」をタップします。",
+            "「カレンダーフィードを購読」をタップします。 Apple カレンダーの指示に従ってカレンダーを追加します。",
+            "Apple カレンダーでカレンダー リストを開き、Canvas カレンダーが表示されていることを確認します。"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac でCanvas カレンダー リンクを使用する",
+          "paragraphs": [
+            "Web 上の Canvas で、カレンダーを開き、カレンダー フィードを選択します。 iCal URL をコピーし、非公開にしておきます。",
+            "Mac のカレンダーで「ファイル」から「新規照会カレンダー」を選びます。URL を貼り付けて「照会」をクリックします。同じ Apple Account を使う端末でも表示したい場合は、場所に iCloud を指定します。",
+            "iPhone でもリンクを使用できます。カレンダーでカレンダーボタンをタップし、「カレンダーを追加」から「照会カレンダーを追加」を選びます。URL を貼り付け、画面の案内に従います。"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "締め切りが表示されないとき",
+          "paragraphs": [
+            "登録したカレンダーが表示され、期限がCanvasに表示されていることを確認します。 Canvas は、To Do リストの項目をフィードから除外します。今日が重要な締め切りの場合は、Canvasで課題を開いて時間を確認します。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apple Calendar から Canvas の期限を変更できますか?",
+          "answer": "サブスクリプションは読み取り専用です。 Canvas を使用して正式な締め切りを確認し、課題を提出します。"
+        }
+      ]
+    },
+    "id": {
+      "title": "Cara menambahkan kalender Canvas Anda ke Kalender Apple",
+      "description": "Tampilkan tanggal jatuh tempo tugas Canvas di Kalender Apple. Berlangganan dari aplikasi Canvas di iPhone, atau gunakan tautan kalender Canvas di Mac.",
+      "intro": "Masukkan tanggal kursus Canvas ke dalam kalender yang sudah Anda periksa. Anda dapat memulai dari aplikasi Canvas di iPhone atau menyalin tautan kalender pribadi dari Canvas di browser.",
+      "answer": "Di iPhone, buka menu aplikasi Canvas, pilih Pengaturan, dan ketuk Berlangganan Umpan Kalender. Ikuti petunjuk Kalender Apple. Di Mac, salin tautan kalender Canvas Anda, lalu pilih File dan Langganan Kalender Baru di Kalender.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Berlangganan dari aplikasi Canvas di iPhone",
+          "paragraphs": [
+            "Gunakan akun Canvas tempat Anda melihat kursus Anda."
+          ],
+          "steps": [
+            "Buka aplikasi Canvas. Dari Dasbor, buka menu dan ketuk Pengaturan.",
+            "Ketuk Berlangganan Umpan Kalender. Ikuti petunjuk di Kalender Apple untuk menambahkan kalender.",
+            "Buka daftar Kalender di Kalender Apple dan periksa apakah kalender Canvas Anda terlihat."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Gunakan tautan kalender Canvas di Mac",
+          "paragraphs": [
+            "Di Canvas di web, buka Kalender dan pilih Umpan Kalender. Salin URL iCal dan jaga kerahasiaannya.",
+            "Di Kalender di Mac, pilih File, lalu Langganan Kalender Baru. Tempelkan URL dan berlangganan. Pilih iCloud sebagai lokasi jika Anda ingin melihat kalender di perangkat yang menggunakan Akun Apple yang sama.",
+            "Anda juga dapat menggunakan tautan di iPhone. Di Kalender Apple, buka Kalender, lalu pilih Tambahkan Kalender dan Tambahkan Kalender Berlangganan. Tempelkan URL dan ikuti petunjuknya."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Periksa tenggat yang tidak muncul",
+          "paragraphs": [
+            "Periksa apakah kalender berlangganan terlihat dan tanggal jatuh tempo muncul di Canvas. Canvas meninggalkan item dari daftar Tugasnya di luar umpan. Untuk tenggat waktu yang penting hari ini, buka tugas di Canvas untuk mengonfirmasi waktunya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Bisakah saya mengubah tanggal jatuh tempo Canvas dari Kalender Apple?",
+          "answer": "Langganan bersifat hanya baca. Gunakan Canvas untuk memeriksa tenggat waktu resmi dan mengirimkan tugas Anda."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как добавить календарь Canvas в календарь Apple",
+      "description": "Показывать сроки выполнения заданий Canvas в Apple Calendar. Подпишитесь из приложения Canvas на iPhone или воспользуйтесь ссылкой календаря Canvas на Mac.",
+      "intro": "Внесите даты курсов Canvas в календарь, который вы уже проверили. Вы можете начать с приложения Canvas на iPhone или скопировать ссылку на личный календарь из Canvas в браузере.",
+      "answer": "На iPhone откройте меню приложения Canvas, выберите «Настройки» и нажмите «Подписаться на ленту календаря». Следуйте подсказкам Календаря Apple. На Mac скопируйте ссылку на календарь Canvas, затем выберите «Файл» и «Новая подписка на календарь» в «Календаре».",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Подпишитесь из приложения Canvas на iPhone.",
+          "paragraphs": [
+            "Используйте учетную запись Canvas, где вы видите свои курсы."
+          ],
+          "steps": [
+            "Откройте приложение Canvas. На панели инструментов откройте меню и нажмите «Настройки».",
+            "Нажмите «Подписаться на ленту календаря». Следуйте инструкциям в Apple Calendar, чтобы добавить календарь.",
+            "Откройте список календарей в Apple Calendar и убедитесь, что ваш календарь Canvas виден."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Используйте ссылку календаря Canvas на Mac",
+          "paragraphs": [
+            "В Canvas в Интернете откройте «Календарь» и выберите «Лента календаря». Скопируйте URL-адрес iCal и сохраните его в тайне.",
+            "В «Календаре» на Mac выберите «Файл», затем «Новая подписка на календарь». Вставьте URL-адрес и подпишитесь. Выберите iCloud в качестве местоположения, если вы хотите просматривать календарь на устройствах, использующих ту же учетную запись Apple.",
+            "Вы также можете использовать ссылку на iPhone. В Apple Calendar откройте «Календари», затем выберите «Добавить календарь» и «Добавить календарь подписки». Вставьте URL-адрес и следуйте инструкциям."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Проверьте пропущенный срок",
+          "paragraphs": [
+            "Убедитесь, что подписанный календарь виден и что срок выполнения отображается в Canvas. Canvas удаляет элементы из списка дел из ленты. Если срок имеет значение сегодня, откройте задание в Canvas, чтобы подтвердить время."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Могу ли я изменить дату выполнения Canvas в Apple Calendar?",
+          "answer": "Подписка доступна только для чтения. Используйте Canvas, чтобы проверить официальный срок и отправить задание."
+        }
+      ]
+    },
+    "ko": {
+      "title": "Apple 캘린더에 Canvas 캘린더를 추가하는 방법",
+      "description": "Apple Calendar에 Canvas 과제 마감일을 표시합니다. iPhone의 Canvas 앱에서 구독하거나 Mac의 Canvas 캘린더 링크를 사용하세요.",
+      "intro": "이미 확인하고 있는 달력에 Canvas 코스 날짜를 가져오세요. iPhone의 Canvas 앱에서 시작하거나 브라우저의 Canvas에서 개인 캘린더 링크를 복사할 수 있습니다.",
+      "answer": "iPhone에서 Canvas 앱 메뉴를 열고 설정을 선택한 다음 캘린더 피드 구독을 탭합니다. Apple 캘린더의 지시를 따릅니다. Mac에서는 Canvas 캘린더 링크를 복사한 다음 캘린더에서 파일 및 새 캘린더 구독을 선택하세요.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone의 Canvas 앱에서 구독하세요",
+          "paragraphs": [
+            "강좌를 볼 수 있는 Canvas 계정을 사용하세요."
+          ],
+          "steps": [
+            "Canvas 앱을 엽니다. 대시보드에서 메뉴를 열고 설정을 탭하세요.",
+            "캘린더 피드 구독을 탭하세요. Apple 캘린더의 지시에 따라 캘린더를 추가하세요.",
+            "Apple 캘린더에서 캘린더 목록을 열고 Canvas 캘린더가 표시되는지 확인하세요."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac에서 Canvas 캘린더 링크 사용",
+          "paragraphs": [
+            "웹의 Canvas에서 캘린더를 열고 캘린더 피드를 선택하세요. iCal URL을 복사하고 비공개로 유지하세요.",
+            "Mac의 캘린더에서 파일을 선택한 다음 새 캘린더 구독을 선택하세요. URL을 붙여넣고 구독하세요. 동일한 Apple 계정을 사용하는 기기에서 캘린더를 보려면 위치로 iCloud를 선택하세요.",
+            "iPhone에서도 링크를 사용할 수 있습니다. Apple 캘린더에서 캘린더를 연 다음 캘린더 추가 및 구독 캘린더 추가를 선택합니다. URL을 붙여넣고 프롬프트를 따릅니다."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "마감일이 표시되지 않을 때",
+          "paragraphs": [
+            "구독한 캘린더가 표시되고 마감일이 Canvas에 나타나는지 확인하세요. Canvas는 할 일 목록의 항목을 피드 외부에 둡니다. 오늘 마감일이 중요한 경우 Canvas에서 과제를 열어 시간을 확인하세요."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apple Calendar에서 Canvas 마감일을 변경할 수 있나요?",
+          "answer": "구독이 읽기 전용입니다. Canvas를 사용하여 공식 마감일을 확인하고 과제를 제출하세요."
+        }
+      ]
+    },
+    "it": {
+      "title": "Come aggiungere il tuo calendario Canvas al Calendario Apple",
+      "description": "Mostra le date di scadenza dei compiti Canvas nel Calendario Apple. Iscriviti dall'app Canvas su iPhone o utilizza il collegamento al calendario Canvas su Mac.",
+      "intro": "Inserisci le date dei corsi Canvas nel calendario che già controlli. Puoi iniziare dall'app Canvas su iPhone o copiare un collegamento al calendario privato da Canvas in un browser.",
+      "answer": "Su iPhone, apri il menu dell'app Canvas, scegli Impostazioni e tocca Iscriviti al feed del calendario. Segui le istruzioni del Calendario Apple. Su Mac, copia il collegamento del calendario Canvas, quindi scegli File e Nuovo abbonamento al calendario in Calendario.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Iscriviti dall'app Canvas su iPhone",
+          "paragraphs": [
+            "Utilizza l'account Canvas dove vedi i tuoi corsi."
+          ],
+          "steps": [
+            "Apri l'app Canvas. Dalla Dashboard, apri il menu e tocca Impostazioni.",
+            "Tocca Iscriviti al feed del calendario. Segui le istruzioni nel Calendario Apple per aggiungere il calendario.",
+            "Apri l'elenco Calendari in Apple Calendar e verifica che il tuo calendario Canvas sia visibile."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Utilizza il collegamento al calendario Canvas su Mac",
+          "paragraphs": [
+            "In Canvas sul Web, apri Calendario e scegli Feed calendario. Copia l'URL iCal e mantienilo privato.",
+            "In Calendario su un Mac, scegli File, quindi Nuovo abbonamento al calendario. Incolla l'URL e iscriviti. Scegli iCloud come posizione se desideri visualizzare il calendario sui dispositivi che utilizzano lo stesso account Apple.",
+            "Puoi anche utilizzare il collegamento su iPhone. In Apple Calendar, apri Calendari, quindi scegli Aggiungi calendario e Aggiungi calendario di abbonamento. Incolla l'URL e segui le istruzioni."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Controlla una scadenza mancante",
+          "paragraphs": [
+            "Controlla che il calendario sottoscritto sia visibile e che la data di scadenza sia visualizzata in Canvas. Canvas lascia gli elementi dell'elenco delle cose da fare fuori dal feed. Per una scadenza che conta oggi, apri il compito in Canvas per confermare l'ora."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Posso modificare la data di scadenza di Canvas dal Calendario Apple?",
+          "answer": "L'abbonamento è di sola lettura. Utilizza Canvas per verificare la scadenza ufficiale e inviare il tuo compito."
+        }
+      ]
+    },
+    "tr": {
+      "title": "Canvas takviminizi Apple Takvim'e nasıl eklersiniz?",
+      "description": "Canvas ödevinin teslim tarihlerini Apple Takvim'de gösterin. iPhone'da Canvas uygulamasından abone olun veya Mac'te Canvas takvim bağlantısını kullanın.",
+      "intro": "Canvas kurs tarihlerini önceden kontrol ettiğiniz takvime getirin. iPhone'daki Canvas uygulamasından başlayabilir veya bir tarayıcıdaki Canvas'tan özel bir takvim bağlantısını kopyalayabilirsiniz.",
+      "answer": "iPhone'da Canvas uygulaması menüsünü açın, Ayarlar'ı seçin ve Takvim Akışına Abone Ol'a dokunun. Apple Takvim istemlerini izleyin. Mac'te Canvas takvim bağlantınızı kopyalayın, ardından Takvim'de Dosya ve Yeni Takvim Aboneliği'ni seçin.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone'daki Canvas uygulamasından abone olun",
+          "paragraphs": [
+            "Kurslarınızı gördüğünüz Canvas hesabını kullanın."
+          ],
+          "steps": [
+            "Canvas uygulamasını açın. Kontrol Panelinden menüyü açın ve Ayarlar'a dokunun.",
+            "Takvim Akışına Abone Ol'a dokunun. Takvimi eklemek için Apple Takvim'deki talimatları izleyin.",
+            "Apple Takvim'de Takvimler listesini açın ve Canvas takviminizin görünür olup olmadığını kontrol edin."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac'te Canvas takvimi bağlantısını kullanma",
+          "paragraphs": [
+            "Web üzerinde Canvas'ta Takvim'i açın ve Takvim Akışı'nı seçin. iCal URL'sini kopyalayın ve gizli tutun.",
+            "Mac’teki Takvim’de Dosya’yı ve ardından Yeni Takvim Aboneliği’ni seçin. URL'yi yapıştırın ve abone olun. Takvimi aynı Apple Hesabını kullanan cihazlarda görüntülemek istiyorsanız konum olarak iCloud'u seçin.",
+            "Bağlantıyı iPhone'da da kullanabilirsiniz. Apple Takvim'de Takvimler'i açın, ardından Takvim Ekle ve Abonelik Takvimi Ekle'yi seçin. URL'yi yapıştırın ve talimatları izleyin."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Eksik bir son teslim tarihini kontrol edin",
+          "paragraphs": [
+            "Abone olunan takvimin görünür olduğundan ve bitiş tarihinin Canvas'ta göründüğünden emin olun. Canvas, Yapılacaklar listesindeki öğeleri akışın dışında bırakır. Bugün önemli olan bir son teslim tarihi için, zamanı onaylamak üzere ödevi Canvas'ta açın."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Canvas'ın son tarihini Apple Takvim'den değiştirebilir miyim?",
+          "answer": "Abonelik salt okunurdur. Resmi son teslim tarihini kontrol etmek ve ödevinizi göndermek için Canvas'ı kullanın."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách thêm lịch Canvas của bạn vào Lịch Apple",
+      "description": "Hiển thị ngày đến hạn của bài tập Canvas trong Lịch Apple. Đăng ký từ ứng dụng Canvas trên iPhone hoặc sử dụng liên kết lịch Canvas trên máy Mac.",
+      "intro": "Đưa ngày khóa học Canvas vào lịch mà bạn đã kiểm tra. Bạn có thể bắt đầu từ ứng dụng Canvas trên iPhone hoặc sao chép liên kết lịch riêng tư từ Canvas trong trình duyệt.",
+      "answer": "Trên iPhone, mở menu ứng dụng Canvas, chọn Cài đặt rồi nhấn vào Đăng ký Nguồn cấp lịch. Làm theo lời nhắc của Lịch Apple. Trên máy Mac, sao chép liên kết lịch Canvas của bạn, sau đó chọn Tệp và Đăng ký lịch mới trong Lịch.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Đăng ký từ ứng dụng Canvas trên iPhone",
+          "paragraphs": [
+            "Sử dụng tài khoản Canvas nơi bạn xem các khóa học của mình."
+          ],
+          "steps": [
+            "Mở ứng dụng Canvas. Từ Bảng điều khiển, mở menu và nhấn vào Cài đặt.",
+            "Nhấn vào Đăng ký nguồn cấp dữ liệu lịch. Làm theo lời nhắc trong Lịch Apple để thêm lịch.",
+            "Mở danh sách Lịch trong Lịch Apple và kiểm tra xem lịch Canvas của bạn có hiển thị hay không."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Sử dụng liên kết lịch Canvas trên máy Mac",
+          "paragraphs": [
+            "Trong Canvas trên web, mở Lịch và chọn Nguồn cấp lịch. Sao chép URL iCal và giữ nó ở chế độ riêng tư.",
+            "Trong Lịch trên máy Mac, hãy chọn Tệp, sau đó chọn Đăng ký lịch mới. Dán URL và đăng ký. Chọn iCloud làm vị trí nếu bạn muốn xem lịch trên các thiết bị sử dụng cùng Tài khoản Apple.",
+            "Bạn cũng có thể sử dụng liên kết trên iPhone. Trong Lịch Apple, hãy mở Lịch, sau đó chọn Thêm Lịch và Thêm Lịch Đăng ký. Dán URL và làm theo lời nhắc."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Kiểm tra thời hạn còn thiếu",
+          "paragraphs": [
+            "Kiểm tra xem lịch đã đăng ký có hiển thị không và ngày đến hạn có xuất hiện trong Canvas hay không. Canvas loại bỏ các mục từ danh sách Việc cần làm khỏi nguồn cấp dữ liệu. Đối với thời hạn quan trọng hôm nay, hãy mở bài tập trong Canvas để xác nhận thời gian."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Tôi có thể thay đổi ngày đáo hạn Canvas từ Lịch Apple không?",
+          "answer": "Việc đăng ký là chỉ đọc. Sử dụng Canvas để kiểm tra thời hạn chính thức và nộp bài tập của bạn."
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak dodać kalendarz Canvas do Kalendarza Apple",
+      "description": "Pokazuj terminy przydziałów Canvas w Kalendarzu Apple. Subskrybuj w aplikacji Canvas na iPhonie lub użyj łącza do kalendarza Canvas na komputerze Mac.",
+      "intro": "Przenieś daty kursów Canvas do kalendarza, który już sprawdziłeś. Możesz zacząć od aplikacji Canvas na iPhonie lub skopiować łącze do prywatnego kalendarza z Canvas w przeglądarce.",
+      "answer": "Na iPhonie otwórz menu aplikacji Canvas, wybierz Ustawienia i dotknij opcji Subskrybuj kanał kalendarza. Postępuj zgodnie z instrukcjami Kalendarza Apple. Na komputerze Mac skopiuj link do kalendarza Canvas, a następnie wybierz opcję Plik i Nowa subskrypcja kalendarza w Kalendarzu.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Subskrybuj w aplikacji Canvas na iPhonie",
+          "paragraphs": [
+            "Skorzystaj z konta Canvas, na którym widzisz swoje kursy."
+          ],
+          "steps": [
+            "Otwórz aplikację Canvas. Na pulpicie nawigacyjnym otwórz menu i dotknij Ustawienia.",
+            "Kliknij opcję Subskrybuj kanał kalendarza. Postępuj zgodnie z instrukcjami w Kalendarzu Apple, aby dodać kalendarz.",
+            "Otwórz listę Kalendarze w Kalendarzu Apple i sprawdź, czy Twój kalendarz Canvas jest widoczny."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Użyj łącza do kalendarza Canvas na komputerze Mac",
+          "paragraphs": [
+            "W aplikacji Canvas w Internecie otwórz Kalendarz i wybierz Kanał kalendarza. Skopiuj adres URL iCal i zachowaj go jako prywatny.",
+            "W Kalendarzu na Macu wybierz Plik, a następnie Nowa subskrypcja Kalendarza. Wklej adres URL i subskrybuj. Wybierz iCloud jako lokalizację, jeśli chcesz przeglądać kalendarz na urządzeniach korzystających z tego samego konta Apple.",
+            "Możesz także skorzystać z łącza na iPhonie. W Kalendarzu Apple otwórz Kalendarze, a następnie wybierz Dodaj kalendarz i Dodaj kalendarz subskrypcji. Wklej adres URL i postępuj zgodnie z instrukcjami."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Sprawdź brakujący termin",
+          "paragraphs": [
+            "Sprawdź, czy subskrybowany kalendarz jest widoczny i czy termin płatności pojawia się w Canvas. Canvas pozostawia elementy z listy zadań do wykonania poza kanałem. Aby termin, który ma znaczenie dzisiaj, otwórz zadanie w Canvas i zatwierdź godzinę."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy mogę zmienić termin płatności w Canvas w Kalendarzu Apple?",
+          "answer": "Subskrypcja jest przeznaczona tylko do odczytu. Skorzystaj z Canvas, aby sprawdzić oficjalny termin i przesłać zadanie."
+        }
+      ]
+    },
+    "fa": {
+      "title": "چگونه تقویم Canvas خود را به تقویم اپل اضافه کنید",
+      "description": "مهلت تحویل تکالیف Canvas را در تقویم اپل ببینید. در iPhone از برنامهٔ Canvas مشترک شوید یا در Mac از پیوند تقویم Canvas استفاده کنید.",
+      "intro": "تاریخ های دوره Canvas را در تقویمی که قبلاً بررسی کرده اید بیاورید. می‌توانید از برنامه Canvas در آیفون شروع کنید یا پیوند تقویم خصوصی را از Canvas در مرورگر کپی کنید.",
+      "answer": "در آیفون، منوی برنامه Canvas را باز کنید، تنظیمات را انتخاب کنید و روی Subscribe to Calendar Feed ضربه بزنید. دستورات Apple Calendar را دنبال کنید. در Mac، پیوند تقویم Canvas خود را کپی کنید، سپس File و New Calendar Subscription را در Calendar انتخاب کنید.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "از برنامه Canvas در iPhone مشترک شوید",
+          "paragraphs": [
+            "از حساب Canvas جایی که دوره های خود را می بینید استفاده کنید."
+          ],
+          "steps": [
+            "برنامه Canvas را باز کنید. از داشبورد، منو را باز کرده و روی تنظیمات ضربه بزنید.",
+            "روی اشتراک در فید تقویم ضربه بزنید. برای افزودن تقویم، دستورات موجود در Apple Calendar را دنبال کنید.",
+            "لیست Calendars را در Apple Calendar باز کنید و بررسی کنید که تقویم Canvas شما قابل مشاهده باشد."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "از پیوند تقویم Canvas در مک استفاده کنید",
+          "paragraphs": [
+            "در Canvas on the web، Calendar را باز کنید و Calendar Feed را انتخاب کنید. URL iCal را کپی کرده و خصوصی نگه دارید.",
+            "در Calendar on Mac، File و سپس New Calendar Subscription را انتخاب کنید. URL را بچسبانید و مشترک شوید. اگر می‌خواهید تقویم را در دستگاه‌هایی با استفاده از همان حساب Apple مشاهده کنید، iCloud را به عنوان مکان انتخاب کنید.",
+            "همچنین می توانید از لینک در آیفون استفاده کنید. در Apple Calendar، Calendars را باز کنید، سپس Add Calendar و Add Subscription Calendar را انتخاب کنید. URL را جایگذاری کنید و دستورات را دنبال کنید."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "یک مهلت از دست رفته را بررسی کنید",
+          "paragraphs": [
+            "بررسی کنید که تقویم مشترک قابل مشاهده باشد و تاریخ سررسید در Canvas ظاهر شود. Canvas موارد را از فهرست کارهای خود خارج از فید می‌گذارد. برای مهلتی که امروز مهم است، تکلیف را در Canvas باز کنید تا زمان را تأیید کنید."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "آیا می توانم تاریخ سررسید Canvas را از Apple Calendar تغییر دهم؟",
+          "answer": "اشتراک فقط خواندنی است. از Canvas برای بررسی مهلت رسمی و ارسال تکلیف خود استفاده کنید."
+        }
+      ]
+    },
+    "th": {
+      "title": "วิธีเพิ่มปฏิทิน Canvas ของคุณไปยัง Apple Calendar",
+      "description": "แสดงวันที่ครบกำหนดของงาน Canvas ใน Apple Calendar สมัครสมาชิกจากแอพ Canvas บน iPhone หรือใช้ลิงก์ปฏิทิน Canvas บน Mac",
+      "intro": "นำวันที่ของหลักสูตร Canvas มาไว้ในปฏิทินที่คุณตรวจสอบไว้แล้ว คุณสามารถเริ่มต้นจากแอพ Canvas บน iPhone หรือคัดลอกลิงก์ปฏิทินส่วนตัวจาก Canvas ในเบราว์เซอร์",
+      "answer": "บน iPhone ให้เปิดเมนูแอพ Canvas เลือกการตั้งค่า แล้วแตะสมัครรับฟีดปฏิทิน ปฏิบัติตามคำแนะนำของ Apple Calendar บน Mac ให้คัดลอกลิงก์ปฏิทิน Canvas จากนั้นเลือกไฟล์และการสมัครใช้งานปฏิทินใหม่ในปฏิทิน",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "สมัครสมาชิกจากแอพ Canvas บน iPhone",
+          "paragraphs": [
+            "ใช้บัญชี Canvas ที่คุณเห็นหลักสูตรของคุณ"
+          ],
+          "steps": [
+            "เปิดแอป Canvas จากแดชบอร์ด ให้เปิดเมนูแล้วแตะการตั้งค่า",
+            "แตะสมัครรับฟีดปฏิทิน ปฏิบัติตามคำแนะนำใน Apple Calendar เพื่อเพิ่มปฏิทิน",
+            "เปิดรายการปฏิทินใน Apple Calendar และตรวจสอบว่าปฏิทิน Canvas ของคุณมองเห็นได้"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "ใช้ลิงก์ปฏิทิน Canvas บน Mac",
+          "paragraphs": [
+            "ใน Canvas บนเว็บ ให้เปิดปฏิทินแล้วเลือกฟีดปฏิทิน คัดลอก iCal URL และเก็บไว้เป็นส่วนตัว",
+            "ในแอพปฏิทินบน Mac ให้เลือกไฟล์ จากนั้นเลือกการสมัครรับปฏิทินใหม่ วาง URL และสมัครสมาชิก เลือก iCloud เป็นตำแหน่งหากคุณต้องการดูปฏิทินบนอุปกรณ์ที่ใช้บัญชี Apple เดียวกัน",
+            "คุณสามารถใช้ลิงก์บน iPhone ได้เช่นกัน ใน Apple Calendar ให้เปิดปฏิทิน จากนั้นเลือกเพิ่มปฏิทินและเพิ่มปฏิทินการสมัครรับ วาง URL และปฏิบัติตามคำแนะนำ"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "ตรวจสอบกำหนดเวลาที่ขาดหายไป",
+          "paragraphs": [
+            "ตรวจสอบว่าปฏิทินที่สมัครเป็นสมาชิกปรากฏให้เห็นและวันครบกำหนดปรากฏใน Canvas Canvas ออกจากรายการสิ่งที่ต้องทำออกจากฟีด สำหรับกำหนดเวลาที่สำคัญในวันนี้ ให้เปิดงานใน Canvas เพื่อยืนยันเวลา"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ฉันสามารถเปลี่ยนวันครบกำหนด Canvas จาก Apple Calendar ได้หรือไม่",
+          "answer": "การสมัครสมาชิกเป็นแบบอ่านอย่างเดียว ใช้ Canvas เพื่อตรวจสอบกำหนดเวลาอย่างเป็นทางการและส่งงานของคุณ"
+        }
+      ]
+    },
+    "nl": {
+      "title": "Hoe u uw Canvas-agenda toevoegt aan Apple Agenda",
+      "description": "Toon einddatums voor Canvas-opdrachten in Apple Agenda. Abonneer je via de Canvas-app op iPhone of gebruik de Canvas-agendalink op een Mac.",
+      "intro": "Voeg Canvas-cursusdata toe aan de kalender die je al bekijkt. Je kunt starten vanuit de Canvas-app op iPhone of een privéagendalink vanuit Canvas in een browser kopiëren.",
+      "answer": "Open op de iPhone het menu van de Canvas-app, kies Instellingen en tik op Abonneren op agendafeed. Volg de aanwijzingen van Apple Agenda. Op de Mac kopieert u de link naar de Canvas-agenda en kiest u Bestand en Nieuw agenda-abonnement in Agenda.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Abonneer je via de Canvas-app op iPhone",
+          "paragraphs": [
+            "Gebruik het Canvas-account waar je je cursussen ziet."
+          ],
+          "steps": [
+            "Open de Canvas-app. Open vanuit het Dashboard het menu en tik op Instellingen.",
+            "Tik op Abonneren op agendafeed. Volg de aanwijzingen in Apple Agenda om de agenda toe te voegen.",
+            "Open de lijst Agenda's in Apple Agenda en controleer of uw Canvas-agenda zichtbaar is."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Gebruik de Canvas-agendalink op Mac",
+          "paragraphs": [
+            "Open in Canvas op internet Agenda en kies Agendafeed. Kopieer de iCal-URL en houd deze privé.",
+            "Kies in Agenda op een Mac Bestand en vervolgens Nieuw agenda-abonnement. Plak de URL en abonneer u. Kies iCloud als locatie als u de agenda wilt bekijken op apparaten met hetzelfde Apple-account.",
+            "U kunt de link ook op de iPhone gebruiken. Open Agenda's in Apple Agenda en kies vervolgens 'Voeg agenda toe' en 'Voeg abonnementsagenda toe'. Plak de URL en volg de aanwijzingen."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Controleer een ontbrekende deadline",
+          "paragraphs": [
+            "Controleer of de geabonneerde agenda zichtbaar is en of de inleverdatum in Canvas verschijnt. Canvas laat items uit de To Do-lijst buiten de feed. Voor een deadline die er vandaag toe doet, open je de opdracht in Canvas om het tijdstip te bevestigen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kan ik een Canvas-inleverdatum vanuit Apple Agenda wijzigen?",
+          "answer": "Het abonnement is alleen-lezen. Gebruik Canvas om de officiële deadline te controleren en je opdracht in te leveren."
+        }
+      ]
+    },
+    "uk": {
+      "title": "Як додати свій календар Canvas до календаря Apple",
+      "description": "Показувати терміни виконання завдань Canvas у календарі Apple. Підпишіться в програмі Canvas на iPhone або скористайтеся посиланням календаря Canvas на Mac.",
+      "intro": "Внесіть дати курсу Canvas у календар, який ви вже перевірили. Ви можете почати з програми Canvas на iPhone або скопіювати посилання на приватний календар із Canvas у браузері.",
+      "answer": "На iPhone відкрийте меню програми Canvas, виберіть «Параметри» та торкніться «Підписатися на канал календаря». Дотримуйтесь підказок календаря Apple. На Mac скопіюйте посилання на календар Canvas, а потім виберіть «Файл» і «Нова підписка на календар» у «Календарі».",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Підпишіться в програмі Canvas на iPhone",
+          "paragraphs": [
+            "Використовуйте обліковий запис Canvas, де ви бачите свої курси."
+          ],
+          "steps": [
+            "Відкрийте програму Canvas. На інформаційній панелі відкрийте меню та натисніть «Налаштування».",
+            "Натисніть «Підписатися на канал календаря». Дотримуйтеся вказівок у Apple Calendar, щоб додати календар.",
+            "Відкрийте список календарів у Apple Calendar і переконайтеся, що ваш календар Canvas видимий."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Використовуйте посилання на календар Canvas на Mac",
+          "paragraphs": [
+            "У Canvas в Інтернеті відкрийте Календар і виберіть Канал календаря. Скопіюйте URL-адресу iCal і збережіть її приватною.",
+            "У Календарі на Mac виберіть «Файл», а потім «Нова підписка на календар». Вставте URL-адресу та підпишіться. Виберіть iCloud як розташування, якщо ви хочете переглядати календар на пристроях, які використовують той самий обліковий запис Apple.",
+            "Ви також можете скористатися посиланням на iPhone. У Календарі Apple відкрийте «Календарі», потім виберіть «Додати календар» і «Додати календар із підпискою». Вставте URL-адресу та дотримуйтеся вказівок."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Перевірте відсутній термін",
+          "paragraphs": [
+            "Переконайтеся, що календар, на який ви підписалися, видимий і що дата завершення відображається в Canvas. Canvas залишає елементи зі свого списку справ поза стрічкою. Для крайнього терміну, який має значення сьогодні, відкрийте завдання в Canvas, щоб підтвердити час."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Чи можу я змінити дату виконання Canvas з Apple Calendar?",
+          "answer": "Підписка доступна лише для читання. Використовуйте Canvas, щоб перевірити офіційний термін і подати своє завдання."
+        }
+      ]
+    },
+    "bn": {
+      "title": "অ্যাপল ক্যালেন্ডারে কীভাবে আপনার Canvas ক্যালেন্ডার যুক্ত করবেন",
+      "description": "অ্যাপল ক্যালেন্ডারে Canvas অ্যাসাইনমেন্টের শেষ তারিখ দেখান। আইফোনে Canvas অ্যাপ থেকে সদস্যতা নিন বা Mac-এ Canvas ক্যালেন্ডার লিঙ্কটি ব্যবহার করুন।",
+      "intro": "আপনি ইতিমধ্যে চেক করা ক্যালেন্ডারে Canvas কোর্সের তারিখগুলি আনুন৷ আপনি আইফোনে Canvas অ্যাপ থেকে শুরু করতে পারেন বা ব্রাউজারে Canvas থেকে একটি ব্যক্তিগত ক্যালেন্ডার লিঙ্ক কপি করতে পারেন।",
+      "answer": "আইফোনে, Canvas অ্যাপ মেনু খুলুন, সেটিংস নির্বাচন করুন এবং ক্যালেন্ডার ফিডে সাবস্ক্রাইব করুন আলতো চাপুন। অ্যাপল ক্যালেন্ডার প্রম্পট অনুসরণ করুন। ম্যাকে, আপনার Canvas ক্যালেন্ডার লিঙ্কটি অনুলিপি করুন, তারপরে ক্যালেন্ডারে ফাইল এবং নতুন ক্যালেন্ডার সদস্যতা নির্বাচন করুন।",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone এ Canvas অ্যাপ থেকে সদস্যতা নিন",
+          "paragraphs": [
+            "Canvas অ্যাকাউন্ট ব্যবহার করুন যেখানে আপনি আপনার কোর্সগুলি দেখতে পান।"
+          ],
+          "steps": [
+            "Canvas অ্যাপ খুলুন। ড্যাশবোর্ড থেকে, মেনু খুলুন এবং সেটিংস আলতো চাপুন।",
+            "ক্যালেন্ডার ফিডে সাবস্ক্রাইব করুন আলতো চাপুন। ক্যালেন্ডার যোগ করতে অ্যাপল ক্যালেন্ডারে প্রম্পট অনুসরণ করুন।",
+            "অ্যাপল ক্যালেন্ডারে ক্যালেন্ডার তালিকা খুলুন এবং আপনার Canvas ক্যালেন্ডার দৃশ্যমান কিনা তা পরীক্ষা করুন।"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "ম্যাকে Canvas ক্যালেন্ডার লিঙ্কটি ব্যবহার করুন",
+          "paragraphs": [
+            "ওয়েবে Canvasে, ক্যালেন্ডার খুলুন এবং ক্যালেন্ডার ফিড বেছে নিন। iCal URL অনুলিপি করুন এবং এটি ব্যক্তিগত রাখুন।",
+            "ম্যাকের ক্যালেন্ডারে, ফাইল নির্বাচন করুন, তারপরে নতুন ক্যালেন্ডার সদস্যতা। ইউআরএল পেস্ট করুন এবং সাবস্ক্রাইব করুন। আপনি যদি একই Apple অ্যাকাউন্ট ব্যবহার করে ডিভাইসগুলিতে ক্যালেন্ডার দেখতে চান তবে অবস্থান হিসাবে iCloud বেছে নিন।",
+            "আপনি আইফোনে লিঙ্কটি ব্যবহার করতে পারেন। অ্যাপল ক্যালেন্ডারে, ক্যালেন্ডার খুলুন, তারপর ক্যালেন্ডার যুক্ত করুন এবং সদস্যতা ক্যালেন্ডার যুক্ত করুন নির্বাচন করুন। URL টি পেস্ট করুন এবং প্রম্পটগুলি অনুসরণ করুন।"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "একটি অনুপস্থিত সময়সীমা পরীক্ষা করুন",
+          "paragraphs": [
+            "সাবস্ক্রাইব করা ক্যালেন্ডারটি দৃশ্যমান এবং নির্ধারিত তারিখটি Canvasে উপস্থিত রয়েছে কিনা তা পরীক্ষা করুন৷ Canvas তার করণীয় তালিকা থেকে আইটেমগুলিকে ফিডের বাইরে রাখে। আজ গুরুত্বপূর্ণ একটি সময়সীমার জন্য, সময় নিশ্চিত করতে Canvasে অ্যাসাইনমেন্টটি খুলুন।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "আমি কি অ্যাপল ক্যালেন্ডার থেকে একটি Canvasের নির্ধারিত তারিখ পরিবর্তন করতে পারি?",
+          "answer": "সাবস্ক্রিপশন শুধুমাত্র পঠনযোগ্য. অফিসিয়াল সময়সীমা পরীক্ষা করতে এবং আপনার অ্যাসাইনমেন্ট জমা দিতে Canvas ব্যবহার করুন।"
+        }
+      ]
+    },
+    "ur": {
+      "title": "اپنے Canvas کیلنڈر کو ایپل کیلنڈر میں کیسے شامل کریں۔",
+      "description": "ایپل کیلنڈر میں Canvas اسائنمنٹ کی مقررہ تاریخیں دکھائیں۔ آئی فون پر Canvas ایپ سے سبسکرائب کریں، یا میک پر Canvas کیلنڈر کا لنک استعمال کریں۔",
+      "intro": "Canvas کورس کی تاریخیں اس کیلنڈر میں لائیں جسے آپ پہلے ہی چیک کر رہے ہیں۔ آپ آئی فون پر Canvas ایپ سے شروع کر سکتے ہیں یا براؤزر میں Canvas سے نجی کیلنڈر کا لنک کاپی کر سکتے ہیں۔",
+      "answer": "آئی فون پر، Canvas ایپ مینو کھولیں، سیٹنگز کا انتخاب کریں، اور کیلنڈر فیڈ کو سبسکرائب کریں پر ٹیپ کریں۔ ایپل کیلنڈر کے اشارے پر عمل کریں۔ میک پر، اپنے Canvas کیلنڈر کا لنک کاپی کریں، پھر کیلنڈر میں فائل اور نئے کیلنڈر سبسکرپشن کا انتخاب کریں۔",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "آئی فون پر Canvas ایپ سے سبسکرائب کریں۔",
+          "paragraphs": [
+            "Canvas اکاؤنٹ استعمال کریں جہاں آپ اپنے کورسز دیکھتے ہیں۔"
+          ],
+          "steps": [
+            "Canvas ایپ کھولیں۔ ڈیش بورڈ سے، مینو کھولیں اور ترتیبات پر ٹیپ کریں۔",
+            "کیلنڈر فیڈ کو سبسکرائب کریں پر ٹیپ کریں۔ کیلنڈر شامل کرنے کے لیے ایپل کیلنڈر میں اشارے پر عمل کریں۔",
+            "ایپل کیلنڈر میں کیلنڈرز کی فہرست کھولیں اور چیک کریں کہ آپ کا Canvas کیلنڈر دکھائی دے رہا ہے۔"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "میک پر Canvas کیلنڈر کا لنک استعمال کریں۔",
+          "paragraphs": [
+            "ویب پر Canvas میں، کیلنڈر کھولیں اور کیلنڈر فیڈ کا انتخاب کریں۔ iCal URL کاپی کریں اور اسے نجی رکھیں۔",
+            "میک پر کیلنڈر میں، فائل، پھر نئے کیلنڈر سبسکرپشن کا انتخاب کریں۔ یو آر ایل پیسٹ کریں اور سبسکرائب کریں۔ اگر آپ ایک ہی ایپل اکاؤنٹ کا استعمال کرتے ہوئے آلات پر کیلنڈر دیکھنا چاہتے ہیں تو iCloud کو مقام کے طور پر منتخب کریں۔",
+            "آپ آئی فون پر بھی لنک استعمال کر سکتے ہیں۔ ایپل کیلنڈر میں، کیلنڈر کھولیں، پھر کیلنڈر شامل کریں اور سبسکرپشن کیلنڈر شامل کریں کو منتخب کریں۔ URL چسپاں کریں اور اشارے پر عمل کریں۔"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "گمشدہ آخری تاریخ چیک کریں۔",
+          "paragraphs": [
+            "چیک کریں کہ سبسکرائب شدہ کیلنڈر نظر آ رہا ہے اور Canvas میں مقررہ تاریخ ظاہر ہو رہی ہے۔ Canvas اپنی ٹو ڈو لسٹ سے آئٹمز کو فیڈ سے باہر چھوڑ دیتا ہے۔ ایک آخری تاریخ کے لیے جو آج اہم ہے، وقت کی تصدیق کے لیے Canvas میں اسائنمنٹ کھولیں۔"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "کیا میں ایپل کیلنڈر سے Canvas کی مقررہ تاریخ کو تبدیل کر سکتا ہوں؟",
+          "answer": "سبسکرپشن صرف پڑھنے کے لیے ہے۔ آفیشل ڈیڈ لائن چیک کرنے اور اپنی اسائنمنٹ جمع کرانے کے لیے Canvas کا استعمال کریں۔"
+        }
+      ]
+    },
+    "ta": {
+      "title": "ஆப்பிள் காலெண்டரில் உங்கள் Canvas காலெண்டரை எவ்வாறு சேர்ப்பது",
+      "description": "Canvas ஒதுக்கீட்டு நிலுவைத் தேதிகளை Apple கேலெண்டரில் காட்டு. iPhone இல் Canvas பயன்பாட்டிலிருந்து குழுசேரவும் அல்லது Mac இல் Canvas calendar இணைப்பைப் பயன்படுத்தவும்.",
+      "intro": "நீங்கள் ஏற்கனவே சரிபார்த்த காலெண்டரில் Canvas பாடத் தேதிகளைக் கொண்டு வாருங்கள். ஐபோனில் உள்ள Canvas பயன்பாட்டிலிருந்து தொடங்கலாம் அல்லது உலாவியில் Canvas-லிருந்து தனிப்பட்ட கேலெண்டர் இணைப்பை நகலெடுக்கலாம்.",
+      "answer": "iPhone இல், Canvas ஆப்ஸ் மெனுவைத் திறந்து, அமைப்புகளைத் தேர்வுசெய்து, Calendar ஊட்டத்தில் குழுசேர் என்பதைத் தட்டவும். ஆப்பிள் காலெண்டர் அறிவுறுத்தல்களைப் பின்பற்றவும். Mac இல், உங்கள் Canvas காலெண்டர் இணைப்பை நகலெடுத்து, Calendar இல் கோப்பு மற்றும் புதிய காலெண்டர் சந்தாவைத் தேர்ந்தெடுக்கவும்.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone இல் Canvas பயன்பாட்டிலிருந்து குழுசேரவும்",
+          "paragraphs": [
+            "உங்கள் படிப்புகளைப் பார்க்கும் Canvas கணக்கைப் பயன்படுத்தவும்."
+          ],
+          "steps": [
+            "Canvas பயன்பாட்டைத் திறக்கவும். டாஷ்போர்டில் இருந்து, மெனுவைத் திறந்து, அமைப்புகளைத் தட்டவும்.",
+            "கேலெண்டர் ஊட்டத்திற்கு குழுசேர் என்பதைத் தட்டவும். காலெண்டரைச் சேர்க்க ஆப்பிள் காலெண்டரில் உள்ள வழிமுறைகளைப் பின்பற்றவும்.",
+            "ஆப்பிள் கேலெண்டரில் கேலெண்டர்கள் பட்டியலைத் திறந்து, உங்கள் Canvas காலெண்டர் தெரிகிறதா என்று சரிபார்க்கவும்."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac இல் Canvas calendar இணைப்பைப் பயன்படுத்தவும்",
+          "paragraphs": [
+            "இணையத்தில் Canvas-ல், காலெண்டரைத் திறந்து, கேலெண்டர் ஊட்டத்தைத் தேர்ந்தெடுக்கவும். iCal URL ஐ நகலெடுத்து தனிப்பட்டதாக வைத்திருங்கள்.",
+            "மேக்கில் கேலெண்டரில், கோப்பைத் தேர்வுசெய்து, பின்னர் புதிய காலெண்டர் சந்தாவைத் தேர்ந்தெடுக்கவும். URL ஐ ஒட்டவும் மற்றும் குழுசேரவும். அதே ஆப்பிள் கணக்கைப் பயன்படுத்தும் சாதனங்களில் காலெண்டரைப் பார்க்க விரும்பினால், iCloud ஐ இருப்பிடமாகத் தேர்வுசெய்யவும்.",
+            "ஐபோனிலும் இணைப்பைப் பயன்படுத்தலாம். ஆப்பிள் காலெண்டரில், காலெண்டர்களைத் திறந்து, காலெண்டரைச் சேர் மற்றும் சந்தா காலெண்டரைச் சேர் என்பதைத் தேர்ந்தெடுக்கவும். URL ஐ ஒட்டவும் மற்றும் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "விடுபட்ட காலக்கெடுவைச் சரிபார்க்கவும்",
+          "paragraphs": [
+            "குழுசேர்ந்த காலெண்டர் தெரியும் என்பதையும், நிலுவைத் தேதி Canvas-ல் உள்ளதா என்பதையும் சரிபார்க்கவும். Canvas அதன் செய்ய வேண்டிய பட்டியலிலிருந்து பொருட்களை ஊட்டத்திற்கு வெளியே விட்டுவிடுகிறது. இன்று முக்கியமான காலக்கெடுவிற்கு, நேரத்தை உறுதிசெய்ய, Canvas-ல் அசைன்மென்ட்டைத் திறக்கவும்."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ஆப்பிள் காலெண்டரில் இருந்து Canvas காலக்கெடுவை மாற்ற முடியுமா?",
+          "answer": "சந்தா படிக்க மட்டுமே. அதிகாரப்பூர்வ காலக்கெடுவைச் சரிபார்த்து உங்கள் வேலையைச் சமர்ப்பிக்க Canvas-ஐப் பயன்படுத்தவும்."
+        }
+      ]
+    },
+    "te": {
+      "title": "మీ Canvas క్యాలెండర్‌ను Apple క్యాలెండర్‌కి ఎలా జోడించాలి",
+      "description": "Apple క్యాలెండర్‌లో Canvas అసైన్‌మెంట్ గడువు తేదీలను చూపండి. iPhoneలో Canvas యాప్ నుండి సబ్‌స్క్రైబ్ చేసుకోండి లేదా Macలో Canvas క్యాలెండర్ లింక్‌ని ఉపయోగించండి.",
+      "intro": "మీరు ఇప్పటికే తనిఖీ చేసిన క్యాలెండర్‌లోకి Canvas కోర్సు తేదీలను తీసుకురండి. మీరు iPhoneలోని Canvas యాప్ నుండి ప్రారంభించవచ్చు లేదా బ్రౌజర్‌లో Canvas నుండి ప్రైవేట్ క్యాలెండర్ లింక్‌ని కాపీ చేయవచ్చు.",
+      "answer": "iPhoneలో, Canvas యాప్ మెనుని తెరిచి, సెట్టింగ్‌లను ఎంచుకుని, క్యాలెండర్ ఫీడ్‌కు సబ్‌స్క్రైబ్ చేయి నొక్కండి. Apple క్యాలెండర్ ప్రాంప్ట్‌లను అనుసరించండి. Macలో, మీ Canvas క్యాలెండర్ లింక్‌ని కాపీ చేసి, క్యాలెండర్‌లో ఫైల్ మరియు కొత్త క్యాలెండర్ సబ్‌స్క్రిప్షన్‌ని ఎంచుకోండి.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhoneలో Canvas యాప్ నుండి సభ్యత్వం పొందండి",
+          "paragraphs": [
+            "మీరు మీ కోర్సులను చూసే Canvas ఖాతాను ఉపయోగించండి."
+          ],
+          "steps": [
+            "Canvas యాప్‌ని తెరవండి. డాష్‌బోర్డ్ నుండి, మెనుని తెరిచి, సెట్టింగ్‌లను నొక్కండి.",
+            "క్యాలెండర్ ఫీడ్‌కు సబ్‌స్క్రైబ్ చేయి నొక్కండి. క్యాలెండర్‌ను జోడించడానికి Apple క్యాలెండర్‌లోని ప్రాంప్ట్‌లను అనుసరించండి.",
+            "Apple క్యాలెండర్‌లో క్యాలెండర్‌ల జాబితాను తెరిచి, మీ Canvas క్యాలెండర్ కనిపిస్తుందో లేదో తనిఖీ చేయండి."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Macలో Canvas క్యాలెండర్ లింక్‌ని ఉపయోగించండి",
+          "paragraphs": [
+            "వెబ్‌లోని Canvas‌లో, క్యాలెండర్‌ని తెరిచి, క్యాలెండర్ ఫీడ్‌ని ఎంచుకోండి. iCal URLని కాపీ చేసి, దానిని ప్రైవేట్‌గా ఉంచండి.",
+            "Macలోని క్యాలెండర్‌లో, ఫైల్, ఆపై కొత్త క్యాలెండర్ సభ్యత్వాన్ని ఎంచుకోండి. URLని అతికించి, సభ్యత్వాన్ని పొందండి. మీరు అదే Apple ఖాతాను ఉపయోగించి పరికరాలలో క్యాలెండర్‌ను చూడాలనుకుంటే iCloudని లొకేషన్‌గా ఎంచుకోండి.",
+            "మీరు ఐఫోన్‌లో లింక్‌ను కూడా ఉపయోగించవచ్చు. ఆపిల్ క్యాలెండర్‌లో, క్యాలెండర్‌లను తెరిచి, ఆపై క్యాలెండర్‌ను జోడించు మరియు సబ్‌స్క్రిప్షన్ క్యాలెండర్‌ను జోడించు ఎంచుకోండి. URLని అతికించి, ప్రాంప్ట్‌లను అనుసరించండి."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "తప్పిపోయిన గడువును తనిఖీ చేయండి",
+          "paragraphs": [
+            "సభ్యత్వం పొందిన క్యాలెండర్ కనిపిస్తుందో లేదో మరియు గడువు తేదీ Canvas‌లో కనిపిస్తోందో లేదో తనిఖీ చేయండి. Canvas దాని చేయవలసిన పనుల జాబితా నుండి అంశాలను ఫీడ్ నుండి వదిలివేస్తుంది. ఈరోజు ముఖ్యమైన గడువు కోసం, సమయాన్ని నిర్ధారించడానికి Canvas‌లో అసైన్‌మెంట్‌ని తెరవండి."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "నేను Apple క్యాలెండర్ నుండి Canvas గడువు తేదీని మార్చవచ్చా?",
+          "answer": "సభ్యత్వం చదవడానికి మాత్రమే. అధికారిక గడువును తనిఖీ చేయడానికి మరియు మీ అసైన్‌మెంట్‌ను సమర్పించడానికి Canvas‌ని ఉపయోగించండి."
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何將 Canvas 行事曆新增至 Apple 行事曆",
+      "description": "在 Apple 行事曆中顯示 Canvas 作業的截止日期。從 iPhone 上的 Canvas 應用程式訂閱，或使用 Mac 上的 Canvas 行事曆連結。",
+      "intro": "將 Canvas 課程日期新增至您已查看的行事曆中。您可以從 iPhone 上的 Canvas 應用程式啟動，或從瀏覽器中的 Canvas 複製私人行事曆連結。",
+      "answer": "在 iPhone 上，打開 Canvas 應用程式選單，選擇“設定”，然後點擊“訂閱行事曆來源”。請按照 Apple 行事曆的提示進行操作。在 Mac 上，複製 Canvas 行事曆連結，然後在行事曆中選擇“檔案”和“新增行事曆訂閱”。",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "從 iPhone 上的 Canvas 應用程式訂閱",
+          "paragraphs": [
+            "使用 Canvas 帳戶查看您的課程。"
+          ],
+          "steps": [
+            "打開Canvas應用程式。從儀表板中，打開選單並點擊設定。",
+            "點擊訂閱行事曆來源。請依照 Apple 行事曆中的指示新增行事曆。",
+            "打開 Apple 行事曆中的行事曆列表，然後檢查您的 Canvas 行事曆是否可見。"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "在 Mac 上使用 Canvas 行事曆連結",
+          "paragraphs": [
+            "在網頁版 Canvas 中，開啟行事曆並選擇行事曆來源。複製 iCal URL 並將其保密。",
+            "在 Mac 上的“行事曆”中，選取“檔案”，然後選取“新增行事曆訂閱”。貼上 URL 並訂閱。如果您想在使用相同 Apple 帳戶的裝置上查看行事曆，請選擇 iCloud 作為位置。",
+            "您也可以在 iPhone 上使用該連結。在 Apple 行事曆中，開啟“行事曆”，然後選取“新增行事曆”和“新增訂閱行事曆”。貼上 URL 並按照提示進行操作。"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "檢查缺少的截止日期",
+          "paragraphs": [
+            "檢查訂閱的行事曆是否可見，並且截止日期是否顯示在 Canvas 中。 Canvas 將其待辦事項清單中的項目從提要中刪除。對於今天重要的截止日期，請在 Canvas 中開啟作業以確認時間。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "我可以從 Apple 行事曆更改 Canvas 截止日期嗎？",
+          "answer": "訂閱是唯讀的。使用 Canvas 查看官方截止日期並提交作業。"
+        }
+      ]
+    },
+    "he": {
+      "title": "איך להוסיף את יומן Canvas ליומן של Apple",
+      "description": "הצג את תאריכי הגבלה של מטלות Canvas ב-Apple Calendar. הירשם מאפליקציית Canvas באייפון, או השתמש בקישור לוח השנה של Canvas ב-Mac.",
+      "intro": "הכניסו את תאריכי קורס Canvas ללוח השנה שכבר בדקתם. אתה יכול להתחיל מאפליקציית Canvas באייפון או להעתיק קישור יומן פרטי מ-Canvas בדפדפן.",
+      "answer": "באייפון, פתח את תפריט אפליקציית Canvas, בחר הגדרות והקש על הירשם לעדכון היומן. עקוב אחר ההנחיות של Apple Calendar. ב-Mac, העתק את הקישור ללוח השנה שלך ב-Canvas, ולאחר מכן בחר קובץ ומנוי חדש ליומן ביומן.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "הירשם מאפליקציית Canvas באייפון",
+          "paragraphs": [
+            "השתמש בחשבון Canvas שבו אתה רואה את הקורסים שלך."
+          ],
+          "steps": [
+            "פתח את אפליקציית Canvas. מלוח המחוונים, פתח את התפריט והקש על הגדרות.",
+            "הקש על הירשם לעדכון היומן. עקוב אחר ההנחיות ב-Apple Calendar כדי להוסיף את היומן.",
+            "פתח את רשימת היומנים ב-Apple Calendar ובדוק שיומן ה-Canvas שלך גלוי."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "השתמש בקישור לוח השנה של Canvas ב-Mac",
+          "paragraphs": [
+            "ב-Canvas באינטרנט, פתח את לוח השנה ובחר עדכון יומן. העתק את כתובת האתר של iCal ושמור אותה פרטית.",
+            "בלוח שנה ב-Mac, בחר קובץ ולאחר מכן מנוי חדש ליומן. הדבק את כתובת האתר והירשם. בחר iCloud כמיקום אם ברצונך להציג את היומן במכשירים המשתמשים באותו חשבון Apple.",
+            "אתה יכול גם להשתמש בקישור באייפון. ב-Apple Calendar, פתח את לוחות השנה ולאחר מכן בחר הוסף יומן והוספת יומן מנוי. הדבק את כתובת האתר ופעל לפי ההנחיות."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "בדוק תאריך יעד חסר",
+          "paragraphs": [
+            "בדוק שהלוח שנה הרשום גלוי ושתאריך היעד מופיע ב-Canvas. Canvas משאיר פריטים מרשימת המשימות שלו מחוץ לעדכון. לקבלת מועד אחרון שחשוב היום, פתח את המשימה ב-Canvas כדי לאשר את השעה."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "האם אוכל לשנות תאריך יעד של Canvas מלוח השנה של Apple?",
+          "answer": "המנוי הוא לקריאה בלבד. השתמש ב-Canvas כדי לבדוק את המועד האחרון הרשמי ולהגיש את המטלה שלך."
+        }
+      ]
+    },
+    "fil": {
+      "title": "Paano idagdag ang iyong Canvas calendar sa Apple Calendar",
+      "description": "Ipakita ang mga takdang petsa ng pagtatalaga ng Canvas sa Apple Calendar. Mag-subscribe mula sa Canvas app sa iPhone, o gamitin ang link ng Canvas calendar sa isang Mac.",
+      "intro": "Dalhin ang mga petsa ng kurso sa Canvas sa kalendaryong nasuri mo na. Maaari kang magsimula sa Canvas app sa iPhone o kumopya ng pribadong link sa kalendaryo mula sa Canvas sa isang browser.",
+      "answer": "Sa iPhone, buksan ang menu ng Canvas app, piliin ang Mga Setting, at i-tap ang Mag-subscribe sa Feed ng Kalendaryo. Sundin ang mga prompt ng Apple Calendar. Sa Mac, kopyahin ang link ng iyong Canvas calendar, pagkatapos ay piliin ang File at New Calendar Subscription sa Calendar.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Mag-subscribe mula sa Canvas app sa iPhone",
+          "paragraphs": [
+            "Gamitin ang Canvas account kung saan mo makikita ang iyong mga kurso."
+          ],
+          "steps": [
+            "Buksan ang Canvas app. Mula sa Dashboard, buksan ang menu at i-tap ang Mga Setting.",
+            "I-tap ang Mag-subscribe sa Feed ng Kalendaryo. Sundin ang mga senyas sa Apple Calendar upang idagdag ang kalendaryo.",
+            "Buksan ang listahan ng Mga Kalendaryo sa Apple Calendar at tingnan kung nakikita ang iyong kalendaryo sa Canvas."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Gamitin ang link ng Canvas calendar sa Mac",
+          "paragraphs": [
+            "Sa Canvas sa web, buksan ang Calendar at piliin ang Calendar Feed. Kopyahin ang iCal URL at panatilihin itong pribado.",
+            "Sa Calendar sa isang Mac, piliin ang File, pagkatapos ay New Calendar Subscription. I-paste ang URL at mag-subscribe. Piliin ang iCloud bilang lokasyon kung gusto mong tingnan ang kalendaryo sa mga device gamit ang parehong Apple Account.",
+            "Maaari mo ring gamitin ang link sa iPhone. Sa Apple Calendar, buksan ang Calendars, pagkatapos ay piliin ang Add Calendar at Add Subscription Calendar. I-paste ang URL at sundin ang mga senyas."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Suriin ang isang nawawalang deadline",
+          "paragraphs": [
+            "Tingnan kung ang naka-subscribe na kalendaryo ay nakikita at ang takdang petsa ay lalabas sa Canvas. Ang Canvas ay nag-iiwan ng mga item mula sa listahan ng Gagawin nito sa labas ng feed. Para sa isang deadline na mahalaga ngayon, buksan ang assignment sa Canvas para kumpirmahin ang oras."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Maaari ko bang baguhin ang takdang petsa ng Canvas mula sa Apple Calendar?",
+          "answer": "Read-only ang subscription. Gamitin ang Canvas para tingnan ang opisyal na deadline at isumite ang iyong assignment."
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak přidat svůj kalendář Canvas do kalendáře Apple",
+      "description": "Zobrazit termíny dokončení úkolu Canvas v kalendáři Apple. Přihlaste se k odběru z aplikace Canvas na iPhonu nebo použijte odkaz na kalendář Canvas na Macu.",
+      "intro": "Termíny kurzů Canvas si zapište do kalendáře, který již kontrolujete. Můžete začít z aplikace Canvas na iPhonu nebo zkopírovat odkaz na soukromý kalendář z Canvas v prohlížeči.",
+      "answer": "Na iPhonu otevřete nabídku aplikace Canvas, zvolte Nastavení a klepněte na Přihlásit se k odběru kalendáře. Postupujte podle pokynů kalendáře Apple. Na Macu zkopírujte odkaz na svůj kalendář Canvas a poté v Kalendáři vyberte Soubor a Nové předplatné kalendáře.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Přihlaste se k odběru z aplikace Canvas na iPhone",
+          "paragraphs": [
+            "Použijte účet Canvas, kde vidíte své kurzy."
+          ],
+          "steps": [
+            "Otevřete aplikaci Canvas. Na hlavním panelu otevřete nabídku a klepněte na Nastavení.",
+            "Klepněte na Přihlásit se k odběru kalendáře. Přidejte kalendář podle pokynů v kalendáři Apple.",
+            "Otevřete seznam Kalendáře v Apple Calendar a zkontrolujte, zda je váš kalendář Canvas viditelný."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Použijte odkaz Canvas kalendář na Macu",
+          "paragraphs": [
+            "V Canvas na webu otevřete Kalendář a vyberte Kalendář. Zkopírujte adresu URL iCal a ponechte ji soukromou.",
+            "V Kalendáři na Macu vyberte Soubor a poté Nové předplatné kalendáře. Vložte adresu URL a přihlaste se. Pokud chcete kalendář zobrazit na zařízeních se stejným účtem Apple, vyberte jako umístění iCloud.",
+            "Odkaz můžete použít také na iPhone. V kalendáři Apple otevřete Kalendáře a vyberte Přidat kalendář a Přidat kalendář předplatného. Vložte adresu URL a postupujte podle pokynů."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Zkontrolujte chybějící termín",
+          "paragraphs": [
+            "Zkontrolujte, zda je odebíraný kalendář viditelný a zda se termín odevzdání zobrazuje v Canvas. Kanál kalendáře nezahrnuje položky ze seznamu úkolů v Canvas. Pokud máte termín dnes, otevřete úkol přímo v Canvas a ověřte čas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Mohu změnit datum splatnosti Canvas z Apple Calendar?",
+          "answer": "Předplatné je pouze pro čtení. Pomocí Canvas zkontrolujte oficiální termín a odešlete svůj úkol."
+        }
+      ]
+    },
+    "sv": {
+      "title": "Så här lägger du till din Canvas-kalender till Apple Calendar",
+      "description": "Visa förfallodatum för Canvas-uppdrag i Apple Calendar. Prenumerera från Canvas-appen på iPhone, eller använd Canvas-kalenderlänken på en Mac.",
+      "intro": "Ta med Canvas kursdatum i kalendern du redan kollar. Du kan börja från Canvas-appen på iPhone eller kopiera en privat kalenderlänk från Canvas i en webbläsare.",
+      "answer": "På iPhone, öppna Canvas app-menyn, välj Inställningar och tryck på Prenumerera på kalenderflöde. Följ anvisningarna från Apple Calendar. På Mac kopierar du din Canvas-kalenderlänk och väljer sedan Arkiv och ny kalenderprenumeration i Kalender.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Prenumerera från Canvas-appen på iPhone",
+          "paragraphs": [
+            "Använd Canvas-kontot där du ser dina kurser."
+          ],
+          "steps": [
+            "Öppna Canvas-appen. Från instrumentpanelen, öppna menyn och tryck på Inställningar.",
+            "Tryck på Prenumerera på kalenderflöde. Följ anvisningarna i Apple Calendar för att lägga till kalendern.",
+            "Öppna listan Kalendrar i Apple Calendar och kontrollera att din Canvas-kalender är synlig."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Använd Canvas-kalenderlänken på Mac",
+          "paragraphs": [
+            "I Canvas på webben öppnar du Kalender och väljer Kalenderflöde. Kopiera iCal-URL:n och håll den privat.",
+            "I Kalender på en Mac väljer du Arkiv och sedan Ny kalenderprenumeration. Klistra in URL:en och prenumerera. Välj iCloud som plats om du vill se kalendern på enheter som använder samma Apple-konto.",
+            "Du kan också använda länken på iPhone. I Apple Calendar öppnar du kalendrar och väljer sedan Lägg till kalender och Lägg till prenumerationskalender. Klistra in URL:en och följ anvisningarna."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Kontrollera en saknad deadline",
+          "paragraphs": [
+            "Kontrollera att den prenumererade kalendern är synlig och att förfallodatumet visas i Canvas. Canvas lämnar objekt från sin att göra-lista utanför flödet. För en deadline som är viktig idag, öppna uppdraget i Canvas för att bekräfta tiden."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kan jag ändra ett Canvas-förfallodatum från Apple Calendar?",
+          "answer": "Abonnemanget är skrivskyddat. Använd Canvas för att kontrollera den officiella deadline och skicka in din uppgift."
+        }
+      ]
+    },
+    "ca": {
+      "title": "Com afegir el vostre calendari Canvas a Apple Calendar",
+      "description": "Mostra les dates de venciment de l'assignació de Canvas a Apple Calendar. Subscriviu-vos a l'aplicació Canvas a l'iPhone o utilitzeu l'enllaç del calendari Canvas en un Mac.",
+      "intro": "Introduïu les dates dels cursos de Canvas al calendari que ja comproveu. Podeu començar des de l'aplicació Canvas a l'iPhone o copiar un enllaç de calendari privat des de Canvas en un navegador.",
+      "answer": "A l'iPhone, obriu el menú de l'aplicació Canvas, trieu Configuració i toqueu Subscriu-te al feed del calendari. Seguiu les indicacions del calendari d'Apple. Al Mac, copieu l'enllaç del vostre calendari de Canvas i, a continuació, trieu Fitxer i Subscripció al calendari nova al Calendari.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Subscriu-te des de l'aplicació Canvas a l'iPhone",
+          "paragraphs": [
+            "Utilitzeu el compte de Canvas on veieu els vostres cursos."
+          ],
+          "steps": [
+            "Obriu l'aplicació Canvas. Des del tauler, obriu el menú i toqueu Configuració.",
+            "Toca Subscriu-te al canal de calendari. Seguiu les instruccions del calendari d'Apple per afegir el calendari.",
+            "Obriu la llista de calendaris a Apple Calendar i comproveu que el vostre calendari de Canvas sigui visible."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Utilitzeu l'enllaç del calendari Canvas al Mac",
+          "paragraphs": [
+            "A Canvas al web, obriu Calendari i seleccioneu Feed de calendari. Copieu l'URL iCal i mantingueu-lo privat.",
+            "A Calendar en un Mac, trieu Fitxer i, a continuació, Subscripció nova al calendari. Enganxeu l'URL i subscriviu-vos. Trieu iCloud com a ubicació si voleu veure el calendari en dispositius que utilitzen el mateix compte d'Apple.",
+            "També podeu utilitzar l'enllaç a l'iPhone. A Apple Calendar, obriu Calendaris i, a continuació, trieu Afegeix un calendari i Afegeix un calendari de subscripció. Enganxeu l'URL i seguiu les instruccions."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Comproveu una data límit que falta",
+          "paragraphs": [
+            "Comproveu que el calendari subscrit sigui visible i que la data de venciment aparegui a Canvas. Canvas deixa els elements de la seva llista de tasques pendents fora del feed. Per a una data límit que importa avui, obriu la tasca a Canvas per confirmar l'hora."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Puc canviar una data de venciment de Canvas d'Apple Calendar?",
+          "answer": "La subscripció és només de lectura. Utilitzeu Canvas per comprovar la data límit oficial i enviar la vostra tasca."
+        }
+      ]
+    },
+    "da": {
+      "title": "Sådan tilføjer du din Canvas-kalender til Apple-kalender",
+      "description": "Vis forfaldsdatoer for Canvas-opgaver i Apple Calendar. Abonner fra Canvas-appen på iPhone, eller brug Canvas-kalenderlinket på en Mac.",
+      "intro": "Bring Canvas kursusdatoer ind i den kalender, du allerede tjekker. Du kan starte fra Canvas-appen på iPhone eller kopiere et privat kalenderlink fra Canvas i en browser.",
+      "answer": "På iPhone skal du åbne Canvas-appmenuen, vælge Indstillinger og trykke på Abonner på kalenderfeed. Følg anvisningerne fra Apple-kalenderen. På Mac skal du kopiere dit Canvas-kalenderlink, og derefter vælge Filer og nyt kalenderabonnement i Kalender.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Abonner fra Canvas-appen på iPhone",
+          "paragraphs": [
+            "Brug Canvas-kontoen, hvor du ser dine kurser."
+          ],
+          "steps": [
+            "Åbn Canvas-appen. Åbn menuen fra Dashboard, og tryk på Indstillinger.",
+            "Tryk på Abonner på kalenderfeed. Følg anvisningerne i Apple Calendar for at tilføje kalenderen.",
+            "Åbn kalenderlisten i Apple Calendar, og kontroller, at din Canvas-kalender er synlig."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Brug Canvas-kalenderlinket på Mac",
+          "paragraphs": [
+            "I Canvas på nettet skal du åbne Kalender og vælge Kalenderfeed. Kopier iCal-URL'en, og hold den privat.",
+            "I Kalender på en Mac skal du vælge Filer og derefter Nyt kalenderabonnement. Indsæt URL'en og abonner. Vælg iCloud som placering, hvis du vil se kalenderen på enheder, der bruger den samme Apple-konto.",
+            "Du kan også bruge linket på iPhone. Åbn Kalendere i Apple Calendar, og vælg derefter Tilføj kalender og Tilføj abonnementskalender. Indsæt URL'en og følg vejledningen."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Tjek en manglende deadline",
+          "paragraphs": [
+            "Tjek, at den tilmeldte kalender er synlig, og at forfaldsdatoen vises i Canvas. Canvas udelader elementer fra sin opgaveliste fra feedet. For en deadline, der betyder noget i dag, skal du åbne opgaven i Canvas for at bekræfte tidspunktet."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kan jeg ændre en Canvas-forfaldsdato fra Apple Calendar?",
+          "answer": "Abonnementet er skrivebeskyttet. Brug Canvas til at tjekke den officielle deadline og aflevere din opgave."
+        }
+      ]
+    },
+    "fi": {
+      "title": "Canvas-kalenterin lisääminen Apple-kalenteriin",
+      "description": "Näytä Canvas-tehtävien eräpäivät Apple-kalenterissa. Tilaa iPhonen Canvas-sovelluksesta tai käytä Canvas-kalenterilinkkiä Macissa.",
+      "intro": "Tuo Canvas-kurssipäivät jo tarkistamaasi kalenteriin. Voit aloittaa iPhonen Canvas-sovelluksesta tai kopioida yksityisen kalenterin linkin Canvasista selaimeen.",
+      "answer": "Avaa iPhonessa Canvas-sovellusvalikko, valitse Asetukset ja napauta Tilaa kalenterisyöte. Noudata Apple-kalenterin ohjeita. Macissa kopioi Canvas-kalenterilinkki ja valitse sitten kalenterista Tiedosto ja uusi kalenteritilaus.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Tilaa iPhonen Canvas-sovelluksesta",
+          "paragraphs": [
+            "Käytä Canvas-tiliä, jolla näet kurssisi."
+          ],
+          "steps": [
+            "Avaa Canvas-sovellus. Avaa hallintapaneelista valikko ja napauta Asetukset.",
+            "Napauta Tilaa kalenterisyöte. Lisää kalenteri Apple-kalenterin ohjeiden mukaan.",
+            "Avaa Kalenterit-luettelo Apple-kalenterissa ja tarkista, että Canvas-kalenteri on näkyvissä."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Käytä Canvas-kalenterilinkkiä Macissa",
+          "paragraphs": [
+            "Avaa Canvasissa verkossa Kalenteri ja valitse Kalenterin syöte. Kopioi iCal-URL-osoite ja pidä se yksityisenä.",
+            "Valitse Macin Kalenterissa Tiedosto ja sitten Uusi kalenteritilaus. Liitä URL ja tilaa. Valitse sijainniksi iCloud, jos haluat tarkastella kalenteria laitteilla, jotka käyttävät samaa Apple-tiliä.",
+            "Voit käyttää linkkiä myös iPhonessa. Avaa Apple-kalenterissa Kalenterit ja valitse sitten Lisää kalenteri ja Lisää tilauskalenteri. Liitä URL-osoite ja seuraa ohjeita."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Tarkista puuttuva määräaika",
+          "paragraphs": [
+            "Tarkista, että tilattu kalenteri on näkyvissä ja että eräpäivä näkyy Canvasissa. Canvas jättää tehtäväluettelonsa kohteet pois syötteestä. Jos määräaika on tärkeä tänään, avaa tehtävä Canvasissa ja vahvista aika."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Voinko muuttaa Canvasin eräpäivää Apple-kalenterista?",
+          "answer": "Tilaus on vain luku -tilassa. Tarkista virallinen määräaika Canvasilla ja lähetä tehtäväsi."
+        }
+      ]
+    },
+    "el": {
+      "title": "Πώς να προσθέσετε το ημερολόγιο Canvas στο Ημερολόγιο της Apple",
+      "description": "Δείτε τις προθεσμίες των εργασιών του Canvas στο Ημερολόγιο της Apple. Κάντε εγγραφή από την εφαρμογή Canvas στο iPhone ή χρησιμοποιήστε τον σύνδεσμο του ημερολογίου Canvas σε Mac.",
+      "intro": "Φέρτε τις ημερομηνίες μαθημάτων Canvas στο ημερολόγιο που έχετε ήδη ελέγξει. Μπορείτε να ξεκινήσετε από την εφαρμογή Canvas στο iPhone ή να αντιγράψετε έναν ιδιωτικό σύνδεσμο ημερολογίου από το Canvas σε ένα πρόγραμμα περιήγησης.",
+      "answer": "Στο iPhone, ανοίξτε το μενού της εφαρμογής Canvas, επιλέξτε Ρυθμίσεις και πατήστε Εγγραφή στη ροή ημερολογίου. Ακολουθήστε τις προτροπές του Ημερολογίου της Apple. Σε Mac, αντιγράψτε τον σύνδεσμο ημερολογίου Canvas και, στη συνέχεια, επιλέξτε Αρχείο και Νέα συνδρομή ημερολογίου στο Ημερολόγιο.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Εγγραφείτε από την εφαρμογή Canvas στο iPhone",
+          "paragraphs": [
+            "Χρησιμοποιήστε τον λογαριασμό Canvas όπου βλέπετε τα μαθήματά σας."
+          ],
+          "steps": [
+            "Ανοίξτε την εφαρμογή Canvas. Από τον Πίνακα ελέγχου, ανοίξτε το μενού και πατήστε Ρυθμίσεις.",
+            "Πατήστε Εγγραφή στη ροή ημερολογίου. Ακολουθήστε τις οδηγίες στο Ημερολόγιο της Apple για να προσθέσετε το ημερολόγιο.",
+            "Ανοίξτε τη λίστα Ημερολόγια στο Ημερολόγιο της Apple και ελέγξτε ότι το ημερολόγιο του Canvas είναι ορατό."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Χρησιμοποιήστε τον σύνδεσμο ημερολογίου Canvas στο Mac",
+          "paragraphs": [
+            "Στον Canvas στον Ιστό, ανοίξτε το Ημερολόγιο και επιλέξτε Ροή ημερολογίου. Αντιγράψτε τη διεύθυνση URL του iCal και διατηρήστε την ιδιωτική.",
+            "Στο Ημερολόγιο σε Mac, επιλέξτε Αρχείο και μετά Νέα Συνδρομή Ημερολογίου. Επικολλήστε τη διεύθυνση URL και εγγραφείτε. Επιλέξτε το iCloud ως τοποθεσία εάν θέλετε να προβάλετε το ημερολόγιο σε συσκευές που χρησιμοποιούν τον ίδιο λογαριασμό Apple.",
+            "Μπορείτε επίσης να χρησιμοποιήσετε τον σύνδεσμο στο iPhone. Στο Ημερολόγιο της Apple, ανοίξτε τα Ημερολόγια και, στη συνέχεια, επιλέξτε Προσθήκη ημερολογίου και Προσθήκη ημερολογίου συνδρομής. Επικολλήστε τη διεύθυνση URL και ακολουθήστε τις οδηγίες."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Ελέγξτε μια προθεσμία που λείπει",
+          "paragraphs": [
+            "Ελέγξτε ότι το εγγεγραμμένο ημερολόγιο είναι ορατό και ότι η ημερομηνία λήξης εμφανίζεται στον Canvas. Το Canvas αφήνει στοιχεία από τη λίστα εκκρεμών εργασιών του εκτός ροής. Για μια προθεσμία που έχει σημασία σήμερα, ανοίξτε την εργασία στον Canvas για να επιβεβαιώσετε την ώρα."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Μπορώ να αλλάξω μια ημερομηνία λήξης του Canvas από το Ημερολόγιο της Apple;",
+          "answer": "Η συνδρομή είναι μόνο για ανάγνωση. Χρησιμοποιήστε το Canvas για να ελέγξετε την επίσημη προθεσμία και να υποβάλετε την εργασία σας."
+        }
+      ]
+    },
+    "hu": {
+      "title": "Canvas naptár hozzáadása az Apple Calendarhoz",
+      "description": "A Canvas-hozzárendelések határidőinek megjelenítése az Apple Calendarban. Iratkozzon fel az iPhone Canvas alkalmazásból, vagy használja a Canvas naptár hivatkozást Mac számítógépen.",
+      "intro": "Vigye be a Canvas tanfolyam dátumait a már ellenőrzött naptárba. Elkezdheti az iPhone Canvas alkalmazásából, vagy másolhat egy privát naptárhivatkozást a Canvas alkalmazásból egy böngészőben.",
+      "answer": "Az iPhone készüléken nyissa meg a Canvas alkalmazás menüjét, válassza a Beállítások lehetőséget, és koppintson a Feliratkozás a naptári hírcsatornára elemre. Kövesse az Apple Calendar utasításait. Mac rendszeren másolja ki a Canvas naptár hivatkozását, majd válassza a Fájl és új naptár előfizetés lehetőséget a Naptárban.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Előfizetés az iPhone Canvas alkalmazásából",
+          "paragraphs": [
+            "Használja a Canvas-fiókot, ahol a kurzusait látja."
+          ],
+          "steps": [
+            "Nyissa meg a Canvas alkalmazást. Az irányítópulton nyissa meg a menüt, és érintse meg a Beállítások elemet.",
+            "Koppintson a Feliratkozás a naptári hírfolyamra elemre. A naptár hozzáadásához kövesse az Apple Calendar utasításait.",
+            "Nyissa meg a Naptárak listáját az Apple Calendar alkalmazásban, és ellenőrizze, hogy látható-e a Canvas naptár."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Használja a Canvas naptár hivatkozást Mac rendszeren",
+          "paragraphs": [
+            "Az internetes Canvasban nyissa meg a Naptár alkalmazást, és válassza a Naptár hírcsatornája lehetőséget. Másolja ki az iCal URL-címét, és tartsa privátban.",
+            "A Mac rendszerű Naptárban válassza a Fájl lehetőséget, majd az Új naptár-előfizetés lehetőséget. Illessze be az URL-t és iratkozzon fel. Válassza ki az iCloudot helyként, ha a naptárt ugyanazt az Apple-fiókot használó eszközökön szeretné megtekinteni.",
+            "A hivatkozást iPhone-on is használhatja. Az Apple Calendar alkalmazásban nyissa meg a Calendars alkalmazást, majd válassza a Naptár hozzáadása és az Előfizetési naptár hozzáadása lehetőséget. Illessze be az URL-t, és kövesse az utasításokat."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Ellenőrizze a hiányzó határidőt",
+          "paragraphs": [
+            "Ellenőrizze, hogy az előfizetett naptár látható-e, és hogy az esedékesség dátuma megjelenik-e a Canvasban. A Canvas kihagyja a teendők listájából a hírcsatornából a tételeket. A ma fontos határidőhöz nyissa meg a feladatot a Canvasban az időpont megerősítéséhez."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Módosíthatom a Canvas esedékességi dátumát az Apple Calendarból?",
+          "answer": "Az előfizetés csak olvasható. A Canvas segítségével ellenőrizze a hivatalos határidőt, és küldje be a feladatot."
+        }
+      ]
+    },
+    "ms": {
+      "title": "Cara menambah kalendar Canvas anda pada Kalendar Apple",
+      "description": "Tunjukkan tarikh akhir tugasan Canvas dalam Kalendar Apple. Langgan apl Canvas pada iPhone atau gunakan pautan kalendar Canvas pada Mac.",
+      "intro": "Bawa tarikh kursus Canvas ke dalam kalendar yang telah anda semak. Anda boleh bermula dari apl Canvas pada iPhone atau salin pautan kalendar peribadi daripada Canvas dalam penyemak imbas.",
+      "answer": "Pada iPhone, buka menu apl Canvas, pilih Tetapan dan ketik Langgan Suapan Kalendar. Ikut gesaan Kalendar Apple. Pada Mac, salin pautan kalendar Canvas anda, kemudian pilih Fail dan Langganan Kalendar Baharu dalam Kalendar.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Langgan dari apl Canvas pada iPhone",
+          "paragraphs": [
+            "Gunakan akaun Canvas tempat anda melihat kursus anda."
+          ],
+          "steps": [
+            "Buka apl Canvas. Daripada Papan Pemuka, buka menu dan ketik Tetapan.",
+            "Ketik Langgan Suapan Kalendar. Ikut gesaan dalam Kalendar Apple untuk menambah kalendar.",
+            "Buka senarai Kalendar dalam Kalendar Apple dan semak sama ada kalendar Canvas anda kelihatan."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Gunakan pautan kalendar Canvas pada Mac",
+          "paragraphs": [
+            "Dalam Canvas di web, buka Kalendar dan pilih Suapan Kalendar. Salin URL iCal dan simpan ia peribadi.",
+            "Dalam Kalendar pada Mac, pilih Fail, kemudian Langganan Kalendar Baharu. Tampal URL dan langgan. Pilih iCloud sebagai lokasi jika anda ingin melihat kalendar pada peranti yang menggunakan Akaun Apple yang sama.",
+            "Anda juga boleh menggunakan pautan pada iPhone. Dalam Kalendar Apple, buka Kalendar, kemudian pilih Tambah Kalendar dan Tambah Kalendar Langganan. Tampal URL dan ikut gesaan."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Semak tarikh akhir yang hilang",
+          "paragraphs": [
+            "Semak sama ada kalendar yang dilanggan kelihatan dan tarikh tamat muncul dalam Canvas. Canvas meninggalkan item daripada senarai Tugasan daripada suapan. Untuk tarikh akhir yang penting hari ini, buka tugasan dalam Canvas untuk mengesahkan masa."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Bolehkah saya menukar tarikh tamat Canvas daripada Kalendar Apple?",
+          "answer": "Langganan adalah baca sahaja. Gunakan Canvas untuk menyemak tarikh akhir rasmi dan menyerahkan tugasan anda."
+        }
+      ]
+    },
+    "nb": {
+      "title": "Slik legger du til Canvas-kalenderen din i Apple-kalenderen",
+      "description": "Vis forfallsdatoer for Canvas-oppgaver i Apple Calendar. Abonner fra Canvas-appen på iPhone, eller bruk Canvas-kalenderlinken på en Mac.",
+      "intro": "Ta med Canvas kursdatoer inn i kalenderen du allerede sjekker. Du kan starte fra Canvas-appen på iPhone eller kopiere en privat kalenderlenke fra Canvas i en nettleser.",
+      "answer": "På iPhone åpner du Canvas-appmenyen, velger Innstillinger og trykker på Abonner på kalenderfeed. Følg instruksjonene fra Apple-kalenderen. På Mac kopierer du Canvas-kalenderkoblingen, og velger deretter Fil og nytt kalenderabonnement i Kalender.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Abonner fra Canvas-appen på iPhone",
+          "paragraphs": [
+            "Bruk Canvas-kontoen der du ser kursene dine."
+          ],
+          "steps": [
+            "Åpne Canvas-appen. Fra dashbordet åpner du menyen og trykker på Innstillinger.",
+            "Trykk på Abonner på kalenderfeed. Følg instruksjonene i Apple Calendar for å legge til kalenderen.",
+            "Åpne kalenderlisten i Apple Calendar og sjekk at Canvas-kalenderen din er synlig."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Bruk Canvas-kalenderkoblingen på Mac",
+          "paragraphs": [
+            "I Canvas på nettet åpner du Kalender og velger Kalenderfeed. Kopier iCal-URL-en og hold den privat.",
+            "I Kalender på en Mac velger du Fil og deretter Nytt kalenderabonnement. Lim inn URL-en og abonner. Velg iCloud som plassering hvis du vil se kalenderen på enheter som bruker samme Apple-konto.",
+            "Du kan også bruke lenken på iPhone. I Apple Calendar åpner du Kalendere, og velger deretter Legg til kalender og Legg til abonnementskalender. Lim inn URL-en og følg instruksjonene."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Sjekk en manglende frist",
+          "paragraphs": [
+            "Sjekk at den abonnerte kalenderen er synlig og at forfallsdatoen vises i Canvas. Canvas forlater elementer fra gjøremålslisten ute av feeden. For en frist som er viktig i dag, åpne oppgaven i Canvas for å bekrefte tidspunktet."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Kan jeg endre en Canvas-forfallsdato fra Apple-kalenderen?",
+          "answer": "Abonnementet er skrivebeskyttet. Bruk Canvas for å sjekke den offisielle fristen og sende inn oppgaven."
+        }
+      ]
+    },
+    "ro": {
+      "title": "Cum să adăugați calendarul dvs. Canvas la Apple Calendar",
+      "description": "Afișați datele limită pentru atribuirea Canvas în Apple Calendar. Abonați-vă de la aplicația Canvas pe iPhone sau utilizați linkul calendar Canvas pe un Mac.",
+      "intro": "Aduceți datele cursurilor Canvas în calendarul pe care îl verificați deja. Puteți începe din aplicația Canvas de pe iPhone sau puteți copia un link de calendar privat din Canvas într-un browser.",
+      "answer": "Pe iPhone, deschideți meniul aplicației Canvas, alegeți Setări și atingeți Abonați-vă la fluxul de calendar. Urmați instrucțiunile Apple Calendar. Pe Mac, copiați linkul calendarului Canvas, apoi alegeți Fișier și Abonament nou calendar în Calendar.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Abonați-vă din aplicația Canvas pe iPhone",
+          "paragraphs": [
+            "Utilizați contul Canvas unde vă vedeți cursurile."
+          ],
+          "steps": [
+            "Deschideți aplicația Canvas. Din tabloul de bord, deschideți meniul și atingeți Setări.",
+            "Atingeți Abonați-vă la fluxul de calendar. Urmați instrucțiunile din Apple Calendar pentru a adăuga calendarul.",
+            "Deschideți lista Calendare din Apple Calendar și verificați dacă calendarul dvs. Canvas este vizibil."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Utilizați linkul Calendar Canvas pe Mac",
+          "paragraphs": [
+            "În Canvas pe web, deschideți Calendar și alegeți Calendar Feed. Copiați URL-ul iCal și păstrați-l privat.",
+            "În Calendar pe un Mac, alegeți Fișier, apoi Abonament calendar nou. Lipiți adresa URL și abonați-vă. Alegeți iCloud ca locație dacă doriți să vizualizați calendarul pe dispozitive care folosesc același cont Apple.",
+            "Puteți folosi linkul și pe iPhone. În Apple Calendar, deschideți Calendare, apoi alegeți Adăugare calendar și Adăugare calendar de abonament. Lipiți adresa URL și urmați instrucțiunile."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Verificați un termen limită lipsă",
+          "paragraphs": [
+            "Verificați dacă calendarul abonat este vizibil și că data scadentă apare în Canvas. Canvas lasă elementele din lista de activități în afara fluxului. Pentru un termen limită care contează astăzi, deschideți tema în Canvas pentru a confirma ora."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pot schimba o dată scadentă Canvas din Apple Calendar?",
+          "answer": "Abonamentul este doar pentru citire. Utilizați Canvas pentru a verifica termenul limită oficial și pentru a vă trimite tema."
+        }
+      ]
+    },
+    "hr": {
+      "title": "Kako dodati svoj Canvas kalendar u Apple kalendar",
+      "description": "Prikaz rokova za Canvas zadatak u Apple kalendaru. Pretplatite se iz aplikacije Canvas na iPhoneu ili upotrijebite vezu Canvas kalendara na Macu.",
+      "intro": "Unesite datume Canvas tečaja u kalendar koji ste već provjerili. Možete započeti s aplikacijom Canvas na iPhoneu ili kopirati vezu privatnog kalendara s Canvasa u pregledniku.",
+      "answer": "Na iPhoneu otvorite izbornik aplikacije Canvas, odaberite Settings i dodirnite Subscribe to Calendar Feed. Slijedite upute Apple kalendara. Na Macu kopirajte vezu svog Canvas kalendara, zatim odaberite Datoteka i Nova pretplata na kalendar u Kalendaru.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Pretplatite se iz aplikacije Canvas na iPhoneu",
+          "paragraphs": [
+            "Koristite Canvas račun na kojem vidite svoje tečajeve."
+          ],
+          "steps": [
+            "Otvorite aplikaciju Canvas. Na nadzornoj ploči otvorite izbornik i dodirnite Postavke.",
+            "Dodirnite Pretplati se na feed kalendara. Slijedite upute u Apple kalendaru za dodavanje kalendara.",
+            "Otvorite popis kalendara u Apple kalendaru i provjerite je li vaš Canvas kalendar vidljiv."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Koristite vezu kalendara Canvas na Macu",
+          "paragraphs": [
+            "U Canvasu na webu otvorite Kalendar i odaberite Sažetak kalendara. Kopirajte iCal URL i zadržite ga privatnim.",
+            "U Kalendaru na Macu odaberite Datoteka, a zatim Nova pretplata na kalendar. Zalijepite URL i pretplatite se. Odaberite iCloud kao lokaciju ako želite pregledavati kalendar na uređajima koji koriste isti Apple račun.",
+            "Također možete koristiti vezu na iPhoneu. U Appleovom kalendaru otvorite Kalendare, zatim odaberite Dodaj kalendar i Dodaj kalendar pretplate. Zalijepite URL i slijedite upute."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Provjerite nedostajući rok",
+          "paragraphs": [
+            "Provjerite je li kalendar na koji ste pretplaćeni vidljiv i je li se rok pojavio u Canvasu. Canvas izostavlja stavke s popisa obveza izvan feeda. Za rok koji je danas važan, otvorite zadatak u Canvasu da potvrdite vrijeme."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Mogu li promijeniti datum dospijeća za Canvas iz Apple kalendara?",
+          "answer": "Pretplata je samo za čitanje. Koristite Canvas da provjerite službeni rok i predate svoj zadatak."
+        }
+      ]
+    },
+    "sk": {
+      "title": "Ako pridať kalendár Canvas do kalendára Apple",
+      "description": "Zobrazte si termíny odovzdania úloh z Canvas v Kalendári Apple. Prihláste sa na odber v aplikácii Canvas na iPhone alebo použite odkaz na kalendár Canvas na Macu.",
+      "intro": "Uveďte dátumy kurzov Canvas do kalendára, ktorý už kontrolujete. Môžete začať z aplikácie Canvas na iPhone alebo skopírovať odkaz na súkromný kalendár z aplikácie Canvas v prehliadači.",
+      "answer": "Na iPhone otvorte ponuku aplikácie Canvas, vyberte Nastavenia a klepnite na Prihlásiť sa na odber kalendára. Postupujte podľa pokynov kalendára Apple. Na Macu skopírujte odkaz na svoj kalendár Canvas a potom v Kalendári vyberte Súbor a Nové predplatné kalendára.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Prihláste sa na odber z aplikácie Canvas na iPhone",
+          "paragraphs": [
+            "Použite účet Canvas, kde vidíte svoje kurzy."
+          ],
+          "steps": [
+            "Otvorte aplikáciu Canvas. Na ovládacom paneli otvorte ponuku a klepnite na Nastavenia.",
+            "Klepnite na možnosť Prihlásiť sa na odber kanála kalendára. Pridajte kalendár podľa pokynov v kalendári Apple.",
+            "Otvorte zoznam Kalendáre v Apple Calendar a skontrolujte, či je váš Canvas kalendár viditeľný."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Na Macu použite odkaz na kalendár Canvas",
+          "paragraphs": [
+            "V aplikácii Canvas na webe otvorte Kalendár a vyberte položku Kalendár. Skopírujte adresu URL iCal a ponechajte ju ako súkromnú.",
+            "V Kalendári na Macu vyberte Súbor a potom Nové predplatné kalendára. Prilepte adresu URL a prihláste sa. Ak chcete kalendár zobraziť na zariadeniach s rovnakým účtom Apple, vyberte ako miesto iCloud.",
+            "Odkaz môžete použiť aj na iPhone. V kalendári Apple otvorte Kalendáre a potom vyberte Pridať kalendár a Pridať kalendár odberov. Prilepte adresu URL a postupujte podľa pokynov."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Skontrolujte chýbajúci termín",
+          "paragraphs": [
+            "Skontrolujte, či je predplatený kalendár viditeľný a či sa dátum dokončenia zobrazuje v aplikácii Canvas. Canvas vynecháva položky zo zoznamu úloh mimo informačného kanála. Pre konečný termín, na ktorom záleží dnes, otvorte úlohu v Canvas a potvrďte čas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Môžem zmeniť dátum splatnosti Canvas z Apple Calendar?",
+          "answer": "Predplatné je len na čítanie. Pomocou Canvas skontrolujte oficiálny termín a odošlite svoju úlohu."
+        }
+      ]
+    },
+    "sl": {
+      "title": "Kako dodati svoj Canvas koledar v Apple Calendar",
+      "description": "Prikaži roke za nalogo Canvas v Apple Calendarju. Naročite se v aplikaciji Canvas v iPhonu ali uporabite povezavo koledarja Canvas v računalniku Mac.",
+      "intro": "Vnesite datume tečajev Canvas v koledar, ki ste ga že preverili. Začnete lahko z aplikacijo Canvas v iPhonu ali kopirate zasebno povezavo koledarja iz Canvas v brskalniku.",
+      "answer": "V iPhonu odprite meni aplikacije Canvas, izberite Settings in tapnite Subscribe to Calendar Feed. Sledite pozivom koledarja Apple. V sistemu Mac kopirajte povezavo do koledarja Canvas, nato v koledarju izberite Datoteka in Nova naročnina na koledar.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "Naročite se v aplikaciji Canvas v iPhonu",
+          "paragraphs": [
+            "Uporabite račun Canvas, kjer vidite svoje tečaje."
+          ],
+          "steps": [
+            "Odprite aplikacijo Canvas. Na nadzorni plošči odprite meni in tapnite Nastavitve.",
+            "Tapnite Naroči se na vir koledarja. Sledite pozivom v koledarju Apple, da dodate koledar.",
+            "Odprite seznam koledarjev v koledarju Apple in preverite, ali je vaš koledar Canvas viden."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Uporabite povezavo koledarja Canvas v sistemu Mac",
+          "paragraphs": [
+            "V Canvas v spletu odprite Koledar in izberite Vir koledarja. Kopirajte URL iCal in ga hranite zasebnega.",
+            "V koledarju v sistemu Mac izberite Datoteka in nato Nova naročnina na koledar. Prilepite URL in se naročite. Izberite iCloud kot lokacijo, če si želite ogledati koledar v napravah, ki uporabljajo isti račun Apple.",
+            "Povezavo lahko uporabite tudi na iPhoneu. V koledarju Apple odprite koledarje, nato izberite Dodaj koledar in Dodaj naročniški koledar. Prilepite URL in sledite navodilom."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "Preverite manjkajoči rok",
+          "paragraphs": [
+            "Preverite, ali je naročeni koledar viden in ali je rok prikazan v Canvas. Canvas pusti elemente s svojega seznama opravil zunaj vira. Za rok, ki je pomemben danes, odprite nalogo v Canvas, da potrdite čas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ali lahko spremenim rok Canvas iz Apple Calendar?",
+          "answer": "Naročnina je samo za branje. Uporabite Canvas, da preverite uradni rok in oddate svojo nalogo."
+        }
+      ]
+    },
+    "gu": {
+      "title": "એપલ કેલેન્ડરમાં તમારું Canvas કેલેન્ડર કેવી રીતે ઉમેરવું",
+      "description": "Apple કૅલેન્ડરમાં Canvas અસાઇનમેન્ટની નિયત તારીખો બતાવો. iPhone પર Canvas એપ્લિકેશનમાંથી સબ્સ્ક્રાઇબ કરો અથવા Mac પર Canvas કૅલેન્ડર લિંકનો ઉપયોગ કરો.",
+      "intro": "તમે પહેલેથી જ તપાસો છો તે કૅલેન્ડરમાં Canvas કોર્સની તારીખો લાવો. તમે iPhone પર Canvas એપ્લિકેશનથી પ્રારંભ કરી શકો છો અથવા બ્રાઉઝરમાં Canvas માંથી ખાનગી કૅલેન્ડર લિંક કૉપિ કરી શકો છો.",
+      "answer": "iPhone પર, Canvas એપ્લિકેશન મેનૂ ખોલો, સેટિંગ્સ પસંદ કરો અને કૅલેન્ડર ફીડ પર સબ્સ્ક્રાઇબ કરો પર ટૅપ કરો. એપલ કેલેન્ડર પ્રોમ્પ્ટ્સને અનુસરો. Mac પર, તમારી Canvas કૅલેન્ડર લિંક કૉપિ કરો, પછી કૅલેન્ડરમાં ફાઇલ અને નવું કૅલેન્ડર સબ્સ્ક્રિપ્શન પસંદ કરો.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone પર Canvas એપ્લિકેશનમાંથી સબ્સ્ક્રાઇબ કરો",
+          "paragraphs": [
+            "Canvas એકાઉન્ટનો ઉપયોગ કરો જ્યાં તમે તમારા અભ્યાસક્રમો જુઓ છો."
+          ],
+          "steps": [
+            "Canvas એપ ખોલો. ડેશબોર્ડમાંથી, મેનૂ ખોલો અને સેટિંગ્સને ટેપ કરો.",
+            "કૅલેન્ડર ફીડ પર સબ્સ્ક્રાઇબ કરો પર ટૅપ કરો. કૅલેન્ડર ઉમેરવા માટે Apple કૅલેન્ડરમાંના સંકેતોને અનુસરો.",
+            "Apple કૅલેન્ડરમાં કૅલેન્ડર્સની સૂચિ ખોલો અને ચકાસો કે તમારું Canvas કૅલેન્ડર દૃશ્યમાન છે."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac પર Canvas કેલેન્ડર લિંકનો ઉપયોગ કરો",
+          "paragraphs": [
+            "વેબ પર Canvasમાં, કેલેન્ડર ખોલો અને કેલેન્ડર ફીડ પસંદ કરો. iCal URL કૉપિ કરો અને તેને ખાનગી રાખો.",
+            "Mac પરના કૅલેન્ડરમાં, ફાઇલ, પછી નવું કૅલેન્ડર સબ્સ્ક્રિપ્શન પસંદ કરો. URL પેસ્ટ કરો અને સબ્સ્ક્રાઇબ કરો. જો તમે સમાન Apple એકાઉન્ટનો ઉપયોગ કરીને ઉપકરણો પર કૅલેન્ડર જોવા માંગતા હોવ તો સ્થાન તરીકે iCloud પસંદ કરો.",
+            "તમે આઇફોન પર પણ લિંકનો ઉપયોગ કરી શકો છો. Apple કૅલેન્ડરમાં, કૅલેન્ડર્સ ખોલો, પછી કૅલેન્ડર ઉમેરો અને સબ્સ્ક્રિપ્શન કૅલેન્ડર ઉમેરો પસંદ કરો. URL ને પેસ્ટ કરો અને સંકેતોને અનુસરો."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "ગુમ થયેલ સમયમર્યાદા તપાસો",
+          "paragraphs": [
+            "તપાસો કે સબ્સ્ક્રાઇબ કરેલ કેલેન્ડર દૃશ્યમાન છે અને Canvasમાં નિયત તારીખ દેખાય છે. Canvas તેની ટુ ડુ લિસ્ટમાંથી આઇટમ્સને ફીડની બહાર છોડી દે છે. આજે મહત્વની સમયમર્યાદા માટે, સમયની પુષ્ટિ કરવા માટે Canvasમાં અસાઇનમેન્ટ ખોલો."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "શું હું Apple કૅલેન્ડરમાંથી Canvasની નિયત તારીખ બદલી શકું?",
+          "answer": "સબ્સ્ક્રિપ્શન ફક્ત વાંચવા માટે છે. અધિકૃત સમયમર્યાદા તપાસવા અને તમારી સોંપણી સબમિટ કરવા માટે Canvasનો ઉપયોગ કરો."
+        }
+      ]
+    },
+    "kn": {
+      "title": "ಆಪಲ್ ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ನಿಮ್ಮ Canvas ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಹೇಗೆ ಸೇರಿಸುವುದು",
+      "description": "Apple ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ Canvas ನಿಯೋಜನೆಯ ದಿನಾಂಕಗಳನ್ನು ತೋರಿಸಿ. iPhone ನಲ್ಲಿ Canvas ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ಚಂದಾದಾರರಾಗಿ ಅಥವಾ Mac ನಲ್ಲಿ Canvas ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಬಳಸಿ.",
+      "intro": "ನೀವು ಈಗಾಗಲೇ ಪರಿಶೀಲಿಸಿರುವ ಕ್ಯಾಲೆಂಡರ್‌ಗೆ Canvas ಕೋರ್ಸ್ ದಿನಾಂಕಗಳನ್ನು ತನ್ನಿ. ನೀವು iPhone ನಲ್ಲಿ Canvas ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ಪ್ರಾರಂಭಿಸಬಹುದು ಅಥವಾ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Canvas ನಿಂದ ಖಾಸಗಿ ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಬಹುದು.",
+      "answer": "iPhone ನಲ್ಲಿ, Canvas ಅಪ್ಲಿಕೇಶನ್ ಮೆನು ತೆರೆಯಿರಿ, ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್ ಫೀಡ್‌ಗೆ ಚಂದಾದಾರರಾಗಿ ಟ್ಯಾಪ್ ಮಾಡಿ. Apple ಕ್ಯಾಲೆಂಡರ್ ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಅನುಸರಿಸಿ. Mac ನಲ್ಲಿ, ನಿಮ್ಮ Canvas ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ, ನಂತರ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಫೈಲ್ ಮತ್ತು ಹೊಸ ಕ್ಯಾಲೆಂಡರ್ ಚಂದಾದಾರಿಕೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone ನಲ್ಲಿ Canvas ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ಚಂದಾದಾರರಾಗಿ",
+          "paragraphs": [
+            "ನಿಮ್ಮ ಕೋರ್ಸ್‌ಗಳನ್ನು ನೀವು ನೋಡುವ Canvas ಖಾತೆಯನ್ನು ಬಳಸಿ."
+          ],
+          "steps": [
+            "Canvas ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ. ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಿಂದ, ಮೆನು ತೆರೆಯಿರಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",
+            "ಕ್ಯಾಲೆಂಡರ್ ಫೀಡ್‌ಗೆ ಚಂದಾದಾರರಾಗಿ ಟ್ಯಾಪ್ ಮಾಡಿ. ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಲು Apple ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿನ ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಅನುಸರಿಸಿ.",
+            "Apple ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಕ್ಯಾಲೆಂಡರ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು ತೆರೆಯಿರಿ ಮತ್ತು ನಿಮ್ಮ Canvas ಕ್ಯಾಲೆಂಡರ್ ಗೋಚರಿಸುತ್ತಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "ಮ್ಯಾಕ್‌ನಲ್ಲಿ Canvas ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್ ಬಳಸಿ",
+          "paragraphs": [
+            "ವೆಬ್‌ನಲ್ಲಿನ Canvas‌ನಲ್ಲಿ, ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್ ಫೀಡ್ ಆಯ್ಕೆಮಾಡಿ. iCal URL ಅನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಅದನ್ನು ಖಾಸಗಿಯಾಗಿ ಇರಿಸಿ.",
+            "ಮ್ಯಾಕ್‌ನಲ್ಲಿನ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ, ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಹೊಸ ಕ್ಯಾಲೆಂಡರ್ ಚಂದಾದಾರಿಕೆ. URL ಅನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಚಂದಾದಾರರಾಗಿ. ನೀವು ಅದೇ Apple ಖಾತೆಯನ್ನು ಬಳಸುವ ಸಾಧನಗಳಲ್ಲಿ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ವೀಕ್ಷಿಸಲು ಬಯಸಿದರೆ iCloud ಅನ್ನು ಸ್ಥಳವಾಗಿ ಆಯ್ಕೆಮಾಡಿ.",
+            "ನೀವು ಐಫೋನ್‌ನಲ್ಲಿ ಲಿಂಕ್ ಅನ್ನು ಸಹ ಬಳಸಬಹುದು. ಆಪಲ್ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ, ಕ್ಯಾಲೆಂಡರ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ, ನಂತರ ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ ಮತ್ತು ಚಂದಾದಾರಿಕೆ ಕ್ಯಾಲೆಂಡರ್ ಸೇರಿಸಿ ಆಯ್ಕೆಮಾಡಿ. URL ಅನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಅನುಸರಿಸಿ."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "ಕಾಣೆಯಾದ ಗಡುವನ್ನು ಪರಿಶೀಲಿಸಿ",
+          "paragraphs": [
+            "ಚಂದಾದಾರರ ಕ್ಯಾಲೆಂಡರ್ ಗೋಚರಿಸುತ್ತದೆಯೇ ಮತ್ತು ಅಂತಿಮ ದಿನಾಂಕವು Canvas‌ನಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ. Canvas ತನ್ನ ಮಾಡಬೇಕಾದ ಪಟ್ಟಿಯಿಂದ ಐಟಂಗಳನ್ನು ಫೀಡ್‌ನಿಂದ ಹೊರಗಿಡುತ್ತದೆ. ಇಂದು ಮುಖ್ಯವಾದ ಗಡುವುಗಾಗಿ, ಸಮಯವನ್ನು ಖಚಿತಪಡಿಸಲು Canvas‌ನಲ್ಲಿ ನಿಯೋಜನೆಯನ್ನು ತೆರೆಯಿರಿ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ನಾನು Apple ಕ್ಯಾಲೆಂಡರ್‌ನಿಂದ Canvas ಬಾಕಿ ದಿನಾಂಕವನ್ನು ಬದಲಾಯಿಸಬಹುದೇ?",
+          "answer": "ಚಂದಾದಾರಿಕೆ ಓದಲು ಮಾತ್ರ. ಅಧಿಕೃತ ಗಡುವನ್ನು ಪರಿಶೀಲಿಸಲು ಮತ್ತು ನಿಮ್ಮ ನಿಯೋಜನೆಯನ್ನು ಸಲ್ಲಿಸಲು Canvas ಬಳಸಿ."
+        }
+      ]
+    },
+    "ml": {
+      "title": "ആപ്പിൾ കലണ്ടറിലേക്ക് നിങ്ങളുടെ Canvas കലണ്ടർ എങ്ങനെ ചേർക്കാം",
+      "description": "Canvas അസൈൻമെൻ്റ് അവസാന തീയതികൾ Apple കലണ്ടറിൽ കാണിക്കുക. iPhone-ലെ Canvas ആപ്പിൽ നിന്ന് സബ്‌സ്‌ക്രൈബ് ചെയ്യുക അല്ലെങ്കിൽ Mac-ലെ Canvas കലണ്ടർ ലിങ്ക് ഉപയോഗിക്കുക.",
+      "intro": "നിങ്ങൾ ഇതിനകം പരിശോധിച്ച കലണ്ടറിലേക്ക് Canvas കോഴ്‌സ് തീയതികൾ കൊണ്ടുവരിക. നിങ്ങൾക്ക് iPhone-ലെ Canvas ആപ്പിൽ നിന്ന് ആരംഭിക്കാം അല്ലെങ്കിൽ ഒരു ബ്രൗസറിൽ Canvas-ൽ നിന്ന് ഒരു സ്വകാര്യ കലണ്ടർ ലിങ്ക് പകർത്താം.",
+      "answer": "iPhone-ൽ, Canvas ആപ്പ് മെനു തുറന്ന്, ക്രമീകരണങ്ങൾ തിരഞ്ഞെടുത്ത്, കലണ്ടർ ഫീഡിലേക്ക് സബ്‌സ്‌ക്രൈബ് ചെയ്യുക ടാപ്പ് ചെയ്യുക. ആപ്പിൾ കലണ്ടർ നിർദ്ദേശങ്ങൾ പിന്തുടരുക. Mac-ൽ, നിങ്ങളുടെ Canvas കലണ്ടർ ലിങ്ക് പകർത്തുക, തുടർന്ന് കലണ്ടറിലെ ഫയലും പുതിയ കലണ്ടർ സബ്‌സ്‌ക്രിപ്‌ഷനും തിരഞ്ഞെടുക്കുക.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone-ലെ Canvas ആപ്പിൽ നിന്ന് സബ്‌സ്‌ക്രൈബ് ചെയ്യുക",
+          "paragraphs": [
+            "നിങ്ങളുടെ കോഴ്സുകൾ കാണുന്ന Canvas അക്കൗണ്ട് ഉപയോഗിക്കുക."
+          ],
+          "steps": [
+            "Canvas ആപ്പ് തുറക്കുക. ഡാഷ്‌ബോർഡിൽ നിന്ന്, മെനു തുറന്ന് ക്രമീകരണങ്ങൾ ടാപ്പുചെയ്യുക.",
+            "കലണ്ടർ ഫീഡിലേക്ക് സബ്‌സ്‌ക്രൈബ് ചെയ്യുക ടാപ്പ് ചെയ്യുക. കലണ്ടർ ചേർക്കാൻ Apple കലണ്ടറിലെ നിർദ്ദേശങ്ങൾ പാലിക്കുക.",
+            "Apple കലണ്ടറിൽ കലണ്ടർ ലിസ്റ്റ് തുറന്ന് നിങ്ങളുടെ Canvas കലണ്ടർ ദൃശ്യമാണോയെന്ന് പരിശോധിക്കുക."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac-ൽ Canvas കലണ്ടർ ലിങ്ക് ഉപയോഗിക്കുക",
+          "paragraphs": [
+            "വെബിലെ Canvas-ൽ, കലണ്ടർ തുറന്ന് കലണ്ടർ ഫീഡ് തിരഞ്ഞെടുക്കുക. iCal URL പകർത്തി സ്വകാര്യമായി സൂക്ഷിക്കുക.",
+            "ഒരു മാക്കിലെ കലണ്ടറിൽ, ഫയൽ തിരഞ്ഞെടുക്കുക, തുടർന്ന് പുതിയ കലണ്ടർ സബ്സ്ക്രിപ്ഷൻ. URL ഒട്ടിച്ച് സബ്സ്ക്രൈബ് ചെയ്യുക. ഒരേ Apple അക്കൗണ്ട് ഉപയോഗിക്കുന്ന ഉപകരണങ്ങളിൽ കലണ്ടർ കാണണമെങ്കിൽ iCloud ലൊക്കേഷനായി തിരഞ്ഞെടുക്കുക.",
+            "ഐഫോണിലും നിങ്ങൾക്ക് ലിങ്ക് ഉപയോഗിക്കാം. ആപ്പിൾ കലണ്ടറിൽ, കലണ്ടറുകൾ തുറക്കുക, തുടർന്ന് കലണ്ടർ ചേർക്കുകയും സബ്സ്ക്രിപ്ഷൻ കലണ്ടർ ചേർക്കുകയും തിരഞ്ഞെടുക്കുക. URL ഒട്ടിച്ച് നിർദ്ദേശങ്ങൾ പാലിക്കുക."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "അവസാന തീയതി കാണുന്നില്ലെങ്കിൽ പരിശോധിക്കുക",
+          "paragraphs": [
+            "സബ്‌സ്‌ക്രൈബ് ചെയ്‌ത കലണ്ടർ ദൃശ്യമാണെന്നും അവസാന തീയതി Canvas-ൽ ദൃശ്യമാണെന്നും പരിശോധിക്കുക. Canvas അതിൻ്റെ ചെയ്യേണ്ട കാര്യങ്ങൾ ലിസ്റ്റിൽ നിന്ന് ഇനങ്ങൾ ഫീഡിന് പുറത്ത് വിടുന്നു. ഇന്നത്തെ പ്രാധാന്യമുള്ള ഒരു സമയപരിധിക്ക്, സമയം സ്ഥിരീകരിക്കാൻ Canvas-ൽ അസൈൻമെൻ്റ് തുറക്കുക."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "എനിക്ക് ആപ്പിൾ കലണ്ടറിൽ നിന്ന് ഒരു Canvas ഡ്യൂ ഡേറ്റ് മാറ്റാനാകുമോ?",
+          "answer": "സബ്‌സ്‌ക്രിപ്‌ഷൻ വായിക്കാൻ മാത്രമുള്ളതാണ്. ഔദ്യോഗിക സമയപരിധി പരിശോധിച്ച് നിങ്ങളുടെ അസൈൻമെൻ്റ് സമർപ്പിക്കാൻ Canvas ഉപയോഗിക്കുക."
+        }
+      ]
+    },
+    "mr": {
+      "title": "Apple Calendar मध्ये तुमचे Canvas कॅलेंडर कसे जोडायचे",
+      "description": "Apple Calendar मध्ये Canvas असाइनमेंट देय तारखा दर्शवा. iPhone वरील Canvas ॲपवरून सदस्यता घ्या किंवा Mac वर Canvas कॅलेंडर लिंक वापरा.",
+      "intro": "तुम्ही आधीच तपासत असलेल्या कॅलेंडरमध्ये Canvas कोर्सच्या तारखा आणा. तुम्ही iPhone वरील Canvas ॲपवरून सुरुवात करू शकता किंवा ब्राउझरमध्ये Canvas वरून खाजगी कॅलेंडर लिंक कॉपी करू शकता.",
+      "answer": "iPhone वर, Canvas ॲप मेनू उघडा, सेटिंग्ज निवडा आणि कॅलेंडर फीडची सदस्यता घ्या वर टॅप करा. ऍपल कॅलेंडर सूचनांचे अनुसरण करा. Mac वर, तुमची Canvas कॅलेंडर लिंक कॉपी करा, नंतर कॅलेंडरमध्ये फाइल आणि नवीन कॅलेंडर सदस्यता निवडा.",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone वर Canvas ॲपवरून सदस्यत्व घ्या",
+          "paragraphs": [
+            "Canvas खाते वापरा जिथे तुम्ही तुमचे अभ्यासक्रम पाहता."
+          ],
+          "steps": [
+            "Canvas ॲप उघडा. डॅशबोर्डवरून, मेनू उघडा आणि सेटिंग्ज टॅप करा.",
+            "कॅलेंडर फीडची सदस्यता घ्या वर टॅप करा. कॅलेंडर जोडण्यासाठी Apple Calendar मधील सूचनांचे अनुसरण करा.",
+            "ऍपल कॅलेंडरमध्ये कॅलेंडर सूची उघडा आणि तुमचे Canvas कॅलेंडर दृश्यमान आहे का ते तपासा."
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "Mac वर Canvas कॅलेंडर लिंक वापरा",
+          "paragraphs": [
+            "वेबवरील Canvasमध्ये, कॅलेंडर उघडा आणि कॅलेंडर फीड निवडा. iCal URL कॉपी करा आणि खाजगी ठेवा.",
+            "मॅकवरील कॅलेंडरमध्ये, फाइल निवडा, नंतर नवीन कॅलेंडर सदस्यता निवडा. URL पेस्ट करा आणि सदस्यता घ्या. तुम्हाला समान Apple खाते वापरून डिव्हाइसेसवर कॅलेंडर पहायचे असल्यास स्थान म्हणून iCloud निवडा.",
+            "तुम्ही iPhone वर देखील लिंक वापरू शकता. Apple Calendar मध्ये, Calendar उघडा, नंतर Calendar जोडा आणि सदस्यता कॅलेंडर जोडा निवडा. URL पेस्ट करा आणि सूचनांचे अनुसरण करा."
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "गहाळ मुदत तपासा",
+          "paragraphs": [
+            "सदस्यत्व घेतलेले कॅलेंडर दृश्यमान आहे आणि Canvasमध्ये देय तारीख दिसत असल्याचे तपासा. Canvas फीडमधून त्याच्या टू डू सूचीमधून आयटम सोडतो. आज महत्त्वाच्या असलेल्या अंतिम मुदतीसाठी, वेळेची पुष्टी करण्यासाठी असाइनमेंट Canvasमध्ये उघडा."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apple Calendar वरून मी Canvasची देय तारीख बदलू शकतो का?",
+          "answer": "सदस्यता केवळ वाचनीय आहे. अधिकृत अंतिम मुदत तपासण्यासाठी आणि तुमची असाइनमेंट सबमिट करण्यासाठी Canvas वापरा."
+        }
+      ]
+    },
+    "or": {
+      "title": "ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ କିପରି ଆପଣଙ୍କର Canvas କ୍ୟାଲେଣ୍ଡର ଯୋଡାଯାଏ |",
+      "description": "ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ Canvas ଆସାଇନମେଣ୍ଟ୍ ଧାର୍ଯ୍ୟ ତାରିଖ ଦେଖାନ୍ତୁ | ଆଇଫୋନରେ Canvas ଆପରୁ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ, କିମ୍ବା ଏକ ମାକରେ Canvas କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ ବ୍ୟବହାର କରନ୍ତୁ |",
+      "intro": "ଆପଣ ପୂର୍ବରୁ ଯାଞ୍ଚ କରିଥିବା କ୍ୟାଲେଣ୍ଡରରେ Canvas ପାଠ୍ୟକ୍ରମ ତାରିଖ ଆଣନ୍ତୁ | ଆପଣ ଆଇଫୋନରେ Canvas ଆପରୁ ଆରମ୍ଭ କରିପାରିବେ କିମ୍ବା ବ୍ରାଉଜରରେ Canvas ଠାରୁ ଏକ ବ୍ୟକ୍ତିଗତ କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ କପି କରିପାରିବେ |",
+      "answer": "ଆଇଫୋନରେ, Canvas ଆପ୍ ମେନୁ ଖୋଲନ୍ତୁ, ସେଟିଂସମୂହ ବାଛନ୍ତୁ ଏବଂ କ୍ୟାଲେଣ୍ଡର ଫିଡ୍ କୁ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ ଟ୍ୟାପ୍ କରନ୍ତୁ | ଆପଲ୍ କ୍ୟାଲେଣ୍ଡର ପ୍ରମ୍ପ୍ଟଗୁଡିକ ଅନୁସରଣ କରନ୍ତୁ | ମ୍ୟାକ୍ ରେ, ଆପଣଙ୍କର Canvas କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ କପି କରନ୍ତୁ, ତାପରେ କ୍ୟାଲେଣ୍ଡରରେ ଫାଇଲ୍ ଏବଂ ନୂତନ କ୍ୟାଲେଣ୍ଡର ସବସ୍କ୍ରିପସନ୍ ବାଛନ୍ତୁ |",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "ଆଇଫୋନରେ Canvas ଆପରୁ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଯେଉଁଠାରେ ଆପଣ ଆପଣଙ୍କର ପାଠ୍ୟକ୍ରମ ଦେଖନ୍ତି Canvas ଆକାଉଣ୍ଟ୍ ବ୍ୟବହାର କରନ୍ତୁ |"
+          ],
+          "steps": [
+            "Canvas ଆପ୍ ଖୋଲନ୍ତୁ | ଡ୍ୟାସବୋର୍ଡରୁ, ମେନୁ ଖୋଲନ୍ତୁ ଏବଂ ସେଟିଂସମୂହ ଟ୍ୟାପ୍ କରନ୍ତୁ |",
+            "କ୍ୟାଲେଣ୍ଡର ଫିଡ୍ କୁ ସବସ୍କ୍ରାଇବ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ | କ୍ୟାଲେଣ୍ଡର ଯୋଡିବାକୁ ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ ଥିବା ପ୍ରମ୍ପ୍ଟଗୁଡିକ ଅନୁସରଣ କରନ୍ତୁ |",
+            "ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ କ୍ୟାଲେଣ୍ଡର ତାଲିକା ଖୋଲନ୍ତୁ ଏବଂ ଆପଣଙ୍କର Canvas କ୍ୟାଲେଣ୍ଡର ଦୃଶ୍ୟମାନ ହେଉଛି କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "ମାକରେ Canvas କ୍ୟାଲେଣ୍ଡର ଲିଙ୍କ୍ ବ୍ୟବହାର କରନ୍ତୁ |",
+          "paragraphs": [
+            "ୱେବରେ ଥିବା Canvasରେ, କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ ଏବଂ କ୍ୟାଲେଣ୍ଡର ଫିଡ୍ ବାଛନ୍ତୁ | ICal URL କପି କରନ୍ତୁ ଏବଂ ଏହାକୁ ବ୍ୟକ୍ତିଗତ ରଖନ୍ତୁ |",
+            "ଏକ ମାକରେ କ୍ୟାଲେଣ୍ଡରରେ, ଫାଇଲ୍, ତାପରେ ନୂତନ କ୍ୟାଲେଣ୍ଡର ସବସ୍କ୍ରିପସନ୍ ବାଛ | URL ଲେପନ କରନ୍ତୁ ଏବଂ ସବସ୍କ୍ରାଇବ କରନ୍ତୁ | ଯଦି ଆପଣ ସମାନ ଆପଲ୍ ଆକାଉଣ୍ଟ ବ୍ୟବହାର କରି ଡିଭାଇସରେ କ୍ୟାଲେଣ୍ଡର ଦେଖିବାକୁ ଚାହାଁନ୍ତି ତେବେ iCloud କୁ ଅବସ୍ଥାନ ଭାବରେ ବାଛନ୍ତୁ |",
+            "ଆପଣ ଆଇଫୋନରେ ଲିଙ୍କ୍ ମଧ୍ୟ ବ୍ୟବହାର କରିପାରିବେ | ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରେ, କ୍ୟାଲେଣ୍ଡର ଖୋଲ, ତାପରେ କ୍ୟାଲେଣ୍ଡର ଯୋଡ ଏବଂ ସବସ୍କ୍ରିପସନ୍ କ୍ୟାଲେଣ୍ଡର ଯୋଡ | URL ଲେପନ କରନ୍ତୁ ଏବଂ ପ୍ରମ୍ପ୍ଟଗୁଡିକ ଅନୁସରଣ କରନ୍ତୁ |"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "ଏକ ନିଖୋଜ ସମୟସୀମା ଯାଞ୍ଚ କରନ୍ତୁ |",
+          "paragraphs": [
+            "ଯାଞ୍ଚ କରନ୍ତୁ ଯେ ସବସ୍କ୍ରାଇଡ୍ କ୍ୟାଲେଣ୍ଡର ଦୃଶ୍ୟମାନ ହେଉଛି ଏବଂ ଧାର୍ଯ୍ୟ ତାରିଖ Canvasରେ ଦେଖାଯାଉଛି | Canvas ଏହାର ଟୁ ଡୁ ତାଲିକାରୁ ଆଇଟମଗୁଡିକ ଫିଡ୍ ବାହାରେ ଛାଡିଦିଏ | ଆଜି ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମୟସୀମା ପାଇଁ, ସମୟ ନିଶ୍ଚିତ କରିବାକୁ Canvasରେ ଆସାଇନମେଣ୍ଟ ଖୋଲ |"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ମୁଁ ଆପଲ୍ କ୍ୟାଲେଣ୍ଡରରୁ ଏକ Canvas ଧାର୍ଯ୍ୟ ତାରିଖ ପରିବର୍ତ୍ତନ କରିପାରିବି କି?",
+          "answer": "ସଦସ୍ୟତା କେବଳ ପଠନୀୟ | ଅଫିସିଆଲ୍ ସମୟସୀମା ଯାଞ୍ଚ କରିବାକୁ ଏବଂ ଆପଣଙ୍କର ଆସାଇନମେଣ୍ଟ ଦାଖଲ କରିବାକୁ Canvas ବ୍ୟବହାର କରନ୍ତୁ |"
+        }
+      ]
+    },
+    "pa": {
+      "title": "ਆਪਣੇ Canvas ਕੈਲੰਡਰ ਨੂੰ ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ ਕਿਵੇਂ ਜੋੜਨਾ ਹੈ",
+      "description": "ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ Canvas ਅਸਾਈਨਮੈਂਟ ਨਿਯਤ ਮਿਤੀਆਂ ਦਿਖਾਓ। iPhone 'ਤੇ Canvas ਐਪ ਤੋਂ ਗਾਹਕ ਬਣੋ, ਜਾਂ Mac 'ਤੇ Canvas ਕੈਲੰਡਰ ਲਿੰਕ ਦੀ ਵਰਤੋਂ ਕਰੋ।",
+      "intro": "ਕੈਲੰਡਰ ਵਿੱਚ Canvas ਕੋਰਸ ਦੀਆਂ ਤਾਰੀਖਾਂ ਲਿਆਓ ਜਿਸਦੀ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹੋ। ਤੁਸੀਂ iPhone 'ਤੇ Canvas ਐਪ ਤੋਂ ਸ਼ੁਰੂ ਕਰ ਸਕਦੇ ਹੋ ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ Canvas ਤੋਂ ਇੱਕ ਨਿੱਜੀ ਕੈਲੰਡਰ ਲਿੰਕ ਕਾਪੀ ਕਰ ਸਕਦੇ ਹੋ।",
+      "answer": "ਆਈਫੋਨ 'ਤੇ, Canvas ਐਪ ਮੀਨੂ ਖੋਲ੍ਹੋ, ਸੈਟਿੰਗਾਂ ਚੁਣੋ, ਅਤੇ ਕੈਲੰਡਰ ਫੀਡ ਦੇ ਗਾਹਕ ਬਣੋ 'ਤੇ ਟੈਪ ਕਰੋ। ਐਪਲ ਕੈਲੰਡਰ ਪ੍ਰੋਂਪਟ ਦੀ ਪਾਲਣਾ ਕਰੋ। ਮੈਕ 'ਤੇ, ਆਪਣੇ Canvas ਕੈਲੰਡਰ ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ, ਫਿਰ ਕੈਲੰਡਰ ਵਿੱਚ ਫਾਈਲ ਅਤੇ ਨਵੀਂ ਕੈਲੰਡਰ ਗਾਹਕੀ ਚੁਣੋ।",
+      "sections": [
+        {
+          "id": "iphone-setup",
+          "heading": "iPhone 'ਤੇ Canvas ਐਪ ਤੋਂ ਗਾਹਕ ਬਣੋ",
+          "paragraphs": [
+            "Canvas ਖਾਤੇ ਦੀ ਵਰਤੋਂ ਕਰੋ ਜਿੱਥੇ ਤੁਸੀਂ ਆਪਣੇ ਕੋਰਸ ਦੇਖਦੇ ਹੋ।"
+          ],
+          "steps": [
+            "Canvas ਐਪ ਖੋਲ੍ਹੋ। ਡੈਸ਼ਬੋਰਡ ਤੋਂ, ਮੀਨੂ ਖੋਲ੍ਹੋ ਅਤੇ ਸੈਟਿੰਗਾਂ 'ਤੇ ਟੈਪ ਕਰੋ।",
+            "ਕੈਲੰਡਰ ਫੀਡ ਦੇ ਗਾਹਕ ਬਣੋ 'ਤੇ ਟੈਪ ਕਰੋ। ਕੈਲੰਡਰ ਨੂੰ ਜੋੜਨ ਲਈ ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ ਪ੍ਰੋਂਪਟ ਦੀ ਪਾਲਣਾ ਕਰੋ।",
+            "ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ ਕੈਲੰਡਰਾਂ ਦੀ ਸੂਚੀ ਖੋਲ੍ਹੋ ਅਤੇ ਜਾਂਚ ਕਰੋ ਕਿ ਤੁਹਾਡਾ Canvas ਕੈਲੰਡਰ ਦਿਖਾਈ ਦੇ ਰਿਹਾ ਹੈ।"
+          ]
+        },
+        {
+          "id": "mac-setup",
+          "heading": "ਮੈਕ 'ਤੇ Canvas ਕੈਲੰਡਰ ਲਿੰਕ ਦੀ ਵਰਤੋਂ ਕਰੋ",
+          "paragraphs": [
+            "ਵੈੱਬ 'ਤੇ Canvas ਵਿੱਚ, ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ ਅਤੇ ਕੈਲੰਡਰ ਫੀਡ ਚੁਣੋ। iCal URL ਨੂੰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਇਸਨੂੰ ਨਿੱਜੀ ਰੱਖੋ।",
+            "ਮੈਕ 'ਤੇ ਕੈਲੰਡਰ ਵਿੱਚ, ਫਾਈਲ, ਫਿਰ ਨਵੀਂ ਕੈਲੰਡਰ ਗਾਹਕੀ ਚੁਣੋ। URL ਨੂੰ ਪੇਸਟ ਕਰੋ ਅਤੇ ਗਾਹਕ ਬਣੋ। ਜੇਕਰ ਤੁਸੀਂ ਉਸੇ ਐਪਲ ਖਾਤੇ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਡਿਵਾਈਸਾਂ 'ਤੇ ਕੈਲੰਡਰ ਦੇਖਣਾ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ iCloud ਨੂੰ ਟਿਕਾਣੇ ਵਜੋਂ ਚੁਣੋ।",
+            "ਤੁਸੀਂ ਆਈਫੋਨ 'ਤੇ ਵੀ ਲਿੰਕ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ। ਐਪਲ ਕੈਲੰਡਰ ਵਿੱਚ, ਕੈਲੰਡਰ ਖੋਲ੍ਹੋ, ਫਿਰ ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ ਅਤੇ ਗਾਹਕੀ ਕੈਲੰਡਰ ਸ਼ਾਮਲ ਕਰੋ ਚੁਣੋ। URL ਨੂੰ ਪੇਸਟ ਕਰੋ ਅਤੇ ਪ੍ਰੋਂਪਟ ਦੀ ਪਾਲਣਾ ਕਰੋ।"
+          ]
+        },
+        {
+          "id": "check-deadlines",
+          "heading": "ਜੇ ਆਖ਼ਰੀ ਤਾਰੀਖ ਨਹੀਂ ਦਿਖ ਰਹੀ",
+          "paragraphs": [
+            "ਜਾਂਚ ਕਰੋ ਕਿ ਗਾਹਕੀ ਵਾਲਾ ਕੈਲੰਡਰ ਦਿਖਾਈ ਦੇ ਰਿਹਾ ਹੈ ਅਤੇ ਨਿਯਤ ਮਿਤੀ Canvas ਵਿੱਚ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ। Canvas ਆਪਣੀ ਟੂ ਡੂ ਸੂਚੀ ਵਿੱਚੋਂ ਆਈਟਮਾਂ ਨੂੰ ਫੀਡ ਤੋਂ ਬਾਹਰ ਛੱਡ ਦਿੰਦਾ ਹੈ। ਅੱਜ ਦੀ ਸਮਾਂ-ਸੀਮਾ ਲਈ, ਸਮੇਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ Canvas ਵਿੱਚ ਅਸਾਈਨਮੈਂਟ ਖੋਲ੍ਹੋ।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ਕੀ ਮੈਂ ਐਪਲ ਕੈਲੰਡਰ ਤੋਂ Canvas ਦੀ ਨਿਯਤ ਮਿਤੀ ਨੂੰ ਬਦਲ ਸਕਦਾ ਹਾਂ?",
+          "answer": "ਗਾਹਕੀ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਲਈ ਹੈ। ਅਧਿਕਾਰਤ ਸਮਾਂ-ਸੀਮਾ ਦੀ ਜਾਂਚ ਕਰਨ ਅਤੇ ਆਪਣੀ ਅਸਾਈਨਮੈਂਟ ਨੂੰ ਦਰਜ ਕਰਨ ਲਈ Canvas ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+        }
+      ]
+    }
+  }
+}
