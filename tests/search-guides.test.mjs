@@ -207,6 +207,26 @@ test("localized guide indexes expose descriptive topic navigation and one card p
   }
 });
 
+test("older guide sitemap dates match the published article schema", async () => {
+  const sitemap = await read("out/sitemap.xml");
+  const planning = JSON.parse(await read("app/guides/planning-locales.json"));
+  for (const [slug, supportedLocales] of [
+    ["block-distracting-apps-until-tasks-are-done", locales],
+    ["best-productivity-app", locales],
+    ["a-deadline-is-not-a-plan", planning],
+  ]) {
+    for (const locale of supportedLocales) {
+      const route = searchGuidePath(locale, slug);
+      const html = await read(`out${route}index.html`);
+      const data = JSON.parse(html.match(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)[1]);
+      const article = data["@graph"].find(node => node["@type"] === "Article");
+      const canonical = `https://nonlate.app${route}`;
+      assert.equal(article.mainEntityOfPage, canonical);
+      assert.ok(sitemap.includes(`<loc>${canonical}</loc><lastmod>${article.dateModified}</lastmod>`), route);
+    }
+  }
+});
+
 test("all 47 indexes expose new guides in their actual language and retain old translations", async () => {
   for (const locale of locales) {
     const html = await read(`out/guides/${locale === "en" ? "" : `${locale}/`}index.html`);

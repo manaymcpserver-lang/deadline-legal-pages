@@ -9,6 +9,7 @@ import html
 import importlib.util
 import json
 import re
+from datetime import date
 from functools import cache
 from pathlib import Path
 
@@ -328,6 +329,35 @@ def build_index(locale, guides):
     path.write_text(g.render(tree))
 
 
+def article_date(path):
+    tree = g.Tree((ROOT / "out" / path.strip("/") / "index.html").read_text()).root
+    schema = next(node for node in g.descendants(tree) if node.tag == "script" and node.attrs.get("type") == "application/ld+json")
+    article = next(node for node in json.loads(g.text_content(schema))["@graph"] if node["@type"] == "Article")
+    if article["mainEntityOfPage"] != ORIGIN + path:
+        raise ValueError(f"Article date does not belong to {path}")
+    return date.fromisoformat(article["dateModified"]).isoformat()
+
+
+def update_sitemap(guides):
+    sitemap = ROOT / "out/sitemap.xml"
+    xml = sitemap.read_text()
+    dates = {route(locale): INDEX["updated"] for locale in g.LOCALES}
+    for path in re.findall(rf"<loc>{re.escape(ORIGIN)}(/guides/[^<]*)</loc>", xml):
+        if path not in dates:
+            dates[path] = article_date(path)
+    for path, modified in dates.items():
+        location = f"<loc>{ORIGIN}{path}</loc>"
+        xml, count = re.subn(
+            re.escape(location) + r"(?:\s*<lastmod>[^<]*</lastmod>)?",
+            location + f"<lastmod>{modified}</lastmod>",
+            xml,
+        )
+        if count != 1:
+            raise ValueError(f"Expected one sitemap entry for {path}")
+    entries = ''.join(f'<url><loc>{ORIGIN}{route(locale, guide["slug"])}</loc><lastmod>{guide.get("updated", guide["published"])}</lastmod></url>\n' for guide in guides for locale in guide["locales"])
+    sitemap.write_text(xml.replace('</urlset>', entries + '</urlset>'))
+
+
 def main():
     guides = load_guides()
     guides_by_slug = {guide["slug"]: guide for guide in guides}
@@ -344,19 +374,7 @@ def main():
     localize_related_links(guides_by_slug)
     for locale in g.LOCALES:
         build_index(locale, guides)
-    sitemap = ROOT / "out/sitemap.xml"
-    xml = sitemap.read_text()
-    for locale in g.LOCALES:
-        index_loc = f"<loc>{ORIGIN}{route(locale)}</loc>"
-        xml, count = re.subn(
-            re.escape(index_loc) + r"(?:\s*<lastmod>[^<]*</lastmod>)?",
-            index_loc + f'<lastmod>{INDEX["updated"]}</lastmod>',
-            xml,
-        )
-        if count != 1:
-            raise ValueError(f"Expected one sitemap entry for the guide index: {locale}")
-    entries = ''.join(f'<url><loc>{ORIGIN}{route(locale, guide["slug"])}</loc><lastmod>{guide.get("updated", guide["published"])}</lastmod></url>\n' for guide in guides for locale in guide["locales"])
-    sitemap.write_text(xml.replace('</urlset>', entries + '</urlset>'))
+    update_sitemap(guides)
     print(f'Built {sum(len(guide["locales"]) for guide in guides)} reviewed search-intent guides; linked from all 47 indexes.')
 
 
