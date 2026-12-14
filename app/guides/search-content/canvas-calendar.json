@@ -111,7 +111,7 @@
       "title": "Comment ajouter Canvas à Google Agenda",
       "description": "Synchronisez les affectations Canvas avec Google Agenda avec un lien iCal. Suivez les étapes de configuration et corrigez les affectations manquantes ou les modifications qui ne sont pas encore apparues.",
       "intro": "Un abonnement au calendrier Canvas place les événements de cours et les dates d'échéance des devoirs à côté de votre emploi du temps personnel. Configurez-le dans un navigateur d'ordinateur, puis vérifiez le même compte Google sur votre téléphone.",
-      "answer": "Ouvrez le calendrier dans Canvas et copiez l'URL du flux du calendrier. Dans Google Agenda sur un ordinateur, cliquez sur le plus à côté de Autres calendriers, choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
+      "answer": "Ouvrez le calendrier dans Canvas et copiez l'URL du flux du calendrier. Dans Google Agenda sur un ordinateur, cliquez sur le plus à côté de « Autres agendas », choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
       "sections": [
         {
           "id": "subscribe",
@@ -122,8 +122,8 @@
           "steps": [
             "Connectez-vous à Canvas sur un ordinateur. Ouvrez le calendrier à partir de la navigation principale.",
             "Sélectionnez Flux de calendrier et copiez l'URL à partir de la boîte de dialogue.",
-            "Ouvrez Google Agenda dans le compte Google que vous souhaitez utiliser. À côté de Autres calendriers, cliquez sur le plus et sélectionnez À partir de l'URL.",
-            "Collez l'URL et cliquez sur Ajouter un calendrier. Sous Autres calendriers, vérifiez que le nouveau calendrier est visible. Comparez une date d’échéance à venir avec Canvas."
+            "Ouvrez Google Agenda dans le compte Google que vous souhaitez utiliser. À côté de « Autres agendas », cliquez sur le plus et sélectionnez À partir de l'URL.",
+            "Collez l'URL et cliquez sur Ajouter un calendrier. Sous « Autres agendas », vérifiez que le nouveau calendrier est visible. Comparez une date d’échéance à venir avec Canvas."
           ]
         },
         {
@@ -345,7 +345,7 @@
       "title": "So fügen Sie Canvas zu Google Kalender hinzu",
       "description": "Synchronisieren Sie Canvas-Aufgaben mit einem iCal-Link mit Google Kalender. Befolgen Sie die Einrichtungsschritte und korrigieren Sie fehlende Zuweisungen oder Änderungen, die noch nicht angezeigt wurden.",
       "intro": "Mit einem Canvas-Kalenderabonnement werden Kursereignisse und Abgabetermine für Aufgaben neben Ihrem persönlichen Zeitplan angezeigt. Richten Sie es in einem Computerbrowser ein und überprüfen Sie dann dasselbe Google-Konto auf Ihrem Telefon.",
-      "answer": "Öffnen Sie den Kalender in Canvas und kopieren Sie die Kalender-Feed-URL. Klicken Sie in Google Kalender auf einem Computer auf das Pluszeichen neben „Andere Kalender“, wählen Sie „Von URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
+      "answer": "Öffnen Sie den Kalender in Canvas und kopieren Sie die Kalender-Feed-URL. Klicken Sie in Google Kalender auf einem Computer auf das Pluszeichen neben „Weitere Kalender“, wählen Sie „Per URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
       "sections": [
         {
           "id": "subscribe",
@@ -356,8 +356,8 @@
           "steps": [
             "Melden Sie sich auf einem Computer bei Canvas an. Öffnen Sie den Kalender über die Hauptnavigation.",
             "Wählen Sie „Kalender-Feed“ und kopieren Sie die URL aus dem Dialogfeld.",
-            "Öffnen Sie Google Kalender in dem Google-Konto, das Sie verwenden möchten. Klicken Sie neben „Andere Kalender“ auf das Pluszeichen und wählen Sie „Von URL“ aus.",
-            "Fügen Sie die URL ein und klicken Sie auf Kalender hinzufügen. Überprüfen Sie unter Andere Kalender, ob der neue Kalender sichtbar ist. Vergleichen Sie einen bevorstehenden Fälligkeitstermin mit Canvas."
+            "Öffnen Sie Google Kalender in dem Google-Konto, das Sie verwenden möchten. Klicken Sie neben „Weitere Kalender“ auf das Pluszeichen und wählen Sie „Per URL“ aus.",
+            "Fügen Sie die URL ein und klicken Sie auf Kalender hinzufügen. Überprüfen Sie unter „Weitere Kalender“, ob der neue Kalender sichtbar ist. Vergleichen Sie einen bevorstehenden Fälligkeitstermin mit Canvas."
           ]
         },
         {

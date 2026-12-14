@@ -122,7 +122,7 @@
           "id": "subscribe",
           "heading": "Ajouter un abonnement dans Google Agenda ou Calendrier d’Apple",
           "paragraphs": [
-            "Sur un ordinateur, ouvrez Google Agenda. Sélectionnez le plus à côté de Autres calendriers, choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
+            "Sur un ordinateur, ouvrez Google Agenda. Sélectionnez le plus à côté de « Autres agendas », choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
             "Sur iPhone, ouvrez Calendrier et appuyez sur Calendriers. Choisissez Ajouter un calendrier, puis Ajouter un calendrier d'abonnement. Collez le lien et suivez les instructions. Choisissez iCloud si vous souhaitez l'abonnement sur les appareils utilisant le même compte Apple."
           ]
         },
@@ -345,7 +345,7 @@
       "title": "So fügen Sie Ihren Schoology-Kalender zu Google Kalender oder Apple Kalender hinzu",
       "description": "Aktivieren Sie die Kalenderfreigabe in Schoology, kopieren Sie den iCal-Link und abonnieren Sie ihn in Google Kalender oder Apple Kalender. Erfahren Sie, was Sie überprüfen können, wenn Daten fehlen.",
       "intro": "Mit einem Kalenderabonnement können Sie Kurstermine und Veranstaltungen von Schoology in dem Kalender sehen, den Sie bereits überprüfen. Aktivieren Sie zunächst die Kalenderfreigabe im Schoology-Konto, in dem diese Ereignisse angezeigt werden.",
-      "answer": "Öffnen Sie in Schoology die Einstellungen im Menü neben Ihrem Namen. Suchen Sie nach „Ihren Schoology-Kalender teilen“, wählen Sie „Aktivieren“ und kopieren Sie den iCal-Link. Fügen Sie diesen Link über „Von URL“ in Google Kalender oder „Abonnementkalender hinzufügen“ auf dem iPhone hinzu.",
+      "answer": "Öffnen Sie in Schoology die Einstellungen im Menü neben Ihrem Namen. Suchen Sie nach „Ihren Schoology-Kalender teilen“, wählen Sie „Aktivieren“ und kopieren Sie den iCal-Link. Fügen Sie diesen Link über „Per URL“ in Google Kalender oder „Abonnementkalender hinzufügen“ auf dem iPhone hinzu.",
       "sections": [
         {
           "id": "get-link",
@@ -362,7 +362,7 @@
           "id": "subscribe",
           "heading": "Abonnieren Sie in Google Kalender oder Apple Kalender",
           "paragraphs": [
-            "Öffnen Sie auf einem Computer Google Kalender. Wählen Sie das Pluszeichen neben „Andere Kalender“, wählen Sie „Von URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
+            "Öffnen Sie auf einem Computer Google Kalender. Wählen Sie das Pluszeichen neben „Weitere Kalender“, wählen Sie „Per URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
             "Öffnen Sie auf dem iPhone den Kalender und tippen Sie auf „Kalender“. Wählen Sie „Kalender hinzufügen“ und dann „Abonnementkalender hinzufügen“. Fügen Sie den Link ein und befolgen Sie die Anweisungen. Wählen Sie iCloud, wenn Sie das Abonnement auf Geräten mit demselben Apple-Konto wünschen."
           ]
         },

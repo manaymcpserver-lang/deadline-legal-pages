@@ -9,7 +9,7 @@
   "sources": [
     {
       "label": "MoodleDocs: export and subscribe to a calendar",
-      "url": "https://docs.moodle.org/502/en/Using_Calendar#Calendar_export"
+      "url": "https://docs.moodle.org/503/en/Using_Calendar#Calendar_export"
     },
     {
       "label": "Google Calendar Help: add a calendar from a URL",
@@ -109,7 +109,7 @@
       "title": "Comment ajouter le calendrier Moodle à Google Agenda ou Outlook",
       "description": "Exportez un lien de calendrier Moodle, choisissez les événements du cours et la plage de dates, et abonnez-vous dans Google Calendar ou Outlook sur le Web.",
       "intro": "Un abonnement au calendrier Moodle vous permet de voir les dates de cours dans le calendrier que vous consultez déjà. Les types d'événements et la plage de dates que vous choisissez dans Moodle déterminent ce qui apparaît.",
-      "answer": "Dans Moodle, ouvrez le calendrier et choisissez Exporter le calendrier. Sélectionnez les événements et la période, puis récupérez l’adresse URL. Ajoutez ce lien avec À partir de l’URL dans Google Agenda ou S’abonner à partir du web dans Outlook.",
+      "answer": "Dans Moodle, ouvrez le calendrier et choisissez « Exporter le calendrier ». Sélectionnez les événements et la période, puis choisissez « Obtenir l’adresse URL ». Dans Google Agenda, utilisez « À partir de l’URL ». Dans Outlook, choisissez « S’abonner à partir du web ».",
       "sections": [
         {
           "id": "export",
@@ -127,8 +127,8 @@
           "id": "subscribe",
           "heading": "Abonnez-vous dans Google Agenda ou Outlook",
           "paragraphs": [
-            "Sur un ordinateur, ouvrez Google Agenda. Sélectionnez le plus à côté de Autres calendriers, choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
-            "Dans Outlook sur le Web, ouvrez Calendrier. Choisissez Ajouter un calendrier, puis Abonnez-vous depuis le Web. Collez le lien et confirmez."
+            "Sur un ordinateur, ouvrez Google Agenda. Sélectionnez le plus à côté de « Autres agendas », choisissez À partir de l'URL, collez le lien et ajoutez le calendrier.",
+            "Dans Outlook sur le Web, ouvrez Calendrier. Choisissez « Ajouter un calendrier », puis « S’abonner à partir du web ». Collez le lien et confirmez."
           ]
         },
         {
@@ -361,7 +361,7 @@
       "title": "So fügen Sie Ihren Moodle-Kalender zu Google Kalender oder Outlook hinzu",
       "description": "Exportieren Sie einen Moodle-Kalenderlink, wählen Sie die Kursveranstaltungen und den Datumsbereich aus und abonnieren Sie ihn in Google Kalender oder Outlook im Web.",
       "intro": "Mit einem Moodle-Kalenderabonnement können Sie Kurstermine in dem Kalender sehen, den Sie bereits überprüfen. Die Ereignistypen und der Datumsbereich, die Sie in Moodle auswählen, bestimmen, was angezeigt wird.",
-      "answer": "Öffnen Sie in Moodle den Kalender und wählen Sie Kalender exportieren. Wählen Sie die gewünschten Ereignisse und Daten aus und wählen Sie dann URL-Adresse abrufen. Fügen Sie diesen Link über „Von URL“ in Google Kalender hinzu oder „Über das Web abonnieren“ in Outlook.",
+      "answer": "Öffnen Sie in Moodle den Kalender und wählen Sie „Kalender exportieren“. Wählen Sie die Termine und den Zeitraum aus und klicken Sie auf „Kalender-URL abfragen“. Fügen Sie den Link in Google Kalender über „Per URL“ oder in Outlook über „Vom Web abonnieren“ hinzu.",
       "sections": [
         {
           "id": "export",
@@ -372,15 +372,15 @@
           "steps": [
             "Öffnen Sie den Moodle-Kalender Ihrer Schule in einem Browser und suchen Sie nach Kalender exportieren.",
             "Wählen Sie Kursveranstaltungen oder alle Veranstaltungen aus und wählen Sie dann einen Datumsbereich aus. Bei einem einwöchigen Zeitraum werden später im Semester keine Fristen angezeigt.",
-            "Wählen Sie URL-Adresse abrufen und kopieren Sie den Kalenderlink."
+            "Wählen Sie „Kalender-URL abfragen“ und kopieren Sie den Link."
           ]
         },
         {
           "id": "subscribe",
           "heading": "Abonnieren Sie in Google Kalender oder Outlook",
           "paragraphs": [
-            "Öffnen Sie auf einem Computer Google Kalender. Wählen Sie das Pluszeichen neben „Andere Kalender“, wählen Sie „Von URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
-            "Öffnen Sie in Outlook im Web den Kalender. Wählen Sie „Kalender hinzufügen“ und dann „Über das Web abonnieren“. Fügen Sie den Link ein und bestätigen Sie."
+            "Öffnen Sie auf einem Computer Google Kalender. Wählen Sie das Pluszeichen neben „Weitere Kalender“, wählen Sie „Per URL“, fügen Sie den Link ein und fügen Sie den Kalender hinzu.",
+            "Öffnen Sie in Outlook im Web den Kalender. Wählen Sie „Kalender hinzufügen“ und dann „Vom Web abonnieren“. Fügen Sie den Link ein und bestätigen Sie."
           ]
         },
         {
