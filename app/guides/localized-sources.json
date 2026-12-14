@@ -922,5 +922,15 @@
       "url": "https://community.instructure.com/zh/zh/kb/articles/661639-%E5%A6%82%E4%BD%95%E5%9C%A8%E6%88%91%E7%9A%84-ios-%E8%AE%BE%E5%A4%87%E4%B8%8A%E7%9A%84-canvas-%E5%BA%94%E7%94%A8%E4%B8%AD%E8%AE%A2%E9%98%85-canvas-%E6%97%A5%E5%8E%86",
       "label": "如何在我的 iOS 设备上的 Canvas 应用中订阅 Canvas 日历？"
     }
+  },
+  "https://docs.moodle.org/503/en/Using_Calendar#Calendar_export": {
+    "de": {
+      "url": "https://docs.moodle.org/503/de/Kalender_nutzen",
+      "label": "MoodleDocs: Moodle-Kalender exportieren"
+    },
+    "fr": {
+      "url": "https://docs.moodle.org/4x/fr/Utiliser_le_Calendrier",
+      "label": "MoodleDocs — Exporter le calendrier Moodle"
+    }
   }
 }

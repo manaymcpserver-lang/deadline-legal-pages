@@ -382,7 +382,7 @@
       "method": "Complete AI-assisted translations with author review and independent in-session review of dates, blocking, platform and break semantics. Slovenian bypass wording corrected; not native-speaker certification."
     },
     "canvas-calendar.json": {
-      "sha256": "33f70fac485e2be65ff68db642760422d1848a2a557689a0bf3873ba90f18e2e",
+      "sha256": "ff343defcb5a198af68cb817315427e622a09ab17f9abdb0afe4868bb7609b38",
       "status": "reviewed",
       "locales": [
         "en",
@@ -488,7 +488,7 @@
       ]
     },
     "blackboard-calendar.json": {
-      "sha256": "32eca2261b7b9cb03aa2fb66e04dcd7a07936ea7682b73b2b3610aa61b706d2e",
+      "sha256": "6a2df7a7f27dc6d4673a88a5462715c3a792f17219223be9bbbc08632161d718",
       "status": "reviewed",
       "locales": [
         "en",
@@ -541,7 +541,7 @@
       ]
     },
     "brightspace-calendar.json": {
-      "sha256": "ba9c78c48e7cec7658238f8647573fd1d180ca28e67c1aba3cf62be318016afa",
+      "sha256": "d5d7eaf1d9d112ae89ba603e933d258839b0b475b3cbab2a6a9a90d3c7c90e1f",
       "status": "reviewed",
       "locales": [
         "en",
@@ -594,7 +594,7 @@
       ]
     },
     "moodle-calendar.json": {
-      "sha256": "8246aa2cc512860a0d68d55c0f280ce5945289cddbdf8ab54f56e32574d5cbba",
+      "sha256": "46d72b8022f8a42a23249a191cef53c0c9e4b80f303d37fa5763a7a67226faf5",
       "status": "reviewed",
       "locales": [
         "en",
@@ -647,7 +647,7 @@
       ]
     },
     "schoology-calendar.json": {
-      "sha256": "d4b7c8674674e4e827bbf0b1f75f95f19a75731d8fadc9eb67333ce92ac5e08c",
+      "sha256": "0c24373648e12d5d9bdc53dbcbc96f5945da6ee6abfeb2aa9002a59b0d97dc46",
       "status": "reviewed",
       "locales": [
         "en",

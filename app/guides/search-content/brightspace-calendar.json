@@ -370,7 +370,7 @@
       "title": "So synchronisieren Sie den Brightspace-Kalender mit Outlook oder Google Kalender",
       "description": "Aktivieren Sie Kalender-Feeds in D2L Brightspace, wählen Sie die einzuschließenden Kurse aus und abonnieren Sie sie in Outlook im Web oder Google Kalender.",
       "intro": "Mit einem Brightspace-Kalenderabonnement werden Kursereignisse in den Kalender eingetragen, den Sie bereits überprüfen. Sie können einen bestimmten Kurs auswählen oder einen Feed verwenden, der Kalender und Aufgaben kombiniert.",
-      "answer": "Öffnen Sie im Brightspace-Kalender die Einstellungen, aktivieren Sie Kalender-Feeds und speichern Sie. Wählen Sie „Abonnieren“, wählen Sie einen Kalender aus und kopieren Sie dessen URL. Wählen Sie in Outlook im Web die Option „Aus dem Web abonnieren“ aus. Wählen Sie in Google Kalender auf einem Computer „Von URL“ aus.",
+      "answer": "Öffnen Sie im Brightspace-Kalender die Einstellungen, aktivieren Sie Kalender-Feeds und speichern Sie. Wählen Sie „Abonnieren“, wählen Sie einen Kalender aus und kopieren Sie dessen URL. Wählen Sie in Outlook im Web die Option „Vom Web abonnieren“ aus. Wählen Sie in Google Kalender auf einem Computer „Per URL“ aus.",
       "sections": [
         {
           "id": "enable-the-feed",
@@ -387,14 +387,14 @@
           "id": "set-up-outlook",
           "heading": "Synchronisieren Sie Brightspace mit Outlook",
           "paragraphs": [
-            "Öffnen Sie in Outlook im Web den Kalender, wählen Sie „Kalender hinzufügen“ und dann „Aus dem Web abonnieren“ aus. Fügen Sie die Brightspace-URL ein und bestätigen Sie. Laut Microsoft kann es mehr als 24 Stunden dauern, bis Änderungen angezeigt werden."
+            "Öffnen Sie in Outlook im Web den Kalender, wählen Sie „Kalender hinzufügen“ und dann „Vom Web abonnieren“ aus. Fügen Sie die Brightspace-URL ein und bestätigen Sie. Laut Microsoft kann es mehr als 24 Stunden dauern, bis Änderungen angezeigt werden."
           ]
         },
         {
           "id": "set-up-google",
           "heading": "Synchronisieren Sie Brightspace mit Google Kalender",
           "paragraphs": [
-            "Klicken Sie in Google Kalender auf einem Computer auf das Pluszeichen neben „Andere Kalender“. Wählen Sie „Von URL“, fügen Sie die Brightspace-URL ein und fügen Sie den Kalender hinzu. Durch einen Dateiimport erhalten Sie einen Schnappschuss. Verwenden Sie die Abonnement-URL, um spätere Änderungen zu erhalten."
+            "Klicken Sie in Google Kalender auf einem Computer auf das Pluszeichen neben „Weitere Kalender“. Wählen Sie „Per URL“, fügen Sie die Brightspace-URL ein und fügen Sie den Kalender hinzu. Durch einen Dateiimport erhalten Sie einen Schnappschuss. Verwenden Sie die Abonnement-URL, um spätere Änderungen zu erhalten."
           ]
         }
       ],
