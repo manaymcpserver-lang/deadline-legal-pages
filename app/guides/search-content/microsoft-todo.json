@@ -1,11 +1,17 @@
 {
   "slug": "microsoft-to-do-distraction-blocker",
   "published": "2026-10-27",
+  "updated": "2026-12-15",
   "related": [
     "todoist-distraction-blocker",
+    "google-tasks-distraction-blocker",
     "block-distracting-apps-until-tasks-are-done"
   ],
   "sources": [
+    {
+      "label": "Microsoft: To Do retirement and transition guidance",
+      "url": "https://support.microsoft.com/en-us/planner/to-do-to-planner"
+    },
     {
       "label": "Microsoft: My Day and suggestions",
       "url": "https://support.microsoft.com/en-us/todo/my-day-and-suggestions"
@@ -23,7 +29,7 @@
     "en": {
       "title": "Microsoft To Do distraction blocker: turn due tasks into a focus boundary",
       "description": "Connect supported Microsoft To Do tasks to Nonlate, distinguish My Day from due dates, and test deadline-aware app blocking without duplicating your lists.",
-      "intro": "A list can tell you what matters while your phone offers something easier. If Microsoft To Do already holds your work, a second manually maintained list creates more administration. Start with one dated task and check the connection before trusting it with an important deadline.",
+      "intro": "Microsoft will retire the Microsoft To Do apps on June 30, 2027. The underlying service and sync have a separate timeline. See Microsoft’s transition guidance in the sources below. A list can tell you what matters while your phone offers something easier. If Microsoft To Do already holds your work, a second manually maintained list creates more administration. Start with one dated task and check the connection before trusting it with an important deadline.",
       "answer": "Nonlate supports Microsoft To Do as a source. Connect the correct account, inspect imported dates and unfinished status, then choose distracting apps and a due-work window. Eligible unfinished tasks can trigger blocking when you open a selected app. Calendar events do not trigger blocking.",
       "sections": [
         {
@@ -69,7 +75,7 @@
     "es": {
       "title": "Bloqueador de distracciones para Microsoft To Do: tus tareas antes que las apps",
       "description": "Conecta tareas compatibles de Microsoft To Do con Nonlate, distingue Mi día del vencimiento y prueba el bloqueo sin duplicar tus listas.",
-      "intro": "Una lista muestra lo importante, pero el teléfono ofrece distracciones. Si ya organizas el trabajo en Microsoft To Do, mantener otra lista añade esfuerzo. Prueba primero una tarea con fecha antes de depender de la conexión para una entrega importante.",
+      "intro": "Microsoft retirará las aplicaciones de Microsoft To Do el 30 de junio de 2027. El servicio subyacente y la sincronización tienen un calendario distinto. Consulta la guía de transición de Microsoft en las fuentes de abajo. Una lista muestra lo importante, pero el teléfono ofrece distracciones. Si ya organizas el trabajo en Microsoft To Do, mantener otra lista añade esfuerzo. Prueba primero una tarea con fecha antes de depender de la conexión para una entrega importante.",
       "answer": "Nonlate admite Microsoft To Do como fuente. Conecta la cuenta correcta, comprueba las fechas y el estado pendiente importados y elige apps y un intervalo de vencimiento. Las tareas pendientes que cumplen los criterios pueden activar el bloqueo al abrir una app seleccionada. Los eventos del calendario no lo activan.",
       "sections": [
         {
@@ -115,7 +121,7 @@
     "fr": {
       "title": "Bloqueur de distractions pour Microsoft To Do : les tâches avant les applications",
       "description": "Connectez les tâches compatibles de Microsoft To Do à Nonlate, distinguez Ma journée des échéances et testez le blocage sans recopier vos listes.",
-      "intro": "Une liste rappelle les priorités, mais le téléphone propose des distractions. Si Microsoft To Do organise déjà votre travail, entretenir une deuxième liste ajoute des efforts. Testez une tâche datée avant de confier une échéance importante à la connexion.",
+      "intro": "Microsoft retirera les applications Microsoft To Do le 30 juin 2027. Le service et la synchronisation suivent un calendrier distinct. Consultez les consignes de transition de Microsoft dans les sources ci-dessous. Une liste rappelle les priorités, mais le téléphone propose des distractions. Si Microsoft To Do organise déjà votre travail, entretenir une deuxième liste ajoute des efforts. Testez une tâche datée avant de confier une échéance importante à la connexion.",
       "answer": "Nonlate accepte Microsoft To Do comme source. Connectez le bon compte, vérifiez dates et état inachevé importés, puis choisissez les applications et la fenêtre d’échéance. Les tâches inachevées admissibles peuvent déclencher le blocage à l’ouverture d’une application sélectionnée. Les événements du calendrier ne le déclenchent pas.",
       "sections": [
         {
@@ -161,7 +167,7 @@
     "hi": {
       "title": "Microsoft To Do के साथ ध्यान भटकाने वाले ऐप रोकें: पहले काम पूरे करें",
       "description": "Microsoft To Do के समर्थित काम Nonlate से जोड़ें, मेरा दिन और अंतिम तारीख का अंतर समझें और दोहरी सूची के बिना ब्लॉकिंग जाँचें।",
-      "intro": "सूची प्राथमिकताएँ बताती है, लेकिन फ़ोन ध्यान भटकाता है। अगर Microsoft To Do पहले से काम व्यवस्थित करता है, तो दूसरी सूची सँभालना अतिरिक्त बोझ है। महत्वपूर्ण समय-सीमा के लिए भरोसा करने से पहले तारीख वाला एक काम जाँचें।",
+      "intro": "Microsoft 30 जून 2027 को Microsoft To Do ऐप बंद कर देगा। इन ऐप के पीछे की सेवा और सिंक की समय-सीमा अलग है। नीचे दिए गए स्रोतों में Microsoft के बदलाव संबंधी निर्देश देखें। सूची प्राथमिकताएँ बताती है, लेकिन फ़ोन ध्यान भटकाता है। अगर Microsoft To Do पहले से काम व्यवस्थित करता है, तो दूसरी सूची सँभालना अतिरिक्त बोझ है। महत्वपूर्ण समय-सीमा के लिए भरोसा करने से पहले तारीख वाला एक काम जाँचें।",
       "answer": "Nonlate स्रोत के रूप में Microsoft To Do का समर्थन करता है। सही खाता जोड़ें, आयातित तारीख और अधूरी स्थिति जाँचें, फिर ऐप और देय काम की समय-सीमा चुनें। योग्य अधूरे काम चयनित ऐप खोलने पर ब्लॉकिंग सक्रिय कर सकते हैं। कैलेंडर इवेंट ऐसा नहीं करते।",
       "sections": [
         {
@@ -207,7 +213,7 @@
     "ar": {
       "title": "حظر المشتتات مع Microsoft To Do: أنجز المهام قبل فتح التطبيقات",
       "description": "اربط مهام Microsoft To Do المدعومة بتطبيق Nonlate، وميّز «يومي» عن مواعيد الاستحقاق، وجرّب الحظر دون تكرار القوائم.",
-      "intro": "توضح القائمة أولوياتك، لكن الهاتف يقدم مشتتات. إذا كنت ترتب عملك في Microsoft To Do، فصيانة قائمة ثانية تزيد العبء. اختبر مهمة واحدة مؤرخة قبل الاعتماد على الربط في موعد مهم.",
+      "intro": "ستوقف Microsoft تطبيقات Microsoft To Do في 30 يونيو 2027. وللخدمة الأساسية والمزامنة جدول زمني منفصل. راجع إرشادات الانتقال من Microsoft في المصادر أدناه. توضح القائمة أولوياتك، لكن الهاتف يقدم مشتتات. إذا كنت ترتب عملك في Microsoft To Do، فصيانة قائمة ثانية تزيد العبء. اختبر مهمة واحدة مؤرخة قبل الاعتماد على الربط في موعد مهم.",
       "answer": "يدعم Nonlate استخدام Microsoft To Do كمصدر. اربط الحساب الصحيح، وراجع التواريخ وحالة عدم الاكتمال المستوردة، ثم اختر التطبيقات ونطاق الاستحقاق. قد تُفعّل المهام غير المكتملة المؤهلة الحظر عند فتح تطبيق مختار. أحداث التقويم لا تُفعّل الحظر.",
       "sections": [
         {
@@ -253,7 +259,7 @@
     "zh-Hans": {
       "title": "Microsoft To Do 防分心指南：先处理到期任务，再打开应用",
       "description": "将受支持的 Microsoft To Do 任务连接到 Nonlate，区分“我的一天”和截止日期，无需复制清单即可测试应用拦截。",
-      "intro": "清单列出了重点，手机却不断提供分心的机会。如果你已经用 Microsoft To Do 安排工作，再维护一份清单会增加负担。先用一个带日期的任务测试连接，再用于重要的截止事项。",
+      "intro": "Microsoft 将于 2027 年 6 月 30 日停用 Microsoft To Do 应用。底层服务和同步功能有各自的停用时间安排。请参阅下方来源中的 Microsoft 迁移指南。 清单列出了重点，手机却不断提供分心的机会。如果你已经用 Microsoft To Do 安排工作，再维护一份清单会增加负担。先用一个带日期的任务测试连接，再用于重要的截止事项。",
       "answer": "Nonlate 支持将 Microsoft To Do 作为来源。连接正确账户，检查导入的日期和未完成状态，再选择应用与到期时间范围。打开所选应用时，符合条件的未完成任务可能触发拦截。日历事件不会触发拦截。",
       "sections": [
         {
@@ -299,7 +305,7 @@
     "pt-BR": {
       "title": "Bloqueador de distrações para Microsoft To Do: tarefas antes dos aplicativos",
       "description": "Conecte tarefas compatíveis do Microsoft To Do ao Nonlate, diferencie Meu Dia dos prazos e teste o bloqueio sem duplicar listas.",
-      "intro": "Uma lista mostra prioridades, mas o celular oferece distrações. Se o Microsoft To Do já organiza seu trabalho, manter outra lista dá mais trabalho. Teste primeiro uma tarefa com data antes de confiar na conexão para um prazo importante.",
+      "intro": "A Microsoft descontinuará os aplicativos do Microsoft To Do em 30 de junho de 2027. O serviço subjacente e a sincronização seguem um cronograma separado. Consulte as orientações de transição da Microsoft nas fontes abaixo. Uma lista mostra prioridades, mas o celular oferece distrações. Se o Microsoft To Do já organiza seu trabalho, manter outra lista dá mais trabalho. Teste primeiro uma tarefa com data antes de confiar na conexão para um prazo importante.",
       "answer": "O Nonlate aceita Microsoft To Do como fonte. Conecte a conta correta, confira datas e estado pendente importados e escolha aplicativos e uma janela de vencimento. Tarefas pendentes elegíveis podem acionar o bloqueio ao abrir um aplicativo selecionado. Eventos de calendário não acionam bloqueios.",
       "sections": [
         {
@@ -345,7 +351,7 @@
     "pt-PT": {
       "title": "Bloqueador de distrações para Microsoft To Do: tarefas antes das aplicações",
       "description": "Ligue tarefas compatíveis do Microsoft To Do ao Nonlate, distinga O Meu Dia dos prazos e teste o bloqueio sem duplicar listas.",
-      "intro": "Uma lista mostra prioridades, mas o telemóvel oferece distrações. Se o Microsoft To Do já organiza o seu trabalho, manter outra lista aumenta o esforço. Teste uma tarefa datada antes de confiar na ligação para um prazo importante.",
+      "intro": "A Microsoft vai descontinuar as aplicações do Microsoft To Do a 30 de junho de 2027. O serviço subjacente e a sincronização seguem um calendário distinto. Consulte as orientações de transição da Microsoft nas fontes abaixo. Uma lista mostra prioridades, mas o telemóvel oferece distrações. Se o Microsoft To Do já organiza o seu trabalho, manter outra lista aumenta o esforço. Teste uma tarefa datada antes de confiar na ligação para um prazo importante.",
       "answer": "O Nonlate aceita Microsoft To Do como fonte. Ligue a conta certa, confirme datas e estado pendente importados e escolha aplicações e uma janela de vencimento. Tarefas pendentes elegíveis podem ativar o bloqueio ao abrir uma aplicação selecionada. Eventos do calendário não o ativam.",
       "sections": [
         {
@@ -391,7 +397,7 @@
     "de": {
       "title": "Microsoft To Do mit Ablenkungssperre: fällige Aufgaben vor sozialen Apps",
       "description": "Verbinde unterstützte Microsoft-To-Do-Aufgaben mit Nonlate, unterscheide Mein Tag von Fälligkeiten und teste die Sperre ohne doppelte Listen.",
-      "intro": "Deine Liste zeigt Prioritäten, dein Handy bietet Ablenkung. Wenn Microsoft To Do deine Arbeit bereits organisiert, bedeutet eine zweite gepflegte Liste mehr Aufwand. Teste zuerst eine datierte Aufgabe, bevor du dich bei wichtigen Fristen auf die Verbindung verlässt.",
+      "intro": "Microsoft stellt die Microsoft-To-Do-Apps am 30. Juni 2027 ein. Für den zugrunde liegenden Dienst und die Synchronisierung gilt ein eigener Zeitplan. Die Hinweise von Microsoft zum Umstieg finden Sie unten in den Quellen. Deine Liste zeigt Prioritäten, dein Handy bietet Ablenkung. Wenn Microsoft To Do deine Arbeit bereits organisiert, bedeutet eine zweite gepflegte Liste mehr Aufwand. Teste zuerst eine datierte Aufgabe, bevor du dich bei wichtigen Fristen auf die Verbindung verlässt.",
       "answer": "Nonlate unterstützt Microsoft To Do als Quelle. Verbinde das richtige Konto, prüfe importierte Daten und den unerledigten Status und wähle Apps sowie ein Fälligkeitsfenster. Passende unerledigte Aufgaben können beim Öffnen einer ausgewählten App die Sperre auslösen. Kalendertermine lösen sie nicht aus.",
       "sections": [
         {
@@ -437,7 +443,7 @@
     "ja": {
       "title": "Microsoft To Doとアプリ制限：期限のあるタスクを先に進める",
       "description": "Microsoft To Doの対応タスクをNonlateに接続し、「今日の予定」と期限を区別して、リストを複製せずアプリ制限を試します。",
-      "intro": "リストで優先順位が分かっていても、スマートフォンには誘惑があります。Microsoft To Doですでに仕事を整理しているなら、別のリストの管理は負担です。重要な期限で頼る前に、日付のあるタスクを一つ試しましょう。",
+      "intro": "Microsoft は 2027 年 6 月 30 日に Microsoft To Do アプリの提供を終了します。基盤となるサービスと同期機能の終了時期は別に設定されます。下の出典にある Microsoft の移行ガイドをご確認ください。 リストで優先順位が分かっていても、スマートフォンには誘惑があります。Microsoft To Doですでに仕事を整理しているなら、別のリストの管理は負担です。重要な期限で頼る前に、日付のあるタスクを一つ試しましょう。",
       "answer": "NonlateはMicrosoft To Doをソースとしてサポートします。正しいアカウントを接続し、読み込まれた日付と未完了状態を確認して、対象アプリと期限の対象範囲を選びます。条件に合う未完了タスクは、選択したアプリを開く際に制限を作動させることがあります。カレンダーの予定は作動条件ではありません。",
       "sections": [
         {
@@ -483,7 +489,7 @@
     "id": {
       "title": "Pemblokir gangguan untuk Microsoft To Do: tugas sebelum aplikasi",
       "description": "Hubungkan tugas Microsoft To Do yang didukung ke Nonlate, bedakan Hari Saya dari tenggat, dan uji pemblokiran tanpa menggandakan daftar.",
-      "intro": "Daftar menunjukkan prioritas, tetapi ponsel menawarkan gangguan. Jika Microsoft To Do sudah mengatur pekerjaan, daftar kedua menambah perawatan. Uji satu tugas bertanggal sebelum mengandalkan koneksi untuk tenggat penting.",
+      "intro": "Microsoft akan menghentikan aplikasi Microsoft To Do pada 30 Juni 2027. Layanan yang mendasarinya dan sinkronisasi memiliki jadwal tersendiri. Lihat panduan transisi Microsoft pada sumber di bawah ini. Daftar menunjukkan prioritas, tetapi ponsel menawarkan gangguan. Jika Microsoft To Do sudah mengatur pekerjaan, daftar kedua menambah perawatan. Uji satu tugas bertanggal sebelum mengandalkan koneksi untuk tenggat penting.",
       "answer": "Nonlate mendukung Microsoft To Do sebagai sumber. Hubungkan akun yang benar, periksa tanggal dan status belum selesai yang diimpor, lalu pilih aplikasi dan rentang tenggat. Tugas belum selesai yang memenuhi syarat dapat memicu blokir saat aplikasi pilihan dibuka. Acara kalender tidak memicu blokir.",
       "sections": [
         {
@@ -529,7 +535,7 @@
     "ru": {
       "title": "Блокировка отвлекающих приложений с Microsoft To Do: сначала задачи",
       "description": "Подключите поддерживаемые задачи Microsoft To Do к Nonlate, отличайте «Мой день» от сроков и проверьте блокировку без дублирования списков.",
-      "intro": "Список показывает приоритеты, но телефон предлагает отвлечься. Если Microsoft To Do уже организует работу, второй список требует лишнего ухода. Проверьте одну задачу с датой, прежде чем доверять подключению важный срок.",
+      "intro": "Microsoft прекратит работу приложений Microsoft To Do 30 июня 2027 года. Для базовой службы и синхронизации предусмотрены отдельные сроки. Руководство Microsoft по переходу приведено в списке источников ниже. Список показывает приоритеты, но телефон предлагает отвлечься. Если Microsoft To Do уже организует работу, второй список требует лишнего ухода. Проверьте одну задачу с датой, прежде чем доверять подключению важный срок.",
       "answer": "Nonlate поддерживает Microsoft To Do как источник. Подключите нужный аккаунт, проверьте импортированные даты и незавершённое состояние, выберите приложения и окно сроков. Подходящие незавершённые задачи могут вызвать блокировку при открытии выбранного приложения. События календаря её не вызывают.",
       "sections": [
         {
@@ -575,7 +581,7 @@
     "ko": {
       "title": "Microsoft To Do와 방해 앱 차단: 먼저 기한 있는 작업부터",
       "description": "Microsoft To Do의 지원 작업을 Nonlate에 연결하고 오늘 할 일과 마감일을 구분해, 목록을 복제하지 않고 차단을 시험하세요.",
-      "intro": "목록은 우선순위를 알려 주지만 휴대폰은 다른 유혹을 줍니다. 이미 Microsoft To Do로 일을 정리한다면 두 번째 목록은 관리 부담입니다. 중요한 마감에 의존하기 전에 날짜가 있는 작업 하나로 연결을 시험하세요.",
+      "intro": "Microsoft는 2027년 6월 30일에 Microsoft To Do 앱을 종료합니다. 기반 서비스와 동기화 기능에는 별도의 일정이 적용됩니다. 아래 출처에서 Microsoft의 전환 안내를 확인하세요. 목록은 우선순위를 알려 주지만 휴대폰은 다른 유혹을 줍니다. 이미 Microsoft To Do로 일을 정리한다면 두 번째 목록은 관리 부담입니다. 중요한 마감에 의존하기 전에 날짜가 있는 작업 하나로 연결을 시험하세요.",
       "answer": "Nonlate는 Microsoft To Do를 소스로 지원합니다. 올바른 계정을 연결하고 가져온 날짜와 미완료 상태를 확인한 뒤 앱과 기한 범위를 선택하세요. 조건에 맞는 미완료 작업은 선택한 앱을 열 때 차단을 유발할 수 있습니다. 캘린더 일정은 차단을 유발하지 않습니다.",
       "sections": [
         {
@@ -621,7 +627,7 @@
     "it": {
       "title": "Blocco delle distrazioni per Microsoft To Do: prima le attività, poi le app",
       "description": "Collega le attività compatibili di Microsoft To Do a Nonlate, distingui La mia giornata dalle scadenze e prova il blocco senza duplicare elenchi.",
-      "intro": "Un elenco mostra le priorità, ma il telefono offre distrazioni. Se Microsoft To Do organizza già il lavoro, mantenere un secondo elenco richiede più impegno. Prova una singola attività datata prima di affidare una scadenza importante alla connessione.",
+      "intro": "Microsoft ritirerà le app di Microsoft To Do il 30 giugno 2027. Il servizio sottostante e la sincronizzazione seguono una tempistica separata. Consulta le indicazioni di Microsoft per la transizione nelle fonti qui sotto. Un elenco mostra le priorità, ma il telefono offre distrazioni. Se Microsoft To Do organizza già il lavoro, mantenere un secondo elenco richiede più impegno. Prova una singola attività datata prima di affidare una scadenza importante alla connessione.",
       "answer": "Nonlate supporta Microsoft To Do come origine. Collega l’account corretto, verifica date e stato incompleto importati, poi scegli app e intervallo di scadenza. Le attività incomplete idonee possono attivare il blocco aprendo un’app selezionata. Gli eventi del calendario non lo attivano.",
       "sections": [
         {
@@ -667,7 +673,7 @@
     "tr": {
       "title": "Microsoft To Do için dikkat dağıtan uygulama engelleyici: önce görevler",
       "description": "Desteklenen Microsoft To Do görevlerini Nonlate’e bağlayın, Günüm ile son tarihleri ayırın ve listeleri çoğaltmadan engellemeyi deneyin.",
-      "intro": "Liste öncelikleri gösterir, telefon ise dikkatinizi dağıtır. İşinizi zaten Microsoft To Do düzenliyorsa ikinci bir liste ek bakım gerektirir. Önemli bir son tarihte bağlantıya güvenmeden önce tarihli tek bir görevi deneyin.",
+      "intro": "Microsoft, Microsoft To Do uygulamalarını 30 Haziran 2027'de kullanımdan kaldıracak. Uygulamaların dayandığı hizmet ve eşitleme için ayrı bir takvim geçerli. Aşağıdaki kaynaklarda Microsoft'un geçiş yönergelerine bakın. Liste öncelikleri gösterir, telefon ise dikkatinizi dağıtır. İşinizi zaten Microsoft To Do düzenliyorsa ikinci bir liste ek bakım gerektirir. Önemli bir son tarihte bağlantıya güvenmeden önce tarihli tek bir görevi deneyin.",
       "answer": "Nonlate kaynak olarak Microsoft To Do’yu destekler. Doğru hesabı bağlayın, aktarılan tarihleri ve tamamlanmamış durumu kontrol edin; uygulamalar ve son tarih aralığı seçin. Uygun tamamlanmamış görevler, seçili uygulamayı açarken engellemeyi tetikleyebilir. Takvim etkinlikleri tetiklemez.",
       "sections": [
         {
@@ -713,7 +719,7 @@
     "vi": {
       "title": "Chặn xao nhãng với Microsoft To Do: làm việc trước khi mở ứng dụng",
       "description": "Kết nối tác vụ Microsoft To Do được hỗ trợ với Nonlate, phân biệt Ngày của Tôi với hạn chót và thử chặn mà không sao chép danh sách.",
-      "intro": "Danh sách cho biết ưu tiên, nhưng điện thoại lại gây xao nhãng. Nếu Microsoft To Do đã quản lý công việc, thêm danh sách thứ hai sẽ tốn công duy trì. Hãy thử một tác vụ có ngày trước khi dựa vào kết nối cho hạn chót quan trọng.",
+      "intro": "Microsoft sẽ ngừng cung cấp các ứng dụng Microsoft To Do vào ngày 30 tháng 6 năm 2027. Dịch vụ nền tảng và tính năng đồng bộ có lộ trình riêng. Hãy xem hướng dẫn chuyển đổi của Microsoft trong phần nguồn bên dưới. Danh sách cho biết ưu tiên, nhưng điện thoại lại gây xao nhãng. Nếu Microsoft To Do đã quản lý công việc, thêm danh sách thứ hai sẽ tốn công duy trì. Hãy thử một tác vụ có ngày trước khi dựa vào kết nối cho hạn chót quan trọng.",
       "answer": "Nonlate hỗ trợ Microsoft To Do làm nguồn. Kết nối đúng tài khoản, kiểm tra ngày và trạng thái chưa xong đã nhập, rồi chọn ứng dụng và khoảng thời hạn. Tác vụ chưa xong đủ điều kiện có thể kích hoạt chặn khi mở ứng dụng được chọn. Sự kiện lịch không kích hoạt chặn.",
       "sections": [
         {
@@ -759,7 +765,7 @@
     "pl": {
       "title": "Blokowanie rozpraszaczy z Microsoft To Do: zadania przed aplikacjami",
       "description": "Połącz obsługiwane zadania Microsoft To Do z Nonlate, odróżnij Mój dzień od terminów i sprawdź blokowanie bez dublowania list.",
-      "intro": "Lista pokazuje priorytety, ale telefon proponuje rozrywkę. Jeśli pracę organizujesz już w Microsoft To Do, druga lista wymaga dodatkowej obsługi. Najpierw przetestuj jedno zadanie z datą, zanim powierzysz połączeniu ważny termin.",
+      "intro": "Microsoft wycofa aplikacje Microsoft To Do 30 czerwca 2027 r. Podstawowa usługa i synchronizacja mają odrębny harmonogram. Wskazówki firmy Microsoft dotyczące przejścia znajdziesz w źródłach poniżej. Lista pokazuje priorytety, ale telefon proponuje rozrywkę. Jeśli pracę organizujesz już w Microsoft To Do, druga lista wymaga dodatkowej obsługi. Najpierw przetestuj jedno zadanie z datą, zanim powierzysz połączeniu ważny termin.",
       "answer": "Nonlate obsługuje Microsoft To Do jako źródło. Połącz właściwe konto, sprawdź zaimportowane daty i stan niewykonania, a następnie wybierz aplikacje i okno terminów. Kwalifikujące się niewykonane zadania mogą uruchamiać blokadę przy otwieraniu wybranej aplikacji. Wydarzenia kalendarza jej nie uruchamiają.",
       "sections": [
         {
@@ -805,7 +811,7 @@
     "fa": {
       "title": "مسدودسازی حواس‌پرتی با Microsoft To Do: اول کار، بعد برنامه‌ها",
       "description": "کارهای پشتیبانی‌شدهٔ Microsoft To Do را به Nonlate وصل کنید، «روز من» را از موعد جدا بدانید و بدون فهرست تکراری مسدودسازی را بیازمایید.",
-      "intro": "فهرست اولویت‌ها را نشان می‌دهد اما تلفن حواس را پرت می‌کند. اگر کارتان را در Microsoft To Do مدیریت می‌کنید، فهرست دوم نگهداری بیشتری می‌خواهد. پیش از اتکا به اتصال برای موعد مهم، یک کار تاریخ‌دار را آزمایش کنید.",
+      "intro": "مایکروسافت در ۳۰ ژوئن ۲۰۲۷ برنامه‌های Microsoft To Do را از دسترس خارج می‌کند. سرویس زیربنایی و همگام‌سازی زمان‌بندی جداگانه‌ای دارند. راهنمای انتقال مایکروسافت را در منابع زیر ببینید. فهرست اولویت‌ها را نشان می‌دهد اما تلفن حواس را پرت می‌کند. اگر کارتان را در Microsoft To Do مدیریت می‌کنید، فهرست دوم نگهداری بیشتری می‌خواهد. پیش از اتکا به اتصال برای موعد مهم، یک کار تاریخ‌دار را آزمایش کنید.",
       "answer": "Nonlate از Microsoft To Do به‌عنوان منبع پشتیبانی می‌کند. حساب درست را وصل کنید، تاریخ‌ها و وضعیت ناتمام واردشده را بررسی و برنامه‌ها و بازهٔ موعد را انتخاب کنید. کارهای ناتمام واجد شرایط ممکن است هنگام بازکردن برنامهٔ انتخابی مسدودسازی را فعال کنند. رویدادهای تقویم چنین اثری ندارند.",
       "sections": [
         {
@@ -851,7 +857,7 @@
     "th": {
       "title": "บล็อกสิ่งรบกวนร่วมกับ Microsoft To Do: ทำงานก่อนเปิดแอป",
       "description": "เชื่อมงาน Microsoft To Do ที่รองรับกับ Nonlate แยกวันของฉันออกจากวันครบกำหนด และทดสอบการบล็อกโดยไม่ต้องทำรายการซ้ำ",
-      "intro": "รายการบอกลำดับความสำคัญ แต่มือถือมีสิ่งล่อใจ หากใช้ Microsoft To Do จัดงานอยู่แล้ว รายการอีกชุดจะเพิ่มภาระดูแล ลองงานที่มีวันที่หนึ่งงานก่อนพึ่งการเชื่อมต่อกับกำหนดส่งสำคัญ",
+      "intro": "Microsoft จะยุติการให้บริการแอป Microsoft To Do ในวันที่ 30 มิถุนายน ค.ศ. 2027 บริการเบื้องหลังและการซิงค์มีกำหนดการแยกต่างหาก ดูคำแนะนำการเปลี่ยนผ่านของ Microsoft ในแหล่งข้อมูลด้านล่าง รายการบอกลำดับความสำคัญ แต่มือถือมีสิ่งล่อใจ หากใช้ Microsoft To Do จัดงานอยู่แล้ว รายการอีกชุดจะเพิ่มภาระดูแล ลองงานที่มีวันที่หนึ่งงานก่อนพึ่งการเชื่อมต่อกับกำหนดส่งสำคัญ",
       "answer": "Nonlate รองรับ Microsoft To Do เป็นแหล่งข้อมูล เชื่อมบัญชีให้ถูก ตรวจวันที่และสถานะยังไม่เสร็จที่นำเข้า แล้วเลือกแอปกับช่วงงานครบกำหนด งานค้างที่เข้าเงื่อนไขอาจกระตุ้นการบล็อกเมื่อเปิดแอปที่เลือก กิจกรรมปฏิทินไม่กระตุ้นการบล็อก",
       "sections": [
         {
@@ -897,7 +903,7 @@
     "nl": {
       "title": "Microsoft To Do met afleidingsblokkade: taken vóór sociale apps",
       "description": "Koppel ondersteunde Microsoft To Do-taken aan Nonlate, onderscheid Mijn dag van deadlines en test blokkeren zonder dubbele lijsten.",
-      "intro": "Je lijst toont prioriteiten, maar je telefoon biedt afleiding. Als Microsoft To Do je werk al organiseert, vraagt een tweede lijst extra onderhoud. Test eerst één taak met datum voordat je bij een belangrijke deadline op de koppeling vertrouwt.",
+      "intro": "Microsoft stopt op 30 juni 2027 met de Microsoft To Do-apps. Voor de onderliggende dienst en synchronisatie geldt een afzonderlijke planning. Bekijk de overstapinstructies van Microsoft in de bronnen hieronder. Je lijst toont prioriteiten, maar je telefoon biedt afleiding. Als Microsoft To Do je werk al organiseert, vraagt een tweede lijst extra onderhoud. Test eerst één taak met datum voordat je bij een belangrijke deadline op de koppeling vertrouwt.",
       "answer": "Nonlate ondersteunt Microsoft To Do als bron. Koppel het juiste account, controleer geïmporteerde datums en openstaande status en kies apps en een vervalvenster. Geschikte onvoltooide taken kunnen blokkeren wanneer je een gekozen app opent. Agenda-afspraken veroorzaken geen blokkade.",
       "sections": [
         {
@@ -943,7 +949,7 @@
     "uk": {
       "title": "Блокування відволікальних застосунків із Microsoft To Do: спочатку завдання",
       "description": "Підключіть підтримувані завдання Microsoft To Do до Nonlate, відрізняйте «Мій день» від термінів і перевірте блокування без дублювання списків.",
-      "intro": "Список показує пріоритети, але телефон пропонує відволіктися. Якщо Microsoft To Do вже впорядковує роботу, другий список потребує зайвого догляду. Перевірте одне датоване завдання, перш ніж покладатися на підключення для важливого терміну.",
+      "intro": "Microsoft припинить роботу застосунків Microsoft To Do 30 червня 2027 року. Для базової служби й синхронізації діє окремий графік. Перегляньте рекомендації Microsoft щодо переходу в джерелах нижче. Список показує пріоритети, але телефон пропонує відволіктися. Якщо Microsoft To Do вже впорядковує роботу, другий список потребує зайвого догляду. Перевірте одне датоване завдання, перш ніж покладатися на підключення для важливого терміну.",
       "answer": "Nonlate підтримує Microsoft To Do як джерело. Підключіть потрібний обліковий запис, перевірте імпортовані дати й незавершений стан, виберіть застосунки та вікно термінів. Відповідні незавершені завдання можуть викликати блокування при відкритті вибраного застосунку. Події календаря його не викликають.",
       "sections": [
         {
@@ -989,7 +995,7 @@
     "bn": {
       "title": "Microsoft To Do দিয়ে মনোযোগ নষ্ট করা অ্যাপ বন্ধ রাখুন: আগে কাজ",
       "description": "Microsoft To Do-এর সমর্থিত কাজ Nonlate-এ যুক্ত করুন, আমার দিন ও শেষ তারিখ আলাদা করুন এবং তালিকা নকল না করে ব্লকিং পরীক্ষা করুন।",
-      "intro": "তালিকা অগ্রাধিকার দেখায়, কিন্তু ফোন মনোযোগ সরায়। Microsoft To Do-তেই কাজ গোছানো থাকলে দ্বিতীয় তালিকা বাড়তি রক্ষণাবেক্ষণ। গুরুত্বপূর্ণ সময়সীমার জন্য ভরসার আগে তারিখসহ একটি কাজ পরীক্ষা করুন।",
+      "intro": "Microsoft ৩০ জুন ২০২৭-এ Microsoft To Do অ্যাপগুলো বন্ধ করবে। এর অন্তর্নিহিত পরিষেবা ও সিঙ্কের জন্য আলাদা সময়সূচি রয়েছে। নিচের উৎসগুলোতে Microsoft-এর পরিবর্তনসংক্রান্ত নির্দেশিকা দেখুন। তালিকা অগ্রাধিকার দেখায়, কিন্তু ফোন মনোযোগ সরায়। Microsoft To Do-তেই কাজ গোছানো থাকলে দ্বিতীয় তালিকা বাড়তি রক্ষণাবেক্ষণ। গুরুত্বপূর্ণ সময়সীমার জন্য ভরসার আগে তারিখসহ একটি কাজ পরীক্ষা করুন।",
       "answer": "Nonlate উৎস হিসেবে Microsoft To Do সমর্থন করে। সঠিক অ্যাকাউন্ট যুক্ত করে আমদানি করা তারিখ ও অসম্পূর্ণ অবস্থা দেখুন, তারপর অ্যাপ ও নির্ধারিত সময়ের পরিসর বাছুন। উপযুক্ত অসম্পূর্ণ কাজ নির্বাচিত অ্যাপ খোলার সময় ব্লকিং চালু করতে পারে। ক্যালেন্ডার ইভেন্ট তা করে না।",
       "sections": [
         {
@@ -1035,7 +1041,7 @@
     "ur": {
       "title": "Microsoft To Do کے ساتھ توجہ بٹانے والی ایپس روکیں: پہلے کام",
       "description": "Microsoft To Do کے معاون کام Nonlate سے جوڑیں، میرا دن اور آخری تاریخ میں فرق سمجھیں اور فہرست نقل کیے بغیر بلاکنگ آزمائیں۔",
-      "intro": "فہرست ترجیحات دکھاتی ہے، مگر فون توجہ بٹاتا ہے۔ اگر Microsoft To Do پہلے ہی کام سنبھالتا ہے تو دوسری فہرست اضافی دیکھ بھال مانگتی ہے۔ اہم آخری تاریخ کے لیے بھروسا کرنے سے پہلے ایک تاریخ والا کام آزمائیں۔",
+      "intro": "Microsoft، 30 جون 2027 کو Microsoft To Do ایپس بند کر دے گا۔ ان ایپس کے پسِ پردہ سروس اور اس کی مطابقت پذیری کا شیڈول الگ ہے۔ نیچے دیے گئے ذرائع میں Microsoft کی منتقلی سے متعلق رہنمائی دیکھیں۔ فہرست ترجیحات دکھاتی ہے، مگر فون توجہ بٹاتا ہے۔ اگر Microsoft To Do پہلے ہی کام سنبھالتا ہے تو دوسری فہرست اضافی دیکھ بھال مانگتی ہے۔ اہم آخری تاریخ کے لیے بھروسا کرنے سے پہلے ایک تاریخ والا کام آزمائیں۔",
       "answer": "Nonlate بطور ماخذ Microsoft To Do کو سپورٹ کرتا ہے۔ درست اکاؤنٹ جوڑیں، درآمد شدہ تاریخ اور نامکمل حالت دیکھیں، پھر ایپس اور مقررہ تاریخ کی حد منتخب کریں۔ موزوں نامکمل کام منتخب ایپ کھولنے پر بلاکنگ چلا سکتے ہیں۔ کیلنڈر واقعات بلاکنگ نہیں چلاتے۔",
       "sections": [
         {
@@ -1081,7 +1087,7 @@
     "ta": {
       "title": "Microsoft To Do உடன் கவனச்சிதறல் செயலிகளைத் தடுக்கவும்: முதலில் பணிகள்",
       "description": "Microsoft To Do-வின் ஆதரிக்கப்படும் பணிகளை Nonlate உடன் இணைத்து, எனது நாள் மற்றும் காலக்கெடுவை வேறுபடுத்தி, இரட்டைப் பட்டியல் இல்லாமல் தடுப்பைச் சோதிக்கவும்.",
-      "intro": "பட்டியல் முன்னுரிமையைக் காட்டினாலும் கைப்பேசி கவனத்தைச் சிதறடிக்கலாம். Microsoft To Do-வில் வேலை ஏற்கெனவே இருந்தால் மற்றொரு பட்டியல் பராமரிப்பை அதிகரிக்கும். முக்கியக் காலக்கெடுவுக்கு நம்பும் முன் தேதியுள்ள ஒரு பணியைச் சோதிக்கவும்.",
+      "intro": "2027 ஜூன் 30 அன்று Microsoft To Do செயலிகளை Microsoft நிறுத்தும். அடிப்படைச் சேவைக்கும் ஒத்திசைவுக்கும் தனிக் கால அட்டவணை உள்ளது. கீழே உள்ள ஆதாரங்களில் Microsoft வழங்கிய மாற்றத்திற்கான வழிகாட்டியைப் பார்க்கவும். பட்டியல் முன்னுரிமையைக் காட்டினாலும் கைப்பேசி கவனத்தைச் சிதறடிக்கலாம். Microsoft To Do-வில் வேலை ஏற்கெனவே இருந்தால் மற்றொரு பட்டியல் பராமரிப்பை அதிகரிக்கும். முக்கியக் காலக்கெடுவுக்கு நம்பும் முன் தேதியுள்ள ஒரு பணியைச் சோதிக்கவும்.",
       "answer": "Nonlate, Microsoft To Do-ஐ ஆதாரமாக ஆதரிக்கிறது. சரியான கணக்கை இணைத்து, இறக்குமதி தேதிகளையும் முடியாத நிலையையும் சரிபார்த்து, செயலிகளையும் காலக்கெடு வரம்பையும் தேர்ந்தெடுக்கவும். தகுதியான முடியாத பணிகள் தேர்ந்தெடுத்த செயலியைத் திறக்கும்போது தடுப்பை இயக்கலாம். நாள்காட்டி நிகழ்வுகள் தடுப்பை இயக்காது.",
       "sections": [
         {
@@ -1127,7 +1133,7 @@
     "te": {
       "title": "Microsoft To Doతో దృష్టి మళ్లించే యాప్‌లను నిరోధించండి: ముందు పనులు",
       "description": "Microsoft To Do మద్దతు ఉన్న పనులను Nonlateకు కలిపి, నా రోజు, గడువులను వేరుగా గుర్తించి, నకిలీ జాబితా లేకుండా నిరోధాన్ని పరీక్షించండి.",
-      "intro": "జాబితా ప్రాధాన్యతలు చూపుతుంది, కానీ ఫోన్ దృష్టి మళ్లిస్తుంది. Microsoft To Doలో పని ఇప్పటికే ఉంటే రెండో జాబితా అదనపు నిర్వహణ. ముఖ్యమైన గడువుకు నమ్మే ముందు తేదీ ఉన్న ఒక పనితో పరీక్షించండి.",
+      "intro": "Microsoft 2027 జూన్ 30న Microsoft To Do యాప్‌లను నిలిపివేస్తుంది. వాటికి ఆధారమైన సేవ, సింక్ కోసం వేరే కాలక్రమం ఉంది. దిగువన ఉన్న ఆధారాల్లో Microsoft మార్పు మార్గదర్శకాన్ని చూడండి. జాబితా ప్రాధాన్యతలు చూపుతుంది, కానీ ఫోన్ దృష్టి మళ్లిస్తుంది. Microsoft To Doలో పని ఇప్పటికే ఉంటే రెండో జాబితా అదనపు నిర్వహణ. ముఖ్యమైన గడువుకు నమ్మే ముందు తేదీ ఉన్న ఒక పనితో పరీక్షించండి.",
       "answer": "Nonlate మూలంగా Microsoft To Doకు మద్దతిస్తుంది. సరైన ఖాతాను కలిపి దిగుమతి తేదీలు, అసంపూర్తి స్థితి చూసి, యాప్‌లు, గడువు పరిధి ఎంచుకోండి. అర్హమైన అసంపూర్తి పనులు ఎంచుకున్న యాప్ తెరిచేటప్పుడు నిరోధాన్ని ప్రారంభించవచ్చు. క్యాలెండర్ ఈవెంట్‌లు అలా చేయవు.",
       "sections": [
         {
@@ -1173,7 +1179,7 @@
     "zh-Hant": {
       "title": "Microsoft To Do 防分心指南：先處理到期任務，再開啟應用程式",
       "description": "將支援的 Microsoft To Do 任務連接到 Nonlate，區分「我的一天」與截止日期，不必複製清單即可測試應用程式封鎖。",
-      "intro": "清單列出重點，手機卻不斷提供分心的機會。如果你已用 Microsoft To Do 安排工作，再維護一份清單會增加負擔。先用一項有日期的任務測試連線，再用於重要期限。",
+      "intro": "Microsoft 將於 2027 年 6 月 30 日停止提供 Microsoft To Do 應用程式。底層服務和同步功能另有時程。請參閱下方資料來源中的 Microsoft 轉換指南。 清單列出重點，手機卻不斷提供分心的機會。如果你已用 Microsoft To Do 安排工作，再維護一份清單會增加負擔。先用一項有日期的任務測試連線，再用於重要期限。",
       "answer": "Nonlate 支援以 Microsoft To Do 作為來源。連接正確帳戶，檢查匯入的日期與未完成狀態，再選擇應用程式及到期時間範圍。開啟所選應用程式時，符合條件的未完成任務可能觸發封鎖。行事曆事件不會觸發封鎖。",
       "sections": [
         {
@@ -1219,7 +1225,7 @@
     "he": {
       "title": "חסימת הסחות דעת עם Microsoft To Do: קודם המשימות, אחר כך האפליקציות",
       "description": "חברו משימות נתמכות של Microsoft To Do ל-Nonlate, הבדילו בין היום שלי למועדי יעד ובדקו חסימה בלי לשכפל רשימות.",
-      "intro": "הרשימה מציגה סדר עדיפויות, אבל הטלפון מציע הסחות. אם Microsoft To Do כבר מארגן את העבודה, רשימה שנייה מוסיפה תחזוקה. בדקו משימה אחת עם תאריך לפני שתסמכו על החיבור למועד חשוב.",
+      "intro": "Microsoft תפסיק להציע את האפליקציות של Microsoft To Do ב־30 ביוני 2027. לשירות שמאחורי האפליקציות ולסנכרון יש לוח זמנים נפרד. אפשר לעיין בהנחיות המעבר של Microsoft במקורות שלהלן. הרשימה מציגה סדר עדיפויות, אבל הטלפון מציע הסחות. אם Microsoft To Do כבר מארגן את העבודה, רשימה שנייה מוסיפה תחזוקה. בדקו משימה אחת עם תאריך לפני שתסמכו על החיבור למועד חשוב.",
       "answer": "Nonlate תומך ב-Microsoft To Do כמקור. חברו את החשבון הנכון, בדקו תאריכים ומצב לא הושלם שיובאו, ובחרו אפליקציות וחלון מועדים. משימות לא גמורות מתאימות עשויות להפעיל חסימה בפתיחת אפליקציה שנבחרה. אירועי יומן אינם מפעילים חסימה.",
       "sections": [
         {
@@ -1265,7 +1271,7 @@
     "fil": {
       "title": "Pangharang sa distraksiyon para sa Microsoft To Do: gawain bago mga app",
       "description": "Ikonekta ang suportadong Microsoft To Do na gawain sa Nonlate, ihiwalay ang Aking Araw sa takdang petsa, at subukan ang pagharang nang walang dobleng listahan.",
-      "intro": "Ipinapakita ng listahan ang prayoridad, pero nag-aalok ng distraksiyon ang telepono. Kung nasa Microsoft To Do na ang trabaho, dagdag na pag-aalaga ang ikalawang listahan. Subukan muna ang isang gawaing may petsa bago umasa sa koneksiyon para sa mahalagang takdang oras.",
+      "intro": "Ihihinto ng Microsoft ang mga app ng Microsoft To Do sa Hunyo 30, 2027. May hiwalay na iskedyul ang serbisyong nagpapatakbo sa mga app at ang pag-sync. Tingnan ang gabay ng Microsoft sa paglipat sa mga sanggunian sa ibaba. Ipinapakita ng listahan ang prayoridad, pero nag-aalok ng distraksiyon ang telepono. Kung nasa Microsoft To Do na ang trabaho, dagdag na pag-aalaga ang ikalawang listahan. Subukan muna ang isang gawaing may petsa bago umasa sa koneksiyon para sa mahalagang takdang oras.",
       "answer": "Sinusuportahan ng Nonlate ang Microsoft To Do bilang pinagmulan. Ikonekta ang tamang account, tingnan ang na-import na petsa at hindi tapos na katayuan, at pumili ng mga app at saklaw ng takdang petsa. Maaaring mag-trigger ng pagharang ang kwalipikadong hindi tapos na gawain kapag binuksan ang napiling app. Hindi ito tine-trigger ng mga event sa kalendaryo.",
       "sections": [
         {
@@ -1311,7 +1317,7 @@
     "cs": {
       "title": "Microsoft To Do a blokování rozptýlení: úkoly před aplikacemi",
       "description": "Propojte podporované úkoly Microsoft To Do s Nonlate, rozlište Můj den od termínů a vyzkoušejte blokování bez dvojích seznamů.",
-      "intro": "Seznam ukazuje priority, telefon však nabízí rozptýlení. Pokud už práci organizujete v Microsoft To Do, druhý seznam přidává údržbu. Než se na propojení spolehnete u důležitého termínu, otestujte jeden úkol s datem.",
+      "intro": "Microsoft ukončí aplikace Microsoft To Do 30. června 2027. Pro službu na pozadí a synchronizaci platí samostatný harmonogram. Pokyny Microsoftu k přechodu najdete ve zdrojích níže. Seznam ukazuje priority, telefon však nabízí rozptýlení. Pokud už práci organizujete v Microsoft To Do, druhý seznam přidává údržbu. Než se na propojení spolehnete u důležitého termínu, otestujte jeden úkol s datem.",
       "answer": "Nonlate podporuje Microsoft To Do jako zdroj. Připojte správný účet, ověřte importovaná data a nedokončený stav a vyberte aplikace i okno splatnosti. Způsobilé nedokončené úkoly mohou při otevření vybrané aplikace spustit blokování. Události kalendáře ho nespouštějí.",
       "sections": [
         {
@@ -1357,7 +1363,7 @@
     "sv": {
       "title": "Microsoft To Do med distraktionsblockering: uppgifter före appar",
       "description": "Anslut uppgifter från Microsoft To Do till Nonlate, skilj Min dag från förfallodatum och testa blockering utan dubbla listor.",
-      "intro": "Listan visar prioriteringar, men mobilen erbjuder distraktioner. Om Microsoft To Do redan organiserar arbetet kräver en extra lista mer underhåll. Testa en daterad uppgift innan du förlitar dig på anslutningen för en viktig deadline.",
+      "intro": "Microsoft avvecklar Microsoft To Do-apparna den 30 juni 2027. Den underliggande tjänsten och synkroniseringen följer en separat tidsplan. Se Microsofts vägledning för övergången bland källorna nedan. Listan visar prioriteringar, men mobilen erbjuder distraktioner. Om Microsoft To Do redan organiserar arbetet kräver en extra lista mer underhåll. Testa en daterad uppgift innan du förlitar dig på anslutningen för en viktig deadline.",
       "answer": "Nonlate stöder Microsoft To Do som källa. Anslut rätt konto, kontrollera importerade datum och ofärdig status och välj appar och ett förfallofönster. Lämpliga oavslutade uppgifter kan utlösa blockering när en vald app öppnas. Kalenderhändelser utlöser inte blockering.",
       "sections": [
         {
@@ -1403,7 +1409,7 @@
     "ca": {
       "title": "Bloquejador de distraccions per a Microsoft To Do: tasques abans que aplicacions",
       "description": "Connecta tasques compatibles de Microsoft To Do a Nonlate, distingeix El meu dia dels venciments i prova el bloqueig sense duplicar llistes.",
-      "intro": "La llista mostra prioritats, però el mòbil ofereix distraccions. Si Microsoft To Do ja organitza la feina, mantenir una altra llista afegeix esforç. Prova una tasca amb data abans de confiar en la connexió per a un termini important.",
+      "intro": "Microsoft retirarà les aplicacions de Microsoft To Do el 30 de juny de 2027. El servei subjacent i la sincronització segueixen un calendari diferent. Consulta les instruccions de Microsoft per a la transició a les fonts de més avall. La llista mostra prioritats, però el mòbil ofereix distraccions. Si Microsoft To Do ja organitza la feina, mantenir una altra llista afegeix esforç. Prova una tasca amb data abans de confiar en la connexió per a un termini important.",
       "answer": "Nonlate admet Microsoft To Do com a font. Connecta el compte correcte, comprova dates i estat pendent importats i tria aplicacions i un interval de venciment. Les tasques pendents elegibles poden activar el bloqueig en obrir una aplicació seleccionada. Els esdeveniments del calendari no l’activen.",
       "sections": [
         {
@@ -1449,7 +1455,7 @@
     "da": {
       "title": "Microsoft To Do med distraktionsblokering: opgaver før apps",
       "description": "Forbind understøttede Microsoft To Do-opgaver med Nonlate, skeln mellem Min dag og frister, og test blokering uden dobbelte lister.",
-      "intro": "Listen viser prioriteter, men telefonen tilbyder distraktioner. Organiserer Microsoft To Do allerede dit arbejde, kræver en ekstra liste mere vedligeholdelse. Test én dateret opgave, før du stoler på forbindelsen ved en vigtig frist.",
+      "intro": "Microsoft udfaser Microsoft To Do-appsene den 30. juni 2027. Den bagvedliggende tjeneste og synkroniseringen følger en særskilt tidsplan. Se Microsofts vejledning til overgangen i kilderne nedenfor. Listen viser prioriteter, men telefonen tilbyder distraktioner. Organiserer Microsoft To Do allerede dit arbejde, kræver en ekstra liste mere vedligeholdelse. Test én dateret opgave, før du stoler på forbindelsen ved en vigtig frist.",
       "answer": "Nonlate understøtter Microsoft To Do som kilde. Forbind den rette konto, kontrollér importerede datoer og uafsluttet status, og vælg apps og et forfaldsvindue. Relevante uafsluttede opgaver kan udløse blokering, når en valgt app åbnes. Kalenderbegivenheder udløser ikke blokering.",
       "sections": [
         {
@@ -1495,7 +1501,7 @@
     "fi": {
       "title": "Microsoft To Do ja häiriösovellusten esto: tehtävät ennen sovelluksia",
       "description": "Yhdistä tuetut Microsoft To Do -tehtävät Nonlateen, erota Oma päivä määräajoista ja kokeile estoa ilman päällekkäisiä listoja.",
-      "intro": "Lista näyttää tärkeän työn, mutta puhelin tarjoaa häiriöitä. Jos Microsoft To Do jo järjestää työsi, toinen lista lisää ylläpitoa. Kokeile ensin yhtä päivättyä tehtävää ennen tärkeän määräajan varaan luottamista.",
+      "intro": "Microsoft poistaa Microsoft To Do -sovellukset käytöstä 30. kesäkuuta 2027. Taustapalvelulla ja synkronoinnilla on erillinen aikataulu. Katso Microsoftin siirtymäohjeet alla olevista lähteistä. Lista näyttää tärkeän työn, mutta puhelin tarjoaa häiriöitä. Jos Microsoft To Do jo järjestää työsi, toinen lista lisää ylläpitoa. Kokeile ensin yhtä päivättyä tehtävää ennen tärkeän määräajan varaan luottamista.",
       "answer": "Nonlate tukee Microsoft To Do -lähdettä. Yhdistä oikea tili, tarkista tuodut päivämäärät ja keskeneräisyys sekä valitse sovellukset ja määräaikaikkuna. Ehdot täyttävät keskeneräiset tehtävät voivat käynnistää eston valittua sovellusta avattaessa. Kalenteritapahtumat eivät käynnistä estoa.",
       "sections": [
         {
@@ -1541,7 +1547,7 @@
     "el": {
       "title": "Αποκλεισμός περισπασμών με Microsoft To Do: οι εργασίες πριν από τις εφαρμογές",
       "description": "Συνδέστε υποστηριζόμενες εργασίες Microsoft To Do στο Nonlate, ξεχωρίστε την Ημέρα μου από τις προθεσμίες και δοκιμάστε τον αποκλεισμό χωρίς διπλές λίστες.",
-      "intro": "Η λίστα δείχνει προτεραιότητες, αλλά το κινητό προσφέρει περισπασμούς. Αν το Microsoft To Do οργανώνει ήδη τη δουλειά σας, μια δεύτερη λίστα αυξάνει τη συντήρηση. Δοκιμάστε μία εργασία με ημερομηνία πριν βασιστείτε στη σύνδεση για σημαντική προθεσμία.",
+      "intro": "Η Microsoft θα αποσύρει τις εφαρμογές Microsoft To Do στις 30 Ιουνίου 2027. Η υποκείμενη υπηρεσία και ο συγχρονισμός ακολουθούν ξεχωριστό χρονοδιάγραμμα. Δείτε τις οδηγίες μετάβασης της Microsoft στις πηγές παρακάτω. Η λίστα δείχνει προτεραιότητες, αλλά το κινητό προσφέρει περισπασμούς. Αν το Microsoft To Do οργανώνει ήδη τη δουλειά σας, μια δεύτερη λίστα αυξάνει τη συντήρηση. Δοκιμάστε μία εργασία με ημερομηνία πριν βασιστείτε στη σύνδεση για σημαντική προθεσμία.",
       "answer": "Το Nonlate υποστηρίζει το Microsoft To Do ως πηγή. Συνδέστε τον σωστό λογαριασμό, ελέγξτε εισαγόμενες ημερομηνίες και εκκρεμή κατάσταση και επιλέξτε εφαρμογές και παράθυρο προθεσμιών. Κατάλληλες ανολοκλήρωτες εργασίες μπορούν να ενεργοποιήσουν αποκλεισμό όταν ανοίγετε επιλεγμένη εφαρμογή. Τα συμβάντα ημερολογίου δεν τον ενεργοποιούν.",
       "sections": [
         {
@@ -1587,7 +1593,7 @@
     "hu": {
       "title": "Microsoft To Do és figyelemelterelő alkalmazások blokkolása: előbb a feladatok",
       "description": "Kapcsold a támogatott Microsoft To Do-feladatokat a Nonlate-hez, különítsd el a Mai napot a határidőktől, és próbáld ki a blokkolást dupla listák nélkül.",
-      "intro": "A lista mutatja a prioritásokat, a telefon viszont elterel. Ha már a Microsoft To Do szervezi a munkádat, egy második lista több karbantartást jelent. Fontos határidő előtt tesztelj egyetlen dátumos feladatot.",
+      "intro": "A Microsoft 2027. június 30-án megszünteti a Microsoft To Do alkalmazásokat. Az alkalmazások mögötti szolgáltatásra és a szinkronizálásra külön ütemezés vonatkozik. A Microsoft átállási útmutatóját a lenti források között találod. A lista mutatja a prioritásokat, a telefon viszont elterel. Ha már a Microsoft To Do szervezi a munkádat, egy második lista több karbantartást jelent. Fontos határidő előtt tesztelj egyetlen dátumos feladatot.",
       "answer": "A Nonlate támogatja a Microsoft To Do-forrást. Kapcsold a megfelelő fiókot, ellenőrizd az importált dátumokat és befejezetlen állapotot, majd válassz alkalmazásokat és esedékességi időablakot. A megfelelő befejezetlen feladatok blokkolhatnak egy kiválasztott alkalmazás megnyitásakor. Naptáresemények nem váltanak ki blokkolást.",
       "sections": [
         {
@@ -1633,7 +1639,7 @@
     "ms": {
       "title": "Penyekat gangguan untuk Microsoft To Do: tugasan sebelum aplikasi",
       "description": "Sambungkan tugasan Microsoft To Do yang disokong ke Nonlate, bezakan Hari Saya daripada tarikh akhir dan uji sekatan tanpa menduakan senarai.",
-      "intro": "Senarai menunjukkan keutamaan, tetapi telefon menawarkan gangguan. Jika Microsoft To Do sudah mengatur kerja, senarai kedua menambah penyelenggaraan. Uji satu tugasan bertarikh sebelum bergantung pada sambungan untuk tarikh akhir penting.",
+      "intro": "Microsoft akan menamatkan aplikasi Microsoft To Do pada 30 Jun 2027. Perkhidmatan asas dan penyegerakan mempunyai jadual yang berasingan. Lihat panduan peralihan Microsoft dalam sumber di bawah. Senarai menunjukkan keutamaan, tetapi telefon menawarkan gangguan. Jika Microsoft To Do sudah mengatur kerja, senarai kedua menambah penyelenggaraan. Uji satu tugasan bertarikh sebelum bergantung pada sambungan untuk tarikh akhir penting.",
       "answer": "Nonlate menyokong Microsoft To Do sebagai sumber. Sambungkan akaun betul, semak tarikh dan status belum selesai yang diimport, kemudian pilih aplikasi dan julat tarikh akhir. Tugasan belum selesai yang layak boleh mencetuskan sekatan apabila aplikasi pilihan dibuka. Acara kalendar tidak mencetuskannya.",
       "sections": [
         {
@@ -1679,7 +1685,7 @@
     "nb": {
       "title": "Microsoft To Do med distraksjonsblokkering: oppgaver før apper",
       "description": "Koble støttede Microsoft To Do-oppgaver til Nonlate, skill Min dag fra frister og test blokkering uten doble lister.",
-      "intro": "Listen viser prioriteringer, men telefonen tilbyr distraksjoner. Bruker du allerede Microsoft To Do, krever en ekstra liste mer vedlikehold. Test én datert oppgave før du stoler på forbindelsen ved en viktig frist.",
+      "intro": "Microsoft avvikler Microsoft To Do-appene 30. juni 2027. Den underliggende tjenesten og synkroniseringen følger en egen tidsplan. Se Microsofts veiledning for overgangen i kildene nedenfor. Listen viser prioriteringer, men telefonen tilbyr distraksjoner. Bruker du allerede Microsoft To Do, krever en ekstra liste mer vedlikehold. Test én datert oppgave før du stoler på forbindelsen ved en viktig frist.",
       "answer": "Nonlate støtter Microsoft To Do som kilde. Koble riktig konto, kontroller importerte datoer og uferdig status, og velg apper og et forfallsvindu. Kvalifiserte uferdige oppgaver kan utløse blokkering når en valgt app åpnes. Kalenderhendelser gjør ikke det.",
       "sections": [
         {
@@ -1725,7 +1731,7 @@
     "ro": {
       "title": "Microsoft To Do cu blocarea distragerilor: sarcini înaintea aplicațiilor",
       "description": "Conectează sarcinile compatibile Microsoft To Do la Nonlate, distinge Ziua mea de termene și testează blocarea fără liste duplicate.",
-      "intro": "Lista arată prioritățile, dar telefonul oferă distrageri. Dacă Microsoft To Do îți organizează deja munca, o a doua listă cere întreținere suplimentară. Testează o sarcină datată înainte să te bazezi pe conexiune pentru un termen important.",
+      "intro": "Microsoft va retrage aplicațiile Microsoft To Do pe 30 iunie 2027. Serviciul din spatele lor și sincronizarea au un calendar separat. Consultă ghidul de tranziție al Microsoft în sursele de mai jos. Lista arată prioritățile, dar telefonul oferă distrageri. Dacă Microsoft To Do îți organizează deja munca, o a doua listă cere întreținere suplimentară. Testează o sarcină datată înainte să te bazezi pe conexiune pentru un termen important.",
       "answer": "Nonlate acceptă Microsoft To Do ca sursă. Conectează contul corect, verifică datele importate și starea nefinalizată, apoi alege aplicații și o fereastră de scadență. Sarcinile nefinalizate eligibile pot declanșa blocarea la deschiderea unei aplicații selectate. Evenimentele din calendar nu o declanșează.",
       "sections": [
         {
@@ -1771,7 +1777,7 @@
     "hr": {
       "title": "Microsoft To Do s blokiranjem ometanja: zadaci prije aplikacija",
       "description": "Povežite podržane zadatke Microsoft To Do s Nonlateom, razlikujte Moj dan od rokova i isprobajte blokiranje bez dvostrukih popisa.",
-      "intro": "Popis pokazuje prioritete, ali telefon nudi ometanja. Ako Microsoft To Do već organizira posao, drugi popis traži više održavanja. Isprobajte jedan zadatak s datumom prije oslanjanja na vezu za važan rok.",
+      "intro": "Microsoft će ukinuti aplikacije Microsoft To Do 30. lipnja 2027. Pozadinska usluga i sinkronizacija imaju zaseban raspored. U izvorima u nastavku potražite Microsoftove upute za prijelaz. Popis pokazuje prioritete, ali telefon nudi ometanja. Ako Microsoft To Do već organizira posao, drugi popis traži više održavanja. Isprobajte jedan zadatak s datumom prije oslanjanja na vezu za važan rok.",
       "answer": "Nonlate podržava Microsoft To Do kao izvor. Povežite pravi račun, provjerite uvezene datume i nedovršeni status te odaberite aplikacije i prozor dospijeća. Odgovarajući nedovršeni zadaci mogu pokrenuti blokiranje pri otvaranju odabrane aplikacije. Događaji kalendara ga ne pokreću.",
       "sections": [
         {
@@ -1817,7 +1823,7 @@
     "sk": {
       "title": "Microsoft To Do a blokovanie rozptýlenia: úlohy pred aplikáciami",
       "description": "Prepojte podporované úlohy Microsoft To Do s Nonlate, odlíšte Môj deň od termínov a skúste blokovanie bez dvojitých zoznamov.",
-      "intro": "Zoznam ukazuje priority, telefón však ponúka rozptýlenie. Ak už prácu organizujete v Microsoft To Do, druhý zoznam pridáva údržbu. Pred dôležitým termínom najprv otestujte jednu úlohu s dátumom.",
+      "intro": "Microsoft ukončí aplikácie Microsoft To Do 30. júna 2027. Pre službu na pozadí a synchronizáciu platí samostatný harmonogram. Pokyny Microsoftu na prechod nájdete v zdrojoch nižšie. Zoznam ukazuje priority, telefón však ponúka rozptýlenie. Ak už prácu organizujete v Microsoft To Do, druhý zoznam pridáva údržbu. Pred dôležitým termínom najprv otestujte jednu úlohu s dátumom.",
       "answer": "Nonlate podporuje Microsoft To Do ako zdroj. Pripojte správny účet, skontrolujte importované dátumy a nedokončený stav a vyberte aplikácie aj okno splatnosti. Spôsobilé nedokončené úlohy môžu pri otvorení vybranej aplikácie spustiť blokovanie. Udalosti kalendára ho nespúšťajú.",
       "sections": [
         {
@@ -1863,7 +1869,7 @@
     "sl": {
       "title": "Microsoft To Do z blokiranjem motenj: naloge pred aplikacijami",
       "description": "Povežite podprte naloge Microsoft To Do z Nonlate, ločite Moj dan od rokov in preizkusite blokiranje brez podvojenih seznamov.",
-      "intro": "Seznam pokaže prednostne naloge, telefon pa ponuja motnje. Če delo že urejate v Microsoft To Do, dodaten seznam zahteva več vzdrževanja. Pred pomembnim rokom najprej preizkusite eno nalogo z datumom.",
+      "intro": "Microsoft bo aplikacije Microsoft To Do ukinil 30. junija 2027. Za storitev v ozadju in sinhronizacijo velja ločena časovnica. Microsoftova navodila za prehod najdete med spodnjimi viri. Seznam pokaže prednostne naloge, telefon pa ponuja motnje. Če delo že urejate v Microsoft To Do, dodaten seznam zahteva več vzdrževanja. Pred pomembnim rokom najprej preizkusite eno nalogo z datumom.",
       "answer": "Nonlate podpira Microsoft To Do kot vir. Povežite pravi račun, preverite uvožene datume in nedokončano stanje ter izberite aplikacije in okno zapadlosti. Ustrezne nedokončane naloge lahko ob odprtju izbrane aplikacije sprožijo blokiranje. Koledarski dogodki ga ne sprožijo.",
       "sections": [
         {
@@ -1909,7 +1915,7 @@
     "gu": {
       "title": "Microsoft To Do સાથે ધ્યાન ભટકાવતી ઍપ રોકો: પહેલાં કામ",
       "description": "Microsoft To Doનાં સમર્થિત કામ Nonlate સાથે જોડો, મારો દિવસ અને અંતિમ તારીખ અલગ સમજો અને બેવડી યાદી વગર બ્લોકિંગ અજમાવો.",
-      "intro": "યાદી પ્રાથમિકતા બતાવે છે, પણ ફોન ધ્યાન ભટકાવે છે. Microsoft To Do પહેલેથી કામ ગોઠવતું હોય તો બીજી યાદી વધારાની જાળવણી છે. અગત્યની મુદત માટે આધાર રાખતાં પહેલાં તારીખવાળું એક કામ તપાસો.",
+      "intro": "Microsoft 30 જૂન 2027ના રોજ Microsoft To Do ઍપ બંધ કરશે. તેની આધારભૂત સેવા અને સિંક માટે અલગ સમયપત્રક છે. નીચે આપેલા સ્રોતોમાં Microsoftની પરિવર્તન માટેની માર્ગદર્શિકા જુઓ. યાદી પ્રાથમિકતા બતાવે છે, પણ ફોન ધ્યાન ભટકાવે છે. Microsoft To Do પહેલેથી કામ ગોઠવતું હોય તો બીજી યાદી વધારાની જાળવણી છે. અગત્યની મુદત માટે આધાર રાખતાં પહેલાં તારીખવાળું એક કામ તપાસો.",
       "answer": "Nonlate સ્રોત તરીકે Microsoft To Doને સમર્થન આપે છે. સાચું ખાતું જોડો, આયાત કરેલી તારીખ અને અધૂરી સ્થિતિ તપાસો, પછી ઍપ અને નિયત કામની સમયમર્યાદા પસંદ કરો. લાયક અધૂરાં કામ પસંદ કરેલી ઍપ ખોલતાં બ્લોકિંગ શરૂ કરી શકે છે. કૅલેન્ડર ઇવેન્ટ તેમ કરતા નથી.",
       "sections": [
         {
@@ -1955,7 +1961,7 @@
     "kn": {
       "title": "Microsoft To Do ಜೊತೆ ಗಮನಭಂಗದ ಆ್ಯಪ್ ತಡೆಯಿರಿ: ಮೊದಲು ಕೆಲಸಗಳು",
       "description": "Microsoft To Doಯ ಬೆಂಬಲಿತ ಕೆಲಸಗಳನ್ನು Nonlateಗೆ ಜೋಡಿಸಿ, ನನ್ನ ದಿನ ಮತ್ತು ಗಡುವನ್ನು ಬೇರ್ಪಡಿಸಿ, ನಕಲಿ ಪಟ್ಟಿಯಿಲ್ಲದೆ ತಡೆಯುವಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ.",
-      "intro": "ಪಟ್ಟಿ ಆದ್ಯತೆ ತೋರಿಸುತ್ತದೆ, ಆದರೆ ಫೋನ್ ಗಮನ ಸೆಳೆಯುತ್ತದೆ. Microsoft To Do ಈಗಾಗಲೇ ಕೆಲಸ ಆಯೋಜಿಸುತ್ತಿದ್ದರೆ ಎರಡನೇ ಪಟ್ಟಿಯು ಹೆಚ್ಚುವರಿ ನಿರ್ವಹಣೆ. ಮುಖ್ಯ ಗಡುವಿಗೆ ನಂಬುವ ಮೊದಲು ದಿನಾಂಕವಿರುವ ಒಂದು ಕೆಲಸ ಪರೀಕ್ಷಿಸಿ.",
+      "intro": "Microsoft 2027ರ ಜೂನ್ 30ರಂದು Microsoft To Do ಆ್ಯಪ್‌ಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಿದೆ. ಅವುಗಳ ಹಿಂದಿರುವ ಸೇವೆ ಮತ್ತು ಸಿಂಕ್‌ಗೆ ಪ್ರತ್ಯೇಕ ವೇಳಾಪಟ್ಟಿ ಇದೆ. ಕೆಳಗಿನ ಮೂಲಗಳಲ್ಲಿ Microsoft ನೀಡಿರುವ ಬದಲಾವಣೆಯ ಮಾರ್ಗದರ್ಶನವನ್ನು ನೋಡಿ. ಪಟ್ಟಿ ಆದ್ಯತೆ ತೋರಿಸುತ್ತದೆ, ಆದರೆ ಫೋನ್ ಗಮನ ಸೆಳೆಯುತ್ತದೆ. Microsoft To Do ಈಗಾಗಲೇ ಕೆಲಸ ಆಯೋಜಿಸುತ್ತಿದ್ದರೆ ಎರಡನೇ ಪಟ್ಟಿಯು ಹೆಚ್ಚುವರಿ ನಿರ್ವಹಣೆ. ಮುಖ್ಯ ಗಡುವಿಗೆ ನಂಬುವ ಮೊದಲು ದಿನಾಂಕವಿರುವ ಒಂದು ಕೆಲಸ ಪರೀಕ್ಷಿಸಿ.",
       "answer": "Nonlate ಮೂಲವಾಗಿ Microsoft To Do ಬೆಂಬಲಿಸುತ್ತದೆ. ಸರಿಯಾದ ಖಾತೆ ಜೋಡಿಸಿ, ಆಮದು ದಿನಾಂಕ ಮತ್ತು ಅಪೂರ್ಣ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ, ಆ್ಯಪ್ ಹಾಗೂ ಗಡುವಿನ ವ್ಯಾಪ್ತಿ ಆಯ್ಕೆಮಾಡಿ. ಅರ್ಹ ಅಪೂರ್ಣ ಕೆಲಸಗಳು ಆಯ್ದ ಆ್ಯಪ್ ತೆರೆಯುವಾಗ ತಡೆ ಉಂಟುಮಾಡಬಹುದು. ಕ್ಯಾಲೆಂಡರ್ ಘಟನೆಗಳು ತಡೆ ಉಂಟುಮಾಡುವುದಿಲ್ಲ.",
       "sections": [
         {
@@ -2001,7 +2007,7 @@
     "ml": {
       "title": "Microsoft To Do ഉപയോഗിച്ച് ശ്രദ്ധതിരിക്കുന്ന ആപ്പുകൾ തടയാം: ആദ്യം ജോലികൾ",
       "description": "Microsoft To Doയിലെ പിന്തുണയുള്ള ജോലികൾ Nonlate-ലേക്ക് ബന്ധിപ്പിച്ച്, എന്റെ ദിവസം, അവസാന തീയതി എന്നിവ വേർതിരിച്ച്, ഇരട്ടപ്പട്ടികയില്ലാതെ തടയൽ പരീക്ഷിക്കൂ.",
-      "intro": "പട്ടിക മുൻഗണന കാണിക്കും, പക്ഷേ ഫോൺ ശ്രദ്ധ തിരിക്കും. Microsoft To Doയിൽ ജോലി ക്രമീകരിച്ചിട്ടുണ്ടെങ്കിൽ രണ്ടാമത്തെ പട്ടിക അധിക പരിപാലനമാണ്. പ്രധാന സമയപരിധിക്ക് ആശ്രയിക്കുന്നതിന് മുമ്പ് തീയതിയുള്ള ഒരു ജോലി പരിശോധിക്കൂ.",
+      "intro": "2027 ജൂൺ 30-ന് Microsoft To Do ആപ്പുകൾ Microsoft നിർത്തലാക്കും. അവയുടെ അടിസ്ഥാന സേവനത്തിനും സിങ്കിനും വേറെ സമയക്രമമാണ്. താഴെയുള്ള ഉറവിടങ്ങളിൽ Microsoft നൽകുന്ന മാറ്റത്തിനുള്ള മാർഗനിർദേശങ്ങൾ കാണുക. പട്ടിക മുൻഗണന കാണിക്കും, പക്ഷേ ഫോൺ ശ്രദ്ധ തിരിക്കും. Microsoft To Doയിൽ ജോലി ക്രമീകരിച്ചിട്ടുണ്ടെങ്കിൽ രണ്ടാമത്തെ പട്ടിക അധിക പരിപാലനമാണ്. പ്രധാന സമയപരിധിക്ക് ആശ്രയിക്കുന്നതിന് മുമ്പ് തീയതിയുള്ള ഒരു ജോലി പരിശോധിക്കൂ.",
       "answer": "Nonlate, Microsoft To Doയെ ഉറവിടമായി പിന്തുണയ്ക്കുന്നു. ശരിയായ അക്കൗണ്ട് ബന്ധിപ്പിച്ച് ഇറക്കുമതി തീയതിയും പൂർത്തിയാകാത്ത നിലയും നോക്കുക; ആപ്പുകളും അവസാന തീയതി പരിധിയും തിരഞ്ഞെടുക്കുക. യോഗ്യമായ അപൂർണ്ണ ജോലികൾ തിരഞ്ഞെടുത്ത ആപ്പ് തുറക്കുമ്പോൾ തടയൽ സജീവമാക്കാം. കലണ്ടർ സംഭവങ്ങൾ തടയൽ സജീവമാക്കില്ല.",
       "sections": [
         {
@@ -2047,7 +2053,7 @@
     "mr": {
       "title": "Microsoft To Do सोबत लक्ष विचलित करणारे अॅप रोखा: आधी कामे",
       "description": "Microsoft To Do मधील समर्थित कामे Nonlate शी जोडा, माझा दिवस आणि अंतिम तारीख वेगळी समजा व दुहेरी यादीशिवाय ब्लॉकिंग तपासा.",
-      "intro": "यादी प्राधान्य दाखवते, पण फोन लक्ष विचलित करतो. Microsoft To Do आधीच कामे सांभाळत असेल तर दुसरी यादी अतिरिक्त देखभाल वाढवते. महत्त्वाच्या मुदतीसाठी विसंबण्याआधी तारीख असलेले एक काम तपासा.",
+      "intro": "Microsoft ३० जून २०२७ रोजी Microsoft To Do अ‍ॅप्स बंद करणार आहे. या अ‍ॅप्समागील सेवा आणि सिंकसाठी स्वतंत्र वेळापत्रक आहे. या बदलासाठी Microsoft ने दिलेले मार्गदर्शन खालील स्रोतांमध्ये पाहा. यादी प्राधान्य दाखवते, पण फोन लक्ष विचलित करतो. Microsoft To Do आधीच कामे सांभाळत असेल तर दुसरी यादी अतिरिक्त देखभाल वाढवते. महत्त्वाच्या मुदतीसाठी विसंबण्याआधी तारीख असलेले एक काम तपासा.",
       "answer": "Nonlate स्रोत म्हणून Microsoft To Do समर्थित करतो. योग्य खाते जोडा, आयात केलेल्या तारखा व अपूर्ण स्थिती तपासा, मग अॅप आणि देय कामांची वेळमर्यादा निवडा. पात्र अपूर्ण कामे निवडलेले अॅप उघडताना ब्लॉकिंग सुरू करू शकतात. दिनदर्शिकेतील कार्यक्रम तसे करत नाहीत.",
       "sections": [
         {
@@ -2093,7 +2099,7 @@
     "or": {
       "title": "Microsoft To Do ସହ ଧ୍ୟାନ ଭଙ୍ଗକାରୀ ଆପ୍ ରୋକନ୍ତୁ: ପ୍ରଥମେ କାମ",
       "description": "Microsoft To Doର ସମର୍ଥିତ କାମ Nonlate ସହ ଯୋଡ଼ନ୍ତୁ, ମୋ ଦିନ ଓ ଶେଷ ତାରିଖକୁ ଅଲଗା ବୁଝନ୍ତୁ ଏବଂ ଦ୍ୱିତୀୟ ତାଲିକା ବିନା ଅବରୋଧ ପରୀକ୍ଷା କରନ୍ତୁ।",
-      "intro": "ତାଲିକା ପ୍ରାଥମିକତା ଦେଖାଏ, କିନ୍ତୁ ଫୋନ୍ ଧ୍ୟାନ ଭଙ୍ଗ କରେ। Microsoft To Doରେ କାମ ସଜାଇଥିଲେ ଦ୍ୱିତୀୟ ତାଲିକା ଅଧିକ ରକ୍ଷଣାବେକ୍ଷଣ ମାଗେ। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମୟସୀମା ପାଇଁ ଭରସା ପୂର୍ବରୁ ତାରିଖ ଥିବା ଗୋଟିଏ କାମ ପରୀକ୍ଷା କରନ୍ତୁ।",
+      "intro": "Microsoft ୩୦ ଜୁନ ୨୦୨୭ରେ Microsoft To Do ଆପ୍‌ଗୁଡ଼ିକୁ ବନ୍ଦ କରିବ। ଏହାର ମୂଳ ସେବା ଓ ସିଙ୍କ ପାଇଁ ଅଲଗା ସମୟସୂଚୀ ରହିଛି। ନିମ୍ନରେ ଦିଆଯାଇଥିବା ଉତ୍ସଗୁଡ଼ିକରେ Microsoftର ପରିବର୍ତ୍ତନ ସମ୍ବନ୍ଧୀୟ ନିର୍ଦ୍ଦେଶିକା ଦେଖନ୍ତୁ। ତାଲିକା ପ୍ରାଥମିକତା ଦେଖାଏ, କିନ୍ତୁ ଫୋନ୍ ଧ୍ୟାନ ଭଙ୍ଗ କରେ। Microsoft To Doରେ କାମ ସଜାଇଥିଲେ ଦ୍ୱିତୀୟ ତାଲିକା ଅଧିକ ରକ୍ଷଣାବେକ୍ଷଣ ମାଗେ। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମୟସୀମା ପାଇଁ ଭରସା ପୂର୍ବରୁ ତାରିଖ ଥିବା ଗୋଟିଏ କାମ ପରୀକ୍ଷା କରନ୍ତୁ।",
       "answer": "Nonlate ଉତ୍ସ ଭାବେ Microsoft To Doକୁ ସମର୍ଥନ କରେ। ଠିକ୍ ଖାତା ଯୋଡ଼ି ଆମଦାନି ତାରିଖ ଓ ଅସମ୍ପୂର୍ଣ୍ଣ ସ୍ଥିତି ଦେଖନ୍ତୁ, ତାପରେ ଆପ୍ ଓ ଧାର୍ଯ୍ୟ କାମର ସମୟ ପରିସର ବାଛନ୍ତୁ। ଯୋଗ୍ୟ ଅସମ୍ପୂର୍ଣ୍ଣ କାମ ବଛା ଆପ୍ ଖୋଲିଲେ ଅବରୋଧ ଚାଲୁ କରିପାରେ। କ୍ୟାଲେଣ୍ଡର ଘଟଣା ତାହା କରେନାହିଁ।",
       "sections": [
         {
@@ -2139,7 +2145,7 @@
     "pa": {
       "title": "Microsoft To Do ਨਾਲ ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਐਪਾਂ ਰੋਕੋ: ਪਹਿਲਾਂ ਕੰਮ",
       "description": "Microsoft To Do ਦੇ ਸਮਰਥਿਤ ਕੰਮ Nonlate ਨਾਲ ਜੋੜੋ, ਮੇਰਾ ਦਿਨ ਅਤੇ ਆਖਰੀ ਤਾਰੀਖ ਵੱਖ ਸਮਝੋ ਅਤੇ ਦੁਹਰੀ ਸੂਚੀ ਬਿਨਾਂ ਬਲਾਕਿੰਗ ਪਰਖੋ।",
-      "intro": "ਸੂਚੀ ਤਰਜੀਹਾਂ ਦਿਖਾਉਂਦੀ ਹੈ, ਪਰ ਫ਼ੋਨ ਧਿਆਨ ਭਟਕਾਉਂਦਾ ਹੈ। ਜੇ Microsoft To Do ਪਹਿਲਾਂ ਹੀ ਕੰਮ ਸੰਭਾਲਦਾ ਹੈ ਤਾਂ ਦੂਜੀ ਸੂਚੀ ਵਾਧੂ ਸੰਭਾਲ ਮੰਗਦੀ ਹੈ। ਮਹੱਤਵਪੂਰਨ ਮਿਆਦ ਲਈ ਭਰੋਸੇ ਤੋਂ ਪਹਿਲਾਂ ਤਾਰੀਖ ਵਾਲਾ ਇੱਕ ਕੰਮ ਪਰਖੋ।",
+      "intro": "Microsoft 30 ਜੂਨ 2027 ਨੂੰ Microsoft To Do ਐਪਾਂ ਬੰਦ ਕਰੇਗਾ। ਇਨ੍ਹਾਂ ਐਪਾਂ ਪਿੱਛੇ ਕੰਮ ਕਰਨ ਵਾਲੀ ਸੇਵਾ ਅਤੇ ਸਿੰਕ ਲਈ ਵੱਖਰੀ ਸਮਾਂ-ਸਾਰਣੀ ਹੈ। ਹੇਠਾਂ ਦਿੱਤੇ ਸਰੋਤਾਂ ਵਿੱਚ Microsoft ਦੀ ਬਦਲਾਅ ਬਾਰੇ ਗਾਈਡ ਵੇਖੋ। ਸੂਚੀ ਤਰਜੀਹਾਂ ਦਿਖਾਉਂਦੀ ਹੈ, ਪਰ ਫ਼ੋਨ ਧਿਆਨ ਭਟਕਾਉਂਦਾ ਹੈ। ਜੇ Microsoft To Do ਪਹਿਲਾਂ ਹੀ ਕੰਮ ਸੰਭਾਲਦਾ ਹੈ ਤਾਂ ਦੂਜੀ ਸੂਚੀ ਵਾਧੂ ਸੰਭਾਲ ਮੰਗਦੀ ਹੈ। ਮਹੱਤਵਪੂਰਨ ਮਿਆਦ ਲਈ ਭਰੋਸੇ ਤੋਂ ਪਹਿਲਾਂ ਤਾਰੀਖ ਵਾਲਾ ਇੱਕ ਕੰਮ ਪਰਖੋ।",
       "answer": "Nonlate ਸਰੋਤ ਵਜੋਂ Microsoft To Do ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ। ਸਹੀ ਖਾਤਾ ਜੋੜੋ, ਆਯਾਤ ਤਾਰੀਖ ਅਤੇ ਅਧੂਰੀ ਹਾਲਤ ਵੇਖੋ, ਫਿਰ ਐਪਾਂ ਅਤੇ ਨਿਯਤ ਕੰਮ ਦੀ ਸਮਾਂ-ਹੱਦ ਚੁਣੋ। ਯੋਗ ਅਧੂਰੇ ਕੰਮ ਚੁਣੀ ਐਪ ਖੋਲ੍ਹਣ ਵੇਲੇ ਬਲਾਕਿੰਗ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹਨ। ਕੈਲੰਡਰ ਸਮਾਗਮ ਅਜਿਹਾ ਨਹੀਂ ਕਰਦੇ।",
       "sections": [
         {

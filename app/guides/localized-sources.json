@@ -932,5 +932,23 @@
       "url": "https://docs.moodle.org/4x/fr/Utiliser_le_Calendrier",
       "label": "MoodleDocs — Exporter le calendrier Moodle"
     }
+  },
+  "https://support.microsoft.com/en-us/planner/to-do-to-planner": {
+    "de": {
+      "url": "https://support.microsoft.com/de-de/planner/to-do-to-planner",
+      "label": "Microsoft: Einstellung von To Do und Hinweise zum Umstieg"
+    },
+    "es": {
+      "url": "https://support.microsoft.com/es-es/planner/to-do-to-planner",
+      "label": "Microsoft: retirada de To Do y guía de transición"
+    },
+    "fr": {
+      "url": "https://support.microsoft.com/fr-fr/planner/to-do-to-planner",
+      "label": "Microsoft — Arrêt de To Do et consignes de transition"
+    },
+    "ja": {
+      "url": "https://support.microsoft.com/ja-jp/planner/to-do-to-planner",
+      "label": "Microsoft — To Do の提供終了と移行ガイド"
+    }
   }
 }
