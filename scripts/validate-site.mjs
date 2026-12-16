@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, extname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { searchGuideRoutes } from "./search-guide-registry.mjs";
+import { searchGuidePath, searchGuideRoutes, searchGuides } from "./search-guide-registry.mjs";
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const outRoot = join(repoRoot, "out");
@@ -208,6 +208,23 @@ check("homepage preserves the complete dual-platform blocker story", () => {
   }
   for (const id of ["moment", "product", "tasks", "integrations", "plans", "privacy", "faq", "coming-soon"]) {
     expect(new RegExp(`\\bid=["']${id}["']`).test(html), `missing #${id}`);
+  }
+});
+
+check("all homepages link to the three localized task integration guides", () => {
+  const slugs = ["google-tasks-distraction-blocker", "todoist-distraction-blocker", "microsoft-to-do-distraction-blocker"];
+  const guides = slugs.map((slug) => searchGuides.find((guide) => guide.slug === slug));
+  for (const locale of guideLocales) {
+    const home = locale === "en" ? "index.html" : `${locale}/index.html`;
+    const nav = read(home).match(/<nav\b[^>]*id="task-integration-guides"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+    expect(nav, `missing task guide navigation: ${locale}`);
+    const links = [...nav.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)];
+    expect(links.length === guides.length, `incorrect task guide count: ${locale}`);
+    for (const [index, guide] of guides.entries()) {
+      const [, href, title] = links[index];
+      expect(href === searchGuidePath(locale, guide.slug), `incorrect task guide route: ${locale} ${href}`);
+      expect(visibleText(title) === guide.locales[locale].title, `incorrect task guide title: ${locale} ${href}`);
+    }
   }
 });
 

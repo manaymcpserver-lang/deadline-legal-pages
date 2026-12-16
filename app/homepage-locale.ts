@@ -3,6 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import locales from "./guides/locales.json";
+import googleTasksGuide from "./guides/search-content/google-tasks.json";
+import todoistGuide from "./guides/search-content/todoist.json";
+import microsoftTodoGuide from "./guides/search-content/microsoft-todo.json";
 import type { WebsiteStrings } from "./components/WebsiteLocale";
 
 export const homepageLanguages = Object.fromEntries([...locales.map((code) => [code === "fil" ? "tl" : code, code === "en" ? "/" : `/${code}/`]), ["x-default", "/"]]);
@@ -23,6 +26,15 @@ export function homepageStrings(locale: string): WebsiteStrings {
   if (Object.keys(strings).length !== source.length) throw new Error(`Stale homepage translation keys: ${locale}`);
   return strings;
 }
+export function homepageTaskGuides(locale: string) {
+  const base = locale === "en" ? "/guides/" : `/guides/${locale}/`;
+  return [googleTasksGuide, todoistGuide, microsoftTodoGuide].map(({ slug, locales }) => {
+    const copy = (locales as Record<string, { title: string }>)[locale];
+    if (!copy) throw new Error(`Missing ${locale} title for task guide ${slug}`);
+    return { href: `${base}${slug}/`, title: copy.title };
+  });
+}
+
 export function homepageMetadata(locale: string): Metadata {
   const strings = homepageStrings(locale);
   const t = (key: string) => strings[key] ?? key;
