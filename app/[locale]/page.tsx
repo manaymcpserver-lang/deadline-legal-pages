@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Home from "../HomePage";
 import locales from "../guides/locales.json";
-import { homepageMetadata, homepageStrings } from "../homepage-locale";
+import { homepageMetadata, homepageStrings, homepageTaskGuides } from "../homepage-locale";
 import { WebsiteLocaleProvider } from "../components/WebsiteLocale";
 import artwork from "../homepage-artwork.json";
 
@@ -21,5 +21,5 @@ export default async function LocalizedHome({ params }: { params: Promise<{ loca
   const localizedArtwork = (artwork.assets as Record<string, import("../components/WebsiteLocale").ScreenshotMap>)[locale] ?? {};
   // Only render data belongs in the public client payload, not local provenance paths.
   const screenshots = Object.fromEntries(Object.entries(localizedArtwork).map(([slot, {src, language, kind, width, height}]) => [slot, {src, language, kind, width, height}]));
-  return <WebsiteLocaleProvider locale={locale} strings={homepageStrings(locale)} screenshots={screenshots}><Home /></WebsiteLocaleProvider>;
+  return <WebsiteLocaleProvider locale={locale} strings={homepageStrings(locale)} screenshots={screenshots}><Home taskGuides={homepageTaskGuides(locale)} /></WebsiteLocaleProvider>;
 }

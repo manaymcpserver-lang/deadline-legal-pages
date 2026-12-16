@@ -419,6 +419,11 @@ p { text-wrap: pretty; }
 .accent-lime h3 span { background: var(--lime); box-shadow: 0 0 12px var(--lime); }
 .accent-orange h3 span { background: var(--orange); box-shadow: 0 0 12px var(--orange); }
 .integration-group > div { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.integration-guides { margin-top: 18px; }
+.integration-guides h4 { font-size: 13px; }
+.integration-guides ul { display: grid; gap: 5px; margin: 6px 0 0; padding: 0; list-style: none; }
+.integration-guides a { display: block; width: fit-content; min-height: 24px; padding-block: 3px; color: var(--violet-soft); font-size: 13px; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+.integration-guides a:hover { color: var(--cyan); }
 
 .real-screens { overflow: hidden; }
 .screen-controls { margin-top: 36px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
