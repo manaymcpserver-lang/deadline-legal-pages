@@ -164,7 +164,7 @@
       ]
     },
     "todoist.json": {
-      "sha256": "423ee5006fbdc68914efa57a019ce84985c85fa1d8b3a4b1db2eae353ab8d4fd",
+      "sha256": "0e596d3479a28e0edf8cfe0d434aa2164fc2d8227e92325db67531a2195e0c60",
       "status": "reviewed",
       "locales": [
         "en",
@@ -272,7 +272,7 @@
       "method": "Complete AI-assisted translations, author and independent in-session review. All47 date paragraphs clarified against current official API: scheduled day is not the real deadline and omits time of day. Not native-speaker certification."
     },
     "microsoft-todo.json": {
-      "sha256": "b20d48708774a3151bfda259082de44fbdbfc9b8829a6d5b5e6664f08b4a7833",
+      "sha256": "c8bd2bf60846d4d7d0599f6d775be180918cbcc9da6c088b894b8e0e315c46f7",
       "status": "reviewed",
       "locales": [
         "en",
@@ -804,6 +804,60 @@
         "or",
         "pa"
       ]
+    },
+    "import-microsoft-to-do-into-todoist.json": {
+      "sha256": "9e00b61616a86bf0673747ce5a3769353358e0b9088e8e4091ce552612d5c267",
+      "status": "reviewed",
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ar",
+        "zh-Hans",
+        "pt-BR",
+        "pt-PT",
+        "de",
+        "ja",
+        "id",
+        "ru",
+        "ko",
+        "it",
+        "tr",
+        "vi",
+        "pl",
+        "fa",
+        "th",
+        "nl",
+        "uk",
+        "bn",
+        "ur",
+        "ta",
+        "te",
+        "zh-Hant",
+        "he",
+        "fil",
+        "cs",
+        "sv",
+        "ca",
+        "da",
+        "fi",
+        "el",
+        "hu",
+        "ms",
+        "nb",
+        "ro",
+        "hr",
+        "sk",
+        "sl",
+        "gu",
+        "kn",
+        "ml",
+        "mr",
+        "or",
+        "pa"
+      ],
+      "reviewedOn": "2026-12-17"
     }
   }
 }

@@ -1,0 +1,1434 @@
+{
+  "slug": "import-microsoft-to-do-into-todoist",
+  "published": "2026-12-17",
+  "related": [
+    "todoist-distraction-blocker",
+    "microsoft-to-do-distraction-blocker"
+  ],
+  "sources": [
+    {
+      "label": "Todoist’s Microsoft To Do importer",
+      "url": "https://www.todoist.com/importer/microsoft-todo"
+    },
+    {
+      "label": "Todoist Help on which task details carry over",
+      "url": "https://www.todoist.com/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO"
+    },
+    {
+      "label": "Microsoft’s To Do retirement guidance",
+      "url": "https://support.microsoft.com/en-us/planner/to-do-to-planner"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "How to import Microsoft To Do tasks into Todoist",
+      "description": "Copy selected Microsoft To Do lists to Todoist and check due dates, recurring tasks, and sharing before moving the rest.",
+      "intro": "Microsoft will retire its To Do apps on June 30, 2027. Start with one list that has a dated task and a repeating task so you can check how both show up in Todoist.",
+      "answer": "Open Todoist’s Microsoft To Do importer in a browser, sign in to both accounts, and select the list you want to copy. Check the summary email when the import finishes.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copy a test list",
+          "paragraphs": [],
+          "steps": [
+            "Start from the Todoist importer linked below. Sign in to Todoist, then use the Microsoft account that holds the list to grant read-only access.",
+            "Choose one list. Leave completed tasks selected if you want their history, then start the import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Check the copied tasks",
+          "paragraphs": [
+            "Compare a due date, a note, and a subtask with the originals. Test recurring tasks because unsupported schedules can become one-time tasks. Shared lists become personal projects, so review access before relying on them for shared work."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will later changes in Microsoft To Do appear in Todoist?",
+          "answer": "The importer makes a one-time copy and disconnects when it finishes. Importing the same list again can create duplicates."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo importar tareas de Microsoft To Do a Todoist",
+      "description": "Copia listas de Microsoft To Do a Todoist y comprueba las fechas de vencimiento, las tareas recurrentes y el acceso compartido.",
+      "intro": "Microsoft retirará sus aplicaciones de To Do el 30 de junio de 2027. Empieza con una lista que tenga una tarea con fecha y otra recurrente para ver cómo aparece cada una en Todoist.",
+      "answer": "Abre en el navegador la herramienta de importación de Microsoft To Do de Todoist, inicia sesión en ambas cuentas y elige la lista que quieras copiar. Revisa el correo de resumen al terminar.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copia una lista de prueba",
+          "paragraphs": [],
+          "steps": [
+            "Abre la herramienta de Todoist enlazada abajo. Inicia sesión en Todoist y usa la cuenta de Microsoft que contiene la lista para conceder acceso de solo lectura.",
+            "Elige una lista. Mantén seleccionadas las tareas completadas si quieres conservar su historial y empieza la importación."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Comprueba las tareas copiadas",
+          "paragraphs": [
+            "Compara una fecha de vencimiento, una nota y una subtarea con los originales. Prueba las tareas recurrentes porque las repeticiones incompatibles pueden convertirse en tareas únicas. Las listas compartidas se convierten en proyectos personales, así que comprueba el acceso antes de usarlas en equipo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Aparecerán en Todoist los cambios posteriores en Microsoft To Do?",
+          "answer": "La herramienta hace una copia puntual y se desconecta al terminar. Si vuelves a importar la misma lista, puedes crear duplicados."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Comment importer ses tâches Microsoft To Do dans Todoist",
+      "description": "Copiez vos listes Microsoft To Do dans Todoist et vérifiez les échéances, les tâches récurrentes et les droits de partage.",
+      "intro": "Microsoft retirera ses applications To Do le 30 juin 2027. Commencez par une liste contenant une tâche avec une échéance et une tâche récurrente pour voir comment elles apparaissent dans Todoist.",
+      "answer": "Ouvrez l’outil d’importation Microsoft To Do de Todoist dans un navigateur, connectez-vous aux deux comptes et choisissez la liste à copier. Consultez le courriel récapitulatif à la fin de l’importation.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copier une liste de test",
+          "paragraphs": [],
+          "steps": [
+            "Ouvrez l’outil Todoist indiqué dans les sources. Connectez-vous à Todoist, puis au compte Microsoft qui contient la liste pour autoriser l’accès en lecture seule.",
+            "Choisissez une liste. Gardez les tâches terminées sélectionnées si vous souhaitez conserver leur historique, puis lancez l’importation."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Vérifier les tâches copiées",
+          "paragraphs": [
+            "Comparez une échéance, une note et une sous-tâche avec les originales. Vérifiez les tâches récurrentes, car une fréquence incompatible peut donner une tâche ponctuelle. Les listes partagées deviennent des projets personnels. Vérifiez les droits d’accès avant de les utiliser en équipe."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Les modifications apportées ensuite dans Microsoft To Do apparaîtront-elles dans Todoist ?",
+          "answer": "L’outil effectue une copie ponctuelle et se déconnecte à la fin. Importer de nouveau la même liste peut créer des doublons."
+        }
+      ]
+    },
+    "hi": {
+      "title": "Microsoft To Do के काम Todoist में कैसे आयात करें",
+      "description": "Microsoft To Do की सूचियाँ Todoist में कॉपी करें और अंतिम तारीखें, दोहराए जाने वाले काम और साझा पहुँच जाँचें।",
+      "intro": "Microsoft अपने To Do ऐप 30 जून 2027 को बंद करेगा। पहले ऐसी एक सूची चुनें जिसमें तय तारीख वाला एक काम और दोहराया जाने वाला एक काम हो।",
+      "answer": "ब्राउज़र में Todoist का Microsoft To Do आयात टूल खोलें। दोनों खातों में साइन इन करें और कॉपी करने के लिए सूची चुनें। आयात पूरा होने पर सारांश ईमेल देखें।",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "जाँच के लिए एक सूची कॉपी करें",
+          "paragraphs": [],
+          "steps": [
+            "नीचे दिए लिंक से Todoist का आयात टूल खोलें। Todoist में साइन इन करें, फिर सूची वाले Microsoft खाते से सिर्फ़ पढ़ने की अनुमति दें।",
+            "एक सूची चुनें। पूरा किए गए कामों का इतिहास रखना है तो उन्हें चुना रहने दें, फिर आयात शुरू करें।"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "कॉपी हुए कामों की जाँच करें",
+          "paragraphs": [
+            "एक अंतिम तारीख, एक नोट और एक उपकार्य की मूल सूची से तुलना करें। दोहराए जाने वाले काम जाँचें, क्योंकि असमर्थित समय-सारणी वाले काम एक बार के काम बन सकते हैं। साझा सूचियाँ निजी प्रोजेक्ट बन जाती हैं, इसलिए टीम के साथ इस्तेमाल से पहले पहुँच जाँचें।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "क्या Microsoft To Do में बाद के बदलाव Todoist में दिखेंगे?",
+          "answer": "टूल एक बार कॉपी बनाता है और काम पूरा होने पर कनेक्शन बंद कर देता है। वही सूची दोबारा आयात करने से उसकी दूसरी प्रतियाँ बन सकती हैं।"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيفية استيراد مهام Microsoft To Do إلى Todoist",
+      "description": "انسخ قوائم Microsoft To Do إلى Todoist وتحقق من مواعيد الاستحقاق والمهام المتكررة وصلاحيات المشاركة.",
+      "intro": "ستوقف Microsoft تطبيقات To Do في 30 يونيو 2027. ابدأ بقائمة تضم مهمة لها موعد استحقاق وأخرى متكررة لترى كيف تظهران في Todoist.",
+      "answer": "افتح أداة Todoist لاستيراد مهام Microsoft To Do في المتصفح، وسجّل الدخول إلى الحسابين واختر القائمة. راجع رسالة الملخص بعد انتهاء الاستيراد.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "نسخ قائمة للتجربة",
+          "paragraphs": [],
+          "steps": [
+            "افتح أداة Todoist عبر الرابط أدناه. سجّل الدخول إلى Todoist، ثم استخدم حساب Microsoft الذي يحتوي على القائمة لمنح إذن القراءة فقط.",
+            "اختر قائمة واحدة. أبقِ المهام المكتملة محددة إذا أردت حفظ سجلها، ثم ابدأ الاستيراد."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "التحقق من المهام المنسوخة",
+          "paragraphs": [
+            "قارن موعد استحقاق وملاحظة ومهمة فرعية بالأصل. اختبر المهام المتكررة لأن الجداول غير المدعومة قد تتحول إلى مهام لمرة واحدة. تصبح القوائم المشتركة مشاريع شخصية، فتحقق من صلاحيات الوصول قبل استخدامها مع فريقك."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "هل تظهر تغييرات Microsoft To Do اللاحقة في Todoist؟",
+          "answer": "تنسخ الأداة القائمة مرة واحدة وتقطع الاتصال بعد الانتهاء. قد يؤدي استيراد القائمة نفسها مجددًا إلى إنشاء نسخ مكررة."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何将 Microsoft To Do 任务导入 Todoist",
+      "description": "把 Microsoft To Do 列表复制到 Todoist，并核对截止日期、重复任务和共享权限。",
+      "intro": "Microsoft 将于 2027 年 6 月 30 日停用 To Do 应用。先选一个包含有截止日期的任务和重复任务的列表，看看它们在 Todoist 中的显示情况。",
+      "answer": "在浏览器中打开 Todoist 的 Microsoft To Do 导入工具，登录两个账号并选择要复制的列表。导入完成后查看摘要邮件。",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "复制一个列表做测试",
+          "paragraphs": [],
+          "steps": [
+            "打开下方链接中的 Todoist 导入工具。登录 Todoist，再使用保存该列表的 Microsoft 账号授予只读权限。",
+            "选择一个列表。如果想保留已完成任务的记录，请保留相应的选项，然后开始导入。"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "核对复制的任务",
+          "paragraphs": [
+            "对照原列表检查一个截止日期、一条备注和一个子任务。检查重复任务，因为不兼容的重复规则可能会变成一次性任务。共享列表会变成个人项目，用于团队协作前请检查访问权限。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Microsoft To Do 之后的更改会出现在 Todoist 中吗？",
+          "answer": "导入工具只复制一次，完成后会断开连接。再次导入同一列表可能会生成重复任务。"
+        }
+      ]
+    },
+    "pt-BR": {
+      "title": "Como importar tarefas do Microsoft To Do para o Todoist",
+      "description": "Copie listas do Microsoft To Do para o Todoist e confira os prazos, as tarefas recorrentes e o acesso compartilhado.",
+      "intro": "A Microsoft descontinuará os aplicativos do To Do em 30 de junho de 2027. Comece com uma lista que tenha uma tarefa com prazo e outra recorrente.",
+      "answer": "Abra o importador do Microsoft To Do no Todoist pelo navegador, entre nas duas contas e selecione a lista. Confira o e-mail com o resumo ao terminar.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copie uma lista de teste",
+          "paragraphs": [],
+          "steps": [
+            "Abra o importador do Todoist no link abaixo. Entre no Todoist e use a conta da Microsoft que contém a lista para dar acesso somente de leitura.",
+            "Escolha uma lista. Mantenha selecionadas as tarefas concluídas se quiser preservar o histórico e inicie a importação."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Confira as tarefas copiadas",
+          "paragraphs": [
+            "Compare um prazo, uma nota e uma subtarefa com os originais. Teste as tarefas recorrentes, pois repetições incompatíveis podem virar tarefas únicas. Listas compartilhadas viram projetos pessoais. Confira as permissões antes de usar o projeto em equipe."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "As mudanças futuras no Microsoft To Do aparecerão no Todoist?",
+          "answer": "O importador faz uma cópia única e encerra a conexão ao terminar. Importar novamente a mesma lista pode gerar duplicatas."
+        }
+      ]
+    },
+    "pt-PT": {
+      "title": "Como importar tarefas do Microsoft To Do para o Todoist",
+      "description": "Copie listas do Microsoft To Do para o Todoist e confirme os prazos, as tarefas recorrentes e as permissões de partilha.",
+      "intro": "A Microsoft vai descontinuar as aplicações To Do a 30 de junho de 2027. Comece por uma lista com uma tarefa com prazo e outra recorrente.",
+      "answer": "Abra a ferramenta de importação do Microsoft To Do do Todoist num navegador, inicie sessão nas duas contas e selecione a lista. Consulte o resumo por e-mail quando terminar.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copiar uma lista de teste",
+          "paragraphs": [],
+          "steps": [
+            "Abra a ferramenta do Todoist na ligação abaixo. Inicie sessão no Todoist e use a conta Microsoft que contém a lista para conceder acesso só de leitura.",
+            "Escolha uma lista. Mantenha selecionadas as tarefas concluídas se quiser guardar o respetivo histórico e inicie a importação."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Verificar as tarefas copiadas",
+          "paragraphs": [
+            "Compare um prazo, uma nota e uma subtarefa com os originais. Verifique as tarefas recorrentes, pois as repetições incompatíveis podem tornar-se tarefas pontuais. As listas partilhadas passam a projetos pessoais. Confirme as permissões antes de trabalhar em equipa."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "As alterações posteriores no Microsoft To Do aparecem no Todoist?",
+          "answer": "A ferramenta faz uma única cópia e termina a ligação após a importação. Voltar a importar a mesma lista pode criar duplicados."
+        }
+      ]
+    },
+    "de": {
+      "title": "So importieren Sie Aufgaben aus Microsoft To Do in Todoist",
+      "description": "Kopieren Sie Microsoft-To-Do-Listen nach Todoist und prüfen Sie Fälligkeitstermine, wiederkehrende Aufgaben und Freigaben.",
+      "intro": "Microsoft stellt seine To-Do-Apps am 30. Juni 2027 ein. Beginnen Sie mit einer Liste, die eine Aufgabe mit Fälligkeitsdatum und eine wiederkehrende Aufgabe enthält.",
+      "answer": "Öffnen Sie das Importtool von Todoist für Microsoft To Do im Browser, melden Sie sich bei beiden Konten an und wählen Sie die zu kopierende Liste. Lesen Sie anschließend die Zusammenfassung per E-Mail.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Eine Liste probeweise kopieren",
+          "paragraphs": [],
+          "steps": [
+            "Öffnen Sie das unten verlinkte Importtool. Melden Sie sich bei Todoist an und gewähren Sie über das Microsoft-Konto mit der Liste Lesezugriff.",
+            "Wählen Sie eine Liste. Lassen Sie erledigte Aufgaben ausgewählt, wenn Sie deren Verlauf behalten möchten, und starten Sie den Import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Die kopierten Aufgaben prüfen",
+          "paragraphs": [
+            "Vergleichen Sie ein Fälligkeitsdatum, eine Notiz und eine Unteraufgabe mit den Originalen. Prüfen Sie wiederkehrende Aufgaben, denn nicht unterstützte Wiederholungen können als einmalige Aufgaben ankommen. Geteilte Listen werden zu persönlichen Projekten. Prüfen Sie den Zugriff vor der Teamarbeit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Erscheinen spätere Änderungen aus Microsoft To Do in Todoist?",
+          "answer": "Das Tool erstellt einmalig eine Kopie und trennt danach die Verbindung. Ein erneuter Import derselben Liste kann Duplikate erzeugen."
+        }
+      ]
+    },
+    "ja": {
+      "title": "Microsoft To Do のタスクを Todoist にインポートする方法",
+      "description": "Microsoft To Do のリストを Todoist にコピーし、期限や繰り返しタスク、共有権限を確認する手順を紹介します。",
+      "intro": "Microsoft は 2027 年 6 月 30 日に To Do アプリの提供を終了します。まずは期限のあるタスクと繰り返しタスクが入ったリストを 1 つ選びましょう。",
+      "answer": "ブラウザーで Todoist の Microsoft To Do インポートツールを開き、両方のアカウントにサインインしてリストを選びます。完了したら概要メールを確認してください。",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "リストを 1 つ試しにコピーする",
+          "paragraphs": [],
+          "steps": [
+            "下記のリンクから Todoist のインポートツールを開きます。Todoist にサインインし、そのリストがある Microsoft アカウントで読み取り専用アクセスを許可します。",
+            "リストを 1 つ選びます。完了済みタスクの履歴を残したい場合はその項目にチェックを入れたまま、インポートを開始します。"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "コピーしたタスクを確認する",
+          "paragraphs": [
+            "期限、メモ、サブタスクを 1 件ずつ元の内容と比較します。未対応の繰り返し設定は単発タスクになる場合があるので確認しましょう。共有リストは個人用プロジェクトになるため、共同作業を始める前にアクセス権を確認します。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "後から Microsoft To Do で行った変更は Todoist に反映されますか？",
+          "answer": "インポートツールはリストを一度だけコピーし、完了後に接続を解除します。同じリストを再びインポートすると重複することがあります。"
+        }
+      ]
+    },
+    "id": {
+      "title": "Cara mengimpor tugas Microsoft To Do ke Todoist",
+      "description": "Salin daftar Microsoft To Do ke Todoist dan periksa tenggat, tugas berulang, serta akses berbagi.",
+      "intro": "Microsoft akan menghentikan aplikasi To Do pada 30 Juni 2027. Mulailah dengan satu daftar yang berisi tugas bertenggat dan tugas berulang.",
+      "answer": "Buka alat impor Microsoft To Do dari Todoist di browser, masuk ke kedua akun, lalu pilih daftar yang ingin disalin. Periksa email ringkasan setelah selesai.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Salin satu daftar untuk uji coba",
+          "paragraphs": [],
+          "steps": [
+            "Buka alat impor Todoist melalui tautan di bawah ini. Masuk ke Todoist, lalu gunakan akun Microsoft yang menyimpan daftar untuk memberikan akses baca saja.",
+            "Pilih satu daftar. Biarkan tugas yang telah selesai tetap dipilih jika ingin menyimpan riwayatnya, lalu mulai impor."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Periksa tugas yang disalin",
+          "paragraphs": [
+            "Bandingkan satu tenggat, satu catatan, dan satu subtugas dengan aslinya. Periksa tugas berulang karena jadwal yang tidak didukung dapat menjadi tugas sekali jalan. Daftar bersama menjadi proyek pribadi, jadi periksa akses sebelum bekerja bersama tim."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Apakah perubahan berikutnya di Microsoft To Do akan muncul di Todoist?",
+          "answer": "Alat impor membuat salinan satu kali lalu memutus sambungan. Mengimpor ulang daftar yang sama dapat membuat duplikat."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как импортировать задачи из Microsoft To Do в Todoist",
+      "description": "Скопируйте списки Microsoft To Do в Todoist и проверьте сроки, повторяющиеся задачи и общий доступ.",
+      "intro": "Microsoft прекратит работу приложений To Do 30 июня 2027 года. Начните со списка, где есть задача со сроком и повторяющаяся задача.",
+      "answer": "Откройте в браузере инструмент импорта Microsoft To Do от Todoist, войдите в оба аккаунта и выберите список. После импорта проверьте письмо с итогами.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Скопируйте один список для проверки",
+          "paragraphs": [],
+          "steps": [
+            "Откройте инструмент импорта по ссылке ниже. Войдите в Todoist и используйте аккаунт Microsoft с нужным списком, чтобы предоставить доступ на чтение.",
+            "Выберите один список. Оставьте завершённые задачи отмеченными, если хотите сохранить их историю, и запустите импорт."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Проверьте скопированные задачи",
+          "paragraphs": [
+            "Сверьте с оригиналами срок, заметку и подзадачу. Проверьте повторяющиеся задачи. Если расписание не поддерживается, задача может стать разовой. Общие списки становятся личными проектами. Проверьте доступ, прежде чем работать вместе."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Появятся ли в Todoist последующие изменения из Microsoft To Do?",
+          "answer": "Импорт создаёт разовую копию, после чего связь отключается. Повторный импорт списка может создать дубликаты."
+        }
+      ]
+    },
+    "ko": {
+      "title": "Microsoft To Do 작업을 Todoist로 가져오는 방법",
+      "description": "Microsoft To Do 목록을 Todoist로 복사하고 마감일, 반복 작업, 공유 권한을 확인하세요.",
+      "intro": "Microsoft는 2027년 6월 30일에 To Do 앱을 종료합니다. 마감일이 있는 작업과 반복 작업이 모두 들어 있는 목록 하나로 시작하세요.",
+      "answer": "브라우저에서 Todoist의 Microsoft To Do 가져오기 도구를 열고 두 계정에 로그인한 뒤 복사할 목록을 선택하세요. 가져오기가 끝나면 요약 이메일을 확인하세요.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "테스트용 목록 하나 복사하기",
+          "paragraphs": [],
+          "steps": [
+            "아래 링크에서 Todoist 가져오기 도구를 여세요. Todoist에 로그인한 다음 목록을 보유한 Microsoft 계정으로 읽기 전용 액세스를 허용하세요.",
+            "목록 하나를 선택하세요. 완료 내역을 남기려면 완료된 작업을 선택한 상태로 가져오기를 시작하세요."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "복사된 작업 확인하기",
+          "paragraphs": [
+            "마감일, 메모, 하위 작업을 하나씩 원본과 비교하세요. 지원되지 않는 반복 일정은 일회성 작업이 될 수 있으므로 반복 작업을 점검하세요. 공유 목록은 개인 프로젝트로 바뀌니 함께 사용하기 전에 접근 권한을 확인하세요."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "나중에 Microsoft To Do에서 변경한 내용도 Todoist에 표시되나요?",
+          "answer": "가져오기 도구는 한 번만 복사하고 완료 후 연결을 해제합니다. 같은 목록을 다시 가져오면 작업이 중복될 수 있습니다."
+        }
+      ]
+    },
+    "it": {
+      "title": "Come importare le attività da Microsoft To Do a Todoist",
+      "description": "Copia gli elenchi di Microsoft To Do in Todoist e controlla scadenze, attività ricorrenti e accesso condiviso.",
+      "intro": "Microsoft ritirerà le app To Do il 30 giugno 2027. Inizia con un elenco che contenga un’attività con scadenza e una ricorrente.",
+      "answer": "Apri nel browser lo strumento di Todoist per importare da Microsoft To Do, accedi a entrambi gli account e scegli l’elenco. Controlla l’e-mail di riepilogo al termine.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copia un elenco di prova",
+          "paragraphs": [],
+          "steps": [
+            "Apri lo strumento di Todoist dal link qui sotto. Accedi a Todoist, poi usa l’account Microsoft che contiene l’elenco per concedere l’accesso in sola lettura.",
+            "Scegli un elenco. Lascia selezionate le attività completate se vuoi conservarne la cronologia e avvia l’importazione."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Verifica le attività copiate",
+          "paragraphs": [
+            "Confronta con gli originali una scadenza, una nota e una sottoattività. Controlla le ricorrenze, perché quelle incompatibili possono diventare attività singole. Gli elenchi condivisi diventano progetti personali. Verifica l’accesso prima di usarli in gruppo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Le modifiche successive in Microsoft To Do appariranno in Todoist?",
+          "answer": "Lo strumento crea una copia una tantum e si scollega al termine. Importare di nuovo lo stesso elenco può creare duplicati."
+        }
+      ]
+    },
+    "tr": {
+      "title": "Microsoft To Do görevleri Todoist'e nasıl aktarılır?",
+      "description": "Microsoft To Do listelerini Todoist'e kopyalayın ve bitiş tarihlerini, yinelenen görevleri ve paylaşım izinlerini kontrol edin.",
+      "intro": "Microsoft, To Do uygulamalarını 30 Haziran 2027'de kullanımdan kaldıracak. Bitiş tarihli bir görev ve yinelenen bir görev içeren tek bir listeyle başlayın.",
+      "answer": "Tarayıcıda Todoist'in Microsoft To Do içe aktarma aracını açın, iki hesabınızda da oturum açın ve listeyi seçin. İşlem bitince özet e-postasına bakın.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Test için bir liste kopyalayın",
+          "paragraphs": [],
+          "steps": [
+            "Aşağıdaki bağlantıdan Todoist aracını açın. Todoist'te oturum açın, ardından listeyi barındıran Microsoft hesabıyla salt okunur erişim izni verin.",
+            "Bir liste seçin. Geçmişi korumak istiyorsanız tamamlanmış görevleri seçili bırakın ve aktarımı başlatın."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Kopyalanan görevleri kontrol edin",
+          "paragraphs": [
+            "Bir bitiş tarihini, bir notu ve bir alt görevi asıllarıyla karşılaştırın. Desteklenmeyen tekrarlar tek seferlik görevlere dönüşebileceği için yinelenen görevleri sınayın. Paylaşılan listeler kişisel projelere dönüşür. Ekipçe kullanmadan önce erişimi kontrol edin."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Microsoft To Do'daki sonraki değişiklikler Todoist'te görünür mü?",
+          "answer": "Araç tek seferlik bir kopya oluşturur ve işlem bitince bağlantıyı keser. Aynı listeyi tekrar aktarmak yinelenen kopyalar oluşturabilir."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách nhập công việc từ Microsoft To Do vào Todoist",
+      "description": "Sao chép danh sách Microsoft To Do sang Todoist và kiểm tra hạn chót, công việc lặp lại cùng quyền chia sẻ.",
+      "intro": "Microsoft sẽ ngừng cung cấp ứng dụng To Do vào ngày 30 tháng 6 năm 2027. Hãy bắt đầu với một danh sách có một công việc có hạn chót và một công việc lặp lại.",
+      "answer": "Mở công cụ nhập Microsoft To Do của Todoist trong trình duyệt, đăng nhập vào cả hai tài khoản và chọn danh sách. Kiểm tra email tóm tắt khi hoàn tất.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Sao chép một danh sách để thử",
+          "paragraphs": [],
+          "steps": [
+            "Mở công cụ nhập của Todoist qua liên kết bên dưới. Đăng nhập vào Todoist, rồi dùng tài khoản Microsoft chứa danh sách để cấp quyền chỉ đọc.",
+            "Chọn một danh sách. Giữ tùy chọn nhập các công việc đã hoàn thành nếu cần lưu lịch sử, rồi bắt đầu nhập."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Kiểm tra các công việc đã sao chép",
+          "paragraphs": [
+            "Đối chiếu một hạn chót, một ghi chú và một công việc con với bản gốc. Kiểm tra lịch lặp vì lịch không được hỗ trợ có thể thành công việc một lần. Danh sách dùng chung trở thành dự án cá nhân, nên hãy kiểm tra quyền truy cập trước khi làm việc nhóm."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Thay đổi sau này trong Microsoft To Do có xuất hiện trong Todoist không?",
+          "answer": "Công cụ chỉ sao chép một lần rồi ngắt kết nối. Nhập lại cùng danh sách có thể tạo công việc trùng lặp."
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak zaimportować zadania z Microsoft To Do do Todoist",
+      "description": "Skopiuj listy z Microsoft To Do do Todoist i sprawdź terminy, zadania cykliczne oraz dostęp do udostępnionych list.",
+      "intro": "Microsoft wycofa aplikacje To Do 30 czerwca 2027 r. Zacznij od jednej listy zawierającej zadanie z terminem i zadanie cykliczne.",
+      "answer": "Otwórz w przeglądarce narzędzie Todoist do importu z Microsoft To Do, zaloguj się na oba konta i wybierz listę. Po zakończeniu sprawdź e-mail z podsumowaniem.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Skopiuj listę na próbę",
+          "paragraphs": [],
+          "steps": [
+            "Otwórz narzędzie Todoist z poniższego linku. Zaloguj się do Todoist, a potem użyj konta Microsoft z listą, aby przyznać dostęp tylko do odczytu.",
+            "Wybierz jedną listę. Jeśli chcesz zachować historię, pozostaw zaznaczone ukończone zadania i rozpocznij import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Sprawdź skopiowane zadania",
+          "paragraphs": [
+            "Porównaj termin, notatkę i zadanie podrzędne z oryginałami. Sprawdź zadania cykliczne, bo nieobsługiwane harmonogramy mogą zmienić się w zadania jednorazowe. Współdzielone listy stają się projektami osobistymi. Sprawdź dostęp przed pracą zespołową."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy późniejsze zmiany w Microsoft To Do pojawią się w Todoist?",
+          "answer": "Narzędzie tworzy jednorazową kopię i rozłącza się po zakończeniu. Ponowny import tej samej listy może utworzyć duplikaty."
+        }
+      ]
+    },
+    "fa": {
+      "title": "چگونه کارهای Microsoft To Do را به Todoist وارد کنیم",
+      "description": "فهرست‌ها را از Microsoft To Do به Todoist کپی کنید و سررسیدها، کارهای تکرارشونده و دسترسی مشترک را بررسی کنید.",
+      "intro": "مایکروسافت برنامه‌های To Do را در ۳۰ ژوئن ۲۰۲۷ از دسترس خارج می‌کند. ابتدا فهرستی را انتخاب کنید که هم کاری با سررسید و هم کاری تکرارشونده داشته باشد.",
+      "answer": "ابزار ورود اطلاعات Microsoft To Do در Todoist را در مرورگر باز کنید، وارد هر دو حساب شوید و فهرست را انتخاب کنید. پس از پایان، ایمیل خلاصه را بخوانید.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "یک فهرست را برای آزمایش کپی کنید",
+          "paragraphs": [],
+          "steps": [
+            "ابزار Todoist را از پیوند پایین باز کنید. وارد Todoist شوید و با حساب مایکروسافتی که فهرست در آن است، دسترسی فقط خواندنی بدهید.",
+            "یک فهرست را انتخاب کنید. اگر سابقهٔ کارهای انجام‌شده را می‌خواهید، گزینهٔ آن‌ها را فعال نگه دارید و انتقال را شروع کنید."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "کارهای کپی‌شده را بررسی کنید",
+          "paragraphs": [
+            "یک سررسید، یک یادداشت و یک زیرکار را با نسخهٔ اصلی مقایسه کنید. کارهای تکرارشونده را بررسی کنید، چون الگوهای پشتیبانی‌نشده ممکن است یک‌باره شوند. فهرست‌های مشترک به پروژه‌های شخصی تبدیل می‌شوند. پیش از کار گروهی دسترسی را بررسی کنید."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "آیا تغییرات بعدی در Microsoft To Do در Todoist دیده می‌شوند؟",
+          "answer": "ابزار یک بار کپی می‌گیرد و در پایان اتصال را قطع می‌کند. وارد کردن دوبارهٔ همان فهرست ممکن است کارهای تکراری بسازد."
+        }
+      ]
+    },
+    "th": {
+      "title": "วิธีนำเข้างานจาก Microsoft To Do ไปยัง Todoist",
+      "description": "คัดลอกรายการ Microsoft To Do ไปยัง Todoist แล้วตรวจสอบวันครบกำหนด งานที่ทำซ้ำ และสิทธิ์การแชร์",
+      "intro": "Microsoft จะยุติการให้บริการแอป To Do วันที่ 30 มิถุนายน ค.ศ. 2027 ลองเริ่มด้วยรายการที่มีทั้งงานที่ระบุวันครบกำหนดและงานที่ทำซ้ำ",
+      "answer": "เปิดเครื่องมือนำเข้า Microsoft To Do ของ Todoist ในเบราว์เซอร์ ลงชื่อเข้าทั้งสองบัญชีแล้วเลือกรายการ เมื่อเสร็จแล้วให้อ่านอีเมลสรุป",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "คัดลอกรายการหนึ่งเพื่อทดสอบ",
+          "paragraphs": [],
+          "steps": [
+            "เปิดเครื่องมือนำเข้าของ Todoist จากลิงก์ด้านล่าง ลงชื่อเข้าใช้ Todoist แล้วใช้บัญชี Microsoft ที่มีรายการเพื่อให้สิทธิ์อ่านอย่างเดียว",
+            "เลือกหนึ่งรายการ หากต้องการเก็บประวัติ ให้คงตัวเลือกงานที่ทำเสร็จแล้วไว้ จากนั้นเริ่มนำเข้า"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "ตรวจสอบงานที่คัดลอก",
+          "paragraphs": [
+            "เทียบวันครบกำหนด โน้ต และงานย่อยอย่างละหนึ่งรายการกับต้นฉบับ ตรวจงานที่ทำซ้ำ เพราะรูปแบบที่ไม่รองรับอาจกลายเป็นงานครั้งเดียว รายการที่แชร์จะกลายเป็นโปรเจกต์ส่วนตัว จึงควรตรวจสิทธิ์ก่อนใช้ทำงานร่วมกัน"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "การเปลี่ยนแปลงใน Microsoft To Do ภายหลังจะแสดงใน Todoist หรือไม่",
+          "answer": "เครื่องมือนี้คัดลอกเพียงครั้งเดียวและตัดการเชื่อมต่อเมื่อเสร็จ การนำเข้ารายการเดิมอาจสร้างงานซ้ำ"
+        }
+      ]
+    },
+    "nl": {
+      "title": "Taken importeren van Microsoft To Do naar Todoist",
+      "description": "Kopieer lijsten uit Microsoft To Do naar Todoist en controleer deadlines, terugkerende taken en gedeelde toegang.",
+      "intro": "Microsoft stopt op 30 juni 2027 met de To Do-apps. Begin met een lijst die zowel een taak met een deadline als een terugkerende taak bevat.",
+      "answer": "Open de importfunctie van Todoist voor Microsoft To Do in je browser, log in op beide accounts en kies de lijst. Lees na afloop de e-mail met de samenvatting.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopieer één lijst als proef",
+          "paragraphs": [],
+          "steps": [
+            "Open de importfunctie via de link hieronder. Log in bij Todoist en geef met het Microsoft-account waarin de lijst staat toegang om die alleen te lezen.",
+            "Kies één lijst. Laat voltooide taken aangevinkt als je hun geschiedenis wilt bewaren en start het importeren."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Controleer de gekopieerde taken",
+          "paragraphs": [
+            "Vergelijk een deadline, notitie en subtaak met de originelen. Controleer terugkerende taken, want niet-ondersteunde herhalingen kunnen eenmalige taken worden. Gedeelde lijsten worden persoonlijke projecten. Controleer de rechten voor je samen aan de slag gaat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Verschijnen latere wijzigingen in Microsoft To Do ook in Todoist?",
+          "answer": "De importfunctie maakt een eenmalige kopie en verbreekt daarna de verbinding. Dezelfde lijst opnieuw importeren kan dubbele taken opleveren."
+        }
+      ]
+    },
+    "uk": {
+      "title": "Як імпортувати завдання з Microsoft To Do в Todoist",
+      "description": "Скопіюйте списки Microsoft To Do в Todoist і перевірте терміни, повторювані завдання та спільний доступ.",
+      "intro": "Microsoft припинить роботу застосунків To Do 30 червня 2027 року. Почніть зі списку, в якому є завдання з терміном і повторюване завдання.",
+      "answer": "Відкрийте в браузері інструмент Todoist для імпорту з Microsoft To Do, увійдіть до обох облікових записів і виберіть список. Після завершення перегляньте лист із підсумком.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Скопіюйте один список для перевірки",
+          "paragraphs": [],
+          "steps": [
+            "Відкрийте інструмент Todoist за посиланням нижче. Увійдіть у Todoist і використайте обліковий запис Microsoft зі списком, щоб надати доступ лише для читання.",
+            "Виберіть один список. Якщо потрібно зберегти історію, залиште виконані завдання позначеними й почніть імпорт."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Перевірте скопійовані завдання",
+          "paragraphs": [
+            "Зіставте термін, примітку й підзавдання з оригіналами. Перевірте повторювані завдання, бо непідтримувані розклади можуть перетворитися на одноразові. Спільні списки стають особистими проєктами. Перевірте доступ перед спільною роботою."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Чи з’являться в Todoist пізніші зміни з Microsoft To Do?",
+          "answer": "Інструмент створює одноразову копію й після завершення розриває з’єднання. Повторний імпорт того самого списку може створити дублікати."
+        }
+      ]
+    },
+    "bn": {
+      "title": "Microsoft To Do থেকে Todoist-এ কাজ ইমপোর্ট করার উপায়",
+      "description": "Microsoft To Do-এর তালিকা Todoist-এ কপি করে সময়সীমা, পুনরাবৃত্ত কাজ ও শেয়ার করার অনুমতি যাচাই করুন।",
+      "intro": "Microsoft ৩০ জুন ২০২৭-এ To Do অ্যাপগুলো বন্ধ করবে। প্রথমে একটি তালিকা নিন, যাতে নির্দিষ্ট সময়সীমার একটি কাজ ও একটি পুনরাবৃত্ত কাজ আছে।",
+      "answer": "ব্রাউজারে Todoist-এর Microsoft To Do ইমপোর্ট টুল খুলুন, দুই অ্যাকাউন্টে সাইন ইন করুন এবং তালিকা বেছে নিন। শেষ হলে সারাংশের ইমেল দেখুন।",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "পরীক্ষার জন্য একটি তালিকা কপি করুন",
+          "paragraphs": [],
+          "steps": [
+            "নিচের লিংক থেকে Todoist-এর টুল খুলুন। Todoist-এ সাইন ইন করে তালিকাটি যে Microsoft অ্যাকাউন্টে আছে, সেটি দিয়ে শুধু পড়ার অনুমতি দিন।",
+            "একটি তালিকা বেছে নিন। সম্পন্ন কাজের ইতিহাস রাখতে চাইলে সেগুলোর বিকল্পটি চালু রেখে ইমপোর্ট শুরু করুন।"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "কপি করা কাজ যাচাই করুন",
+          "paragraphs": [
+            "একটি সময়সীমা, একটি নোট ও একটি উপকাজ মূল তালিকার সঙ্গে মিলিয়ে দেখুন। অসমর্থিত পুনরাবৃত্তির নিয়মে কাজটি একবারের কাজে বদলে যেতে পারে। শেয়ার করা তালিকা ব্যক্তিগত প্রজেক্ট হয়ে যায়, তাই দলের সঙ্গে কাজের আগে প্রবেশাধিকার যাচাই করুন।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "পরে Microsoft To Do-তে করা পরিবর্তন কি Todoist-এ দেখা যাবে?",
+          "answer": "টুলটি একবার কপি করে এবং শেষে সংযোগ বিচ্ছিন্ন করে। একই তালিকা আবার ইমপোর্ট করলে একই কাজের একাধিক কপি তৈরি হতে পারে।"
+        }
+      ]
+    },
+    "ur": {
+      "title": "Microsoft To Do کے کام Todoist میں کیسے درآمد کریں",
+      "description": "Microsoft To Do کی فہرستیں Todoist میں نقل کریں اور آخری تاریخیں، دہرائے جانے والے کام اور مشترکہ رسائی چیک کریں۔",
+      "intro": "Microsoft، 30 جون 2027 کو To Do ایپس بند کر دے گا۔ ایک ایسی فہرست سے آغاز کریں جس میں مقررہ تاریخ والا ایک کام اور دہرایا جانے والا ایک کام ہو۔",
+      "answer": "براؤزر میں Todoist کا Microsoft To Do درآمدی ٹول کھولیں، دونوں اکاؤنٹس میں سائن ان کریں اور فہرست منتخب کریں۔ کام مکمل ہونے پر خلاصے کی ای میل دیکھیں۔",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "آزمائش کے لیے ایک فہرست نقل کریں",
+          "paragraphs": [],
+          "steps": [
+            "نیچے دیے گئے لنک سے Todoist کا ٹول کھولیں۔ Todoist میں سائن ان کریں، پھر فہرست والے Microsoft اکاؤنٹ سے صرف پڑھنے کی اجازت دیں۔",
+            "ایک فہرست منتخب کریں۔ اگر مکمل کاموں کا ریکارڈ محفوظ رکھنا ہے تو انہیں منتخب رہنے دیں اور درآمد شروع کریں۔"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "نقل کیے گئے کام چیک کریں",
+          "paragraphs": [
+            "ایک آخری تاریخ، ایک نوٹ اور ایک ذیلی کام کو اصل سے ملائیں۔ دہرانے کا غیر معاون شیڈول صرف ایک بار کا کام بن سکتا ہے۔ مشترکہ فہرستیں ذاتی پروجیکٹ بن جاتی ہیں، اس لیے ٹیم کے ساتھ کام کرنے سے پہلے رسائی چیک کریں۔"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "کیا Microsoft To Do میں بعد کی تبدیلیاں Todoist میں نظر آئیں گی؟",
+          "answer": "ٹول ایک بار نقل بناتا ہے اور مکمل ہونے پر رابطہ منقطع کرتا ہے۔ اسی فہرست کو دوبارہ درآمد کرنے سے دہری نقلیں بن سکتی ہیں۔"
+        }
+      ]
+    },
+    "ta": {
+      "title": "Microsoft To Do பணிகளை Todoist-க்கு இறக்குமதி செய்வது எப்படி",
+      "description": "Microsoft To Do பட்டியல்களை Todoist-க்கு நகலெடுத்து, காலக்கெடுகள், மீண்டும் வரும் பணிகள், பகிர்வு அனுமதிகளைச் சரிபாருங்கள்.",
+      "intro": "2027 ஜூன் 30 அன்று Microsoft தனது To Do செயலிகளை நிறுத்தும். காலக்கெடு உள்ள ஒரு பணியும் மீண்டும் வரும் ஒரு பணியும் கொண்ட பட்டியலில் தொடங்குங்கள்.",
+      "answer": "உலாவியில் Todoist-இன் Microsoft To Do இறக்குமதிக் கருவியைத் திறந்து, இரு கணக்குகளிலும் உள்நுழைந்து பட்டியலைத் தேர்ந்தெடுங்கள். முடிந்ததும் மின்னஞ்சல் சுருக்கத்தைப் பாருங்கள்.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "சோதனைக்காக ஒரு பட்டியலை நகலெடுங்கள்",
+          "paragraphs": [],
+          "steps": [
+            "கீழுள்ள இணைப்பில் Todoist கருவியைத் திறங்கள். Todoist-இல் உள்நுழைந்து, பட்டியல் உள்ள Microsoft கணக்கில் படிக்க மட்டும் அனுமதி கொடுங்கள்.",
+            "ஒரு பட்டியலைத் தேர்ந்தெடுங்கள். முடித்த பணிகளின் வரலாறு தேவைப்பட்டால் அவற்றுக்கான தேர்வை வைத்துக்கொண்டு இறக்குமதியைத் தொடங்குங்கள்."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "நகலெடுத்த பணிகளைச் சரிபாருங்கள்",
+          "paragraphs": [
+            "ஒரு காலக்கெடு, ஒரு குறிப்பு, ஒரு துணைப் பணி ஆகியவற்றை மூலத்துடன் ஒப்பிடுங்கள். ஆதரிக்கப்படாத மீள்நிகழ்வுகள் ஒருமுறைப் பணிகளாக மாறலாம். பகிரப்பட்ட பட்டியல்கள் தனிப்பட்ட திட்டங்களாக மாறுவதால், குழுவாகப் பயன்படுத்துமுன் அணுகலைச் சரிபாருங்கள்."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Microsoft To Do-வில் பிறகு செய்யும் மாற்றங்கள் Todoist-இல் தெரியுமா?",
+          "answer": "கருவி ஒருமுறை நகலெடுத்து, முடிந்ததும் இணைப்பைத் துண்டிக்கும். அதே பட்டியலை மீண்டும் இறக்குமதி செய்தால் இரட்டைப் பணிகள் உருவாகலாம்."
+        }
+      ]
+    },
+    "te": {
+      "title": "Microsoft To Do పనులను Todoistలోకి ఎలా దిగుమతి చేసుకోవాలి",
+      "description": "Microsoft To Do జాబితాలను Todoistలోకి కాపీ చేసి గడువులు, పునరావృత పనులు, భాగస్వామ్య అనుమతులను తనిఖీ చేయండి.",
+      "intro": "Microsoft తన To Do యాప్‌లను 2027 జూన్ 30న నిలిపివేస్తుంది. గడువు ఉన్న ఒక పని, పునరావృతమయ్యే ఒక పని ఉన్న జాబితాతో మొదలుపెట్టండి.",
+      "answer": "బ్రౌజర్‌లో Todoistకి చెందిన Microsoft To Do దిగుమతి సాధనాన్ని తెరిచి, రెండు ఖాతాల్లో సైన్ ఇన్ చేసి జాబితాను ఎంచుకోండి. పూర్తయ్యాక సారాంశ ఇమెయిల్ చూడండి.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "పరీక్ష కోసం ఒక జాబితాను కాపీ చేయండి",
+          "paragraphs": [],
+          "steps": [
+            "కింది లింక్ ద్వారా Todoist సాధనాన్ని తెరవండి. Todoistలో సైన్ ఇన్ చేసి, జాబితా ఉన్న Microsoft ఖాతా ద్వారా చదవడానికి మాత్రమే అనుమతి ఇవ్వండి.",
+            "ఒక జాబితాను ఎంచుకోండి. పూర్తయిన పనుల చరిత్ర కావాలంటే వాటి ఎంపికను అలాగే ఉంచి దిగుమతిని ప్రారంభించండి."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "కాపీ అయిన పనులను తనిఖీ చేయండి",
+          "paragraphs": [
+            "ఒక గడువు, ఒక గమనిక, ఒక ఉపపనిని అసలు వాటితో పోల్చండి. మద్దతు లేని పునరావృత షెడ్యూల్‌లు ఒకేసారి చేసే పనులుగా మారవచ్చు. భాగస్వామ్య జాబితాలు వ్యక్తిగత ప్రాజెక్టులవుతాయి. బృందంతో వాడేముందు యాక్సెస్ తనిఖీ చేయండి."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "తర్వాత Microsoft To Doలో చేసిన మార్పులు Todoistలో కనిపిస్తాయా?",
+          "answer": "సాధనం ఒక్కసారి కాపీ చేసి, పని పూర్తయ్యాక కనెక్షన్‌ను నిలిపివేస్తుంది. అదే జాబితాను మళ్లీ దిగుమతి చేస్తే నకళ్లు రావచ్చు."
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何將 Microsoft To Do 工作匯入 Todoist",
+      "description": "將 Microsoft To Do 清單複製到 Todoist，並核對到期日、重複工作與共用權限。",
+      "intro": "Microsoft 將於 2027 年 6 月 30 日停止提供 To Do 應用程式。先選一份同時有到期工作和重複工作的清單。",
+      "answer": "在瀏覽器開啟 Todoist 的 Microsoft To Do 匯入工具，登入兩個帳戶並選取清單。匯入完成後查看摘要電子郵件。",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "先複製一份清單測試",
+          "paragraphs": [],
+          "steps": [
+            "從下方連結開啟 Todoist 匯入工具。登入 Todoist，再用儲存清單的 Microsoft 帳戶授予唯讀存取權。",
+            "選取一份清單。如果想保留已完成工作的紀錄，請保留該選項，再開始匯入。"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "核對已複製的工作",
+          "paragraphs": [
+            "對照原始清單核對一個到期日、一則備註及一項子工作。不支援的重複規則可能會變成單次工作。共用清單會變成個人專案，供團隊使用前請檢查存取權限。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "之後在 Microsoft To Do 所做的變更會出現在 Todoist 嗎？",
+          "answer": "匯入工具只複製一次，完成後便會中斷連線。再次匯入同一份清單可能會產生重複工作。"
+        }
+      ]
+    },
+    "he": {
+      "title": "איך לייבא משימות מ־Microsoft To Do ל־Todoist",
+      "description": "העתיקו רשימות מ־Microsoft To Do ל־Todoist ובדקו תאריכי יעד, משימות חוזרות והרשאות שיתוף.",
+      "intro": "Microsoft תפסיק להציע את אפליקציות To Do ב־30 ביוני 2027. התחילו ברשימה שיש בה משימה עם תאריך יעד ומשימה חוזרת.",
+      "answer": "פתחו בדפדפן את כלי הייבוא מ־Microsoft To Do של Todoist, התחברו לשני החשבונות ובחרו רשימה. בסיום בדקו את הודעת הסיכום בדוא״ל.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "העתקת רשימה אחת לניסיון",
+          "paragraphs": [],
+          "steps": [
+            "פתחו את הכלי של Todoist בקישור למטה. התחברו ל־Todoist והשתמשו בחשבון Microsoft שבו נמצאת הרשימה כדי לתת הרשאת קריאה בלבד.",
+            "בחרו רשימה אחת. כדי לשמור על ההיסטוריה, השאירו את המשימות שהושלמו מסומנות והתחילו בייבוא."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "בדיקת המשימות שהועתקו",
+          "paragraphs": [
+            "השוו תאריך יעד, הערה ומשימת משנה למקור. בדקו משימות חוזרות כי דפוס חזרה שאינו נתמך עשוי להפוך למשימה חד־פעמית. רשימות משותפות הופכות לפרויקטים אישיים. בדקו הרשאות לפני שתעבדו יחד."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "האם שינויים מאוחרים ב־Microsoft To Do יופיעו ב־Todoist?",
+          "answer": "הכלי יוצר עותק חד־פעמי ומתנתק בסיום. ייבוא חוזר של אותה רשימה עלול ליצור כפילויות."
+        }
+      ]
+    },
+    "fil": {
+      "title": "Paano mag-import ng mga gawain mula Microsoft To Do papuntang Todoist",
+      "description": "Kopyahin ang mga listahan sa Microsoft To Do sa Todoist at suriin ang mga takdang petsa, umuulit na gawain at access sa mga ibinahaging listahan.",
+      "intro": "Ihihinto ng Microsoft ang mga app ng To Do sa Hunyo 30, 2027. Magsimula sa listahang may gawaing may takdang petsa at may umuulit na gawain.",
+      "answer": "Buksan sa browser ang pang-import ng Todoist para sa Microsoft To Do. Mag-sign in sa dalawang account at pumili ng listahan. Basahin ang buod sa email kapag tapos na.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopyahin ang isang listahan para subukan",
+          "paragraphs": [],
+          "steps": [
+            "Buksan ang pang-import ng Todoist mula sa link sa ibaba. Mag-sign in sa Todoist, saka gamitin ang Microsoft account na may listahan para magbigay ng access na pangbasa lang.",
+            "Pumili ng isang listahan. Panatilihing napili ang mga natapos na gawain kung gusto mong itago ang kasaysayan ng mga ito, saka simulan ang pag-import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Suriin ang mga nakopyang gawain",
+          "paragraphs": [
+            "Ihambing sa orihinal ang isang takdang petsa, tala at maliit na bahagi ng gawain. Baka minsanan lang lumabas ang umuulit na gawaing may iskedyul na hindi suportado. Nagiging personal na proyekto ang mga ibinahaging listahan, kaya suriin ang access bago ito gamitin ng grupo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Lalabas ba sa Todoist ang mga susunod na pagbabago sa Microsoft To Do?",
+          "answer": "Isang beses lang kumokopya ang pang-import at pinuputol nito ang koneksyon kapag tapos na. Baka madoble ang mga gawain kung i-import ulit ang parehong listahan."
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak importovat úkoly z Microsoft To Do do Todoistu",
+      "description": "Zkopírujte seznamy z Microsoft To Do do Todoistu a zkontrolujte termíny, opakované úkoly a sdílený přístup.",
+      "intro": "Microsoft ukončí aplikace To Do 30. června 2027. Začněte seznamem s jedním úkolem s termínem a jedním opakovaným úkolem.",
+      "answer": "V prohlížeči otevřete nástroj Todoistu pro import z Microsoft To Do, přihlaste se k oběma účtům a vyberte seznam. Po dokončení zkontrolujte souhrnný e-mail.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Zkopírujte seznam na zkoušku",
+          "paragraphs": [],
+          "steps": [
+            "Otevřete nástroj Todoistu z odkazu níže. Přihlaste se do Todoistu a přes účet Microsoft, ve kterém je seznam, povolte přístup pouze ke čtení.",
+            "Vyberte jeden seznam. Pokud chcete zachovat historii, ponechte dokončené úkoly zaškrtnuté a spusťte import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Zkontrolujte zkopírované úkoly",
+          "paragraphs": [
+            "Porovnejte termín, poznámku a dílčí úkol s originály. U nepodporovaného opakování může vzniknout jednorázový úkol. Sdílené seznamy se změní na osobní projekty. Před spoluprací zkontrolujte přístup."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zobrazí se v Todoistu pozdější změny z Microsoft To Do?",
+          "answer": "Nástroj vytvoří jednorázovou kopii a potom se odpojí. Opakovaný import stejného seznamu může vytvořit duplikáty."
+        }
+      ]
+    },
+    "sv": {
+      "title": "Så importerar du uppgifter från Microsoft To Do till Todoist",
+      "description": "Kopiera listor från Microsoft To Do till Todoist och kontrollera förfallodatum, återkommande uppgifter och delningsbehörigheter.",
+      "intro": "Microsoft avvecklar To Do-apparna den 30 juni 2027. Börja med en lista som har en uppgift med förfallodatum och en återkommande uppgift.",
+      "answer": "Öppna Todoists importverktyg för Microsoft To Do i webbläsaren, logga in på båda kontona och välj listan. Läs e-postsammanfattningen när importen är klar.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopiera en lista på prov",
+          "paragraphs": [],
+          "steps": [
+            "Öppna Todoists importverktyg via länken nedan. Logga in på Todoist och använd Microsoft-kontot där listan finns för att ge skrivskyddad åtkomst.",
+            "Välj en lista. Låt slutförda uppgifter vara markerade om du vill behålla historiken, och starta importen."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Kontrollera uppgifterna som kopierats",
+          "paragraphs": [
+            "Jämför ett förfallodatum, en anteckning och en underuppgift med originalen. Upprepningar som inte stöds kan bli engångsuppgifter. Delade listor blir privata projekt. Kontrollera åtkomsten innan du använder dem tillsammans med andra."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Visas senare ändringar i Microsoft To Do i Todoist?",
+          "answer": "Verktyget kopierar en gång och kopplar sedan från kontot. Importerar du samma lista igen kan uppgifter dupliceras."
+        }
+      ]
+    },
+    "ca": {
+      "title": "Com importar tasques de Microsoft To Do a Todoist",
+      "description": "Copia llistes de Microsoft To Do a Todoist i comprova els venciments, les tasques recurrents i els permisos de compartició.",
+      "intro": "Microsoft retirarà les aplicacions To Do el 30 de juny de 2027. Comença amb una llista que tingui una tasca amb venciment i una de recurrent.",
+      "answer": "Obre l’eina de Todoist per importar des de Microsoft To Do al navegador, inicia sessió als dos comptes i tria la llista. Consulta el correu de resum quan acabi.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copia una llista de prova",
+          "paragraphs": [],
+          "steps": [
+            "Obre l’eina de Todoist des de l’enllaç de sota. Inicia sessió a Todoist i fes servir el compte Microsoft que conté la llista per donar accés de només lectura.",
+            "Tria una llista. Deixa seleccionades les tasques completades si vols conservar-ne l’historial i inicia la importació."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Comprova les tasques copiades",
+          "paragraphs": [
+            "Compara un venciment, una nota i una subtasca amb els originals. Les repeticions incompatibles poden convertir-se en tasques puntuals. Les llistes compartides passen a ser projectes personals. Comprova-hi l’accés abans de treballar en equip."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Els canvis posteriors a Microsoft To Do apareixeran a Todoist?",
+          "answer": "L’eina fa una còpia puntual i es desconnecta quan acaba. Tornar a importar la mateixa llista pot generar duplicats."
+        }
+      ]
+    },
+    "da": {
+      "title": "Sådan importerer du opgaver fra Microsoft To Do til Todoist",
+      "description": "Kopiér lister fra Microsoft To Do til Todoist, og tjek frister, tilbagevendende opgaver og delingsadgang.",
+      "intro": "Microsoft udfaser To Do-appsene den 30. juni 2027. Start med en liste med en opgave med frist og en tilbagevendende opgave.",
+      "answer": "Åbn Todoists importværktøj til Microsoft To Do i browseren, log på begge konti, og vælg listen. Tjek opsummeringen i din mail, når importen er færdig.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopiér én liste som prøve",
+          "paragraphs": [],
+          "steps": [
+            "Åbn Todoists importværktøj via linket nedenfor. Log på Todoist, og brug Microsoft-kontoen med listen til at give læseadgang.",
+            "Vælg én liste. Lad afsluttede opgaver være valgt, hvis du vil bevare historikken, og start importen."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Tjek de kopierede opgaver",
+          "paragraphs": [
+            "Sammenlign en frist, en note og en underopgave med originalerne. Gentagelser, der ikke understøttes, kan blive til engangsopgaver. Delte lister bliver til personlige projekter. Tjek adgangen, før I bruger dem sammen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vises senere ændringer i Microsoft To Do i Todoist?",
+          "answer": "Værktøjet kopierer én gang og afbryder derefter forbindelsen. En ny import af samme liste kan give dubletter."
+        }
+      ]
+    },
+    "fi": {
+      "title": "Tehtävien tuonti Microsoft To Dosta Todoistiin",
+      "description": "Kopioi Microsoft To Do -luettelot Todoistiin ja tarkista eräpäivät, toistuvat tehtävät ja käyttöoikeudet.",
+      "intro": "Microsoft poistaa To Do -sovellukset käytöstä 30. kesäkuuta 2027. Aloita luettelolla, jossa on eräpäivällinen tehtävä ja toistuva tehtävä.",
+      "answer": "Avaa Todoistin Microsoft To Do -tuontityökalu selaimessa, kirjaudu molemmille tileille ja valitse luettelo. Tarkista lopuksi sähköpostiin saapunut yhteenveto.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopioi yksi luettelo kokeeksi",
+          "paragraphs": [],
+          "steps": [
+            "Avaa Todoistin tuontityökalu alla olevasta linkistä. Kirjaudu Todoistiin ja anna luettelon sisältävän Microsoft-tilin kautta vain lukuoikeus.",
+            "Valitse yksi luettelo. Jos haluat säilyttää suoritushistorian, jätä suoritetut tehtävät valituiksi ja käynnistä tuonti."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Tarkista kopioidut tehtävät",
+          "paragraphs": [
+            "Vertaa eräpäivää, muistiinpanoa ja alitehtävää alkuperäisiin. Jos toistuvaa aikataulua ei tueta, tehtävä voi siirtyä kertaluonteisena. Jaetuista luetteloista tulee henkilökohtaisia projekteja. Tarkista käyttöoikeudet ennen yhteistyötä."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Näkyvätkö myöhemmät Microsoft To Do -muutokset Todoistissa?",
+          "answer": "Työkalu kopioi tiedot kerran ja katkaisee yhteyden työn valmistuttua. Saman luettelon uusi tuonti voi luoda kaksoiskappaleita."
+        }
+      ]
+    },
+    "el": {
+      "title": "Πώς να εισαγάγετε εργασίες από το Microsoft To Do στο Todoist",
+      "description": "Αντιγράψτε λίστες του Microsoft To Do στο Todoist και ελέγξτε προθεσμίες, επαναλαμβανόμενες εργασίες και δικαιώματα κοινής χρήσης.",
+      "intro": "Η Microsoft θα αποσύρει τις εφαρμογές To Do στις 30 Ιουνίου 2027. Ξεκινήστε με μία λίστα που έχει μια εργασία με προθεσμία και μια επαναλαμβανόμενη εργασία.",
+      "answer": "Ανοίξτε στο πρόγραμμα περιήγησης το εργαλείο εισαγωγής Microsoft To Do του Todoist, συνδεθείτε στους δύο λογαριασμούς και επιλέξτε λίστα. Δείτε το email σύνοψης όταν τελειώσει η εισαγωγή.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Αντιγράψτε δοκιμαστικά μία λίστα",
+          "paragraphs": [],
+          "steps": [
+            "Ανοίξτε το εργαλείο του Todoist από τον παρακάτω σύνδεσμο. Συνδεθείτε στο Todoist και δώστε δικαίωμα μόνο ανάγνωσης μέσω του λογαριασμού Microsoft που περιέχει τη λίστα.",
+            "Επιλέξτε μία λίστα. Αφήστε επιλεγμένες τις ολοκληρωμένες εργασίες αν θέλετε να κρατήσετε το ιστορικό τους και ξεκινήστε την εισαγωγή."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Ελέγξτε τις αντιγραμμένες εργασίες",
+          "paragraphs": [
+            "Συγκρίνετε μια προθεσμία, μια σημείωση και μια δευτερεύουσα εργασία με τα πρωτότυπα. Αν το πρόγραμμα επανάληψης δεν υποστηρίζεται, η εργασία μπορεί να εισαχθεί ως εφάπαξ. Οι κοινόχρηστες λίστες γίνονται προσωπικά έργα. Ελέγξτε την πρόσβαση πριν συνεργαστείτε."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Θα εμφανιστούν στο Todoist οι μεταγενέστερες αλλαγές στο Microsoft To Do;",
+          "answer": "Το εργαλείο αντιγράφει τα δεδομένα μία φορά και αποσυνδέεται μετά την ολοκλήρωση. Η νέα εισαγωγή της ίδιας λίστας μπορεί να δημιουργήσει διπλότυπα."
+        }
+      ]
+    },
+    "hu": {
+      "title": "Feladatok importálása a Microsoft To Do-ból a Todoistba",
+      "description": "Másold át a Microsoft To Do-listákat a Todoistba, majd ellenőrizd a határidőket, az ismétlődő feladatokat és a megosztási jogosultságokat.",
+      "intro": "A Microsoft 2027. június 30-án megszünteti a To Do alkalmazásokat. Kezdj egy olyan listával, amelyben határidős és ismétlődő feladat is van.",
+      "answer": "Nyisd meg böngészőben a Todoist Microsoft To Do-importálóját, jelentkezz be mindkét fiókba, és válaszd ki a listát. Az importálás után nézd meg az összefoglaló e-mailt.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Másolj át egy listát próbaként",
+          "paragraphs": [],
+          "steps": [
+            "Nyisd meg a Todoist importálóját az alábbi linken. Jelentkezz be a Todoistba, majd a listát tartalmazó Microsoft-fiókkal adj csak olvasási jogosultságot.",
+            "Válassz egy listát. Ha meg akarod őrizni az előzményeket, hagyd kijelölve az elvégzett feladatokat, majd indítsd el az importálást."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Ellenőrizd az átmásolt feladatokat",
+          "paragraphs": [
+            "Hasonlíts össze egy határidőt, egy jegyzetet és egy részfeladatot az eredetivel. A nem támogatott ismétlődésből egyszeri feladat lehet. A megosztott listák személyes projektekké alakulnak. A közös munka előtt ellenőrizd a hozzáférést."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Megjelennek a Todoistban a Microsoft To Do későbbi módosításai?",
+          "answer": "Az importáló egyszer másol, majd bontja a kapcsolatot. Ugyanannak a listának az újraimportálása ismétlődő másolatokat hozhat létre."
+        }
+      ]
+    },
+    "ms": {
+      "title": "Cara mengimport tugasan Microsoft To Do ke Todoist",
+      "description": "Salin senarai Microsoft To Do ke Todoist dan semak tarikh akhir, tugasan berulang serta kebenaran perkongsian.",
+      "intro": "Microsoft akan menamatkan aplikasi To Do pada 30 Jun 2027. Mulakan dengan satu senarai yang ada tugasan bertarikh akhir dan tugasan berulang.",
+      "answer": "Buka alat import Microsoft To Do oleh Todoist dalam pelayar, log masuk ke kedua-dua akaun dan pilih senarai. Semak e-mel ringkasan selepas selesai.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Salin satu senarai untuk ujian",
+          "paragraphs": [],
+          "steps": [
+            "Buka alat import Todoist melalui pautan di bawah. Log masuk ke Todoist, kemudian gunakan akaun Microsoft yang menyimpan senarai untuk memberi akses baca sahaja.",
+            "Pilih satu senarai. Kekalkan pilihan tugasan yang selesai jika anda mahu menyimpan sejarahnya, kemudian mulakan import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Semak tugasan yang disalin",
+          "paragraphs": [
+            "Bandingkan satu tarikh akhir, satu nota dan satu subtugasan dengan yang asal. Semak tugasan berulang kerana jadual yang tidak disokong boleh bertukar menjadi tugasan sekali sahaja. Senarai dikongsi menjadi projek peribadi, jadi semak akses sebelum menggunakannya bersama pasukan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Adakah perubahan kemudian dalam Microsoft To Do akan muncul dalam Todoist?",
+          "answer": "Alat ini membuat salinan sekali sahaja dan memutuskan sambungan apabila selesai. Mengimport semula senarai yang sama boleh menghasilkan pendua."
+        }
+      ]
+    },
+    "nb": {
+      "title": "Slik importerer du oppgaver fra Microsoft To Do til Todoist",
+      "description": "Kopier lister fra Microsoft To Do til Todoist og sjekk forfallsdatoer, gjentakende oppgaver og tilgang til delte lister.",
+      "intro": "Microsoft avvikler To Do-appene 30. juni 2027. Start med en liste som har en oppgave med forfallsdato og en gjentakende oppgave.",
+      "answer": "Åpne Todoists importverktøy for Microsoft To Do i nettleseren, logg på begge kontoene og velg listen. Sjekk e-posten med sammendraget når importen er ferdig.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopier én liste som en prøve",
+          "paragraphs": [],
+          "steps": [
+            "Åpne Todoists importverktøy via lenken nedenfor. Logg på Todoist, og gi lesetilgang via Microsoft-kontoen som inneholder listen.",
+            "Velg én liste. La fullførte oppgaver være valgt hvis du vil beholde historikken, og start importen."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Sjekk de kopierte oppgavene",
+          "paragraphs": [
+            "Sammenlign en forfallsdato, et notat og en deloppgave med originalene. Gjentakelser som ikke støttes, kan bli engangsoppgaver. Delte lister blir personlige prosjekter. Sjekk tilgangen før dere samarbeider."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vises senere endringer i Microsoft To Do i Todoist?",
+          "answer": "Verktøyet kopierer én gang og kobler deretter fra kontoen. Importerer du den samme listen på nytt, kan du få duplikater."
+        }
+      ]
+    },
+    "ro": {
+      "title": "Cum imporți sarcini din Microsoft To Do în Todoist",
+      "description": "Copiază liste din Microsoft To Do în Todoist și verifică termenele, sarcinile recurente și accesul partajat.",
+      "intro": "Microsoft va retrage aplicațiile To Do la 30 iunie 2027. Începe cu o listă care conține o sarcină cu termen și una recurentă.",
+      "answer": "Deschide în browser instrumentul Todoist de import din Microsoft To Do, conectează-te la ambele conturi și alege lista. Verifică e-mailul cu rezumatul când se termină importul.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Copiază o listă de probă",
+          "paragraphs": [],
+          "steps": [
+            "Deschide instrumentul Todoist din linkul de mai jos. Conectează-te la Todoist, apoi folosește contul Microsoft care conține lista pentru a acorda acces doar pentru citire.",
+            "Alege o listă. Lasă bifate sarcinile finalizate dacă vrei să păstrezi istoricul și pornește importul."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Verifică sarcinile copiate",
+          "paragraphs": [
+            "Compară un termen, o notă și o subsarcină cu originalele. Recurențele incompatibile pot deveni sarcini unice. Listele partajate devin proiecte personale. Verifică accesul înainte de activitățile în echipă."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Modificările ulterioare din Microsoft To Do vor apărea în Todoist?",
+          "answer": "Instrumentul face o singură copie și se deconectează după finalizare. Un nou import al aceleiași liste poate crea duplicate."
+        }
+      ]
+    },
+    "hr": {
+      "title": "Kako uvesti zadatke iz Microsoft To Do u Todoist",
+      "description": "Kopirajte popise iz Microsoft To Do u Todoist i provjerite rokove, ponavljajuće zadatke i dopuštenja za dijeljenje.",
+      "intro": "Microsoft će ukinuti aplikacije To Do 30. lipnja 2027. Počnite s popisom koji sadrži jedan zadatak s rokom i jedan ponavljajući zadatak.",
+      "answer": "U pregledniku otvorite Todoistov alat za uvoz iz Microsoft To Do, prijavite se na oba računa i odaberite popis. Nakon uvoza pročitajte sažetak u e-poruci.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Kopirajte jedan popis za probu",
+          "paragraphs": [],
+          "steps": [
+            "Otvorite Todoistov alat putem poveznice u nastavku. Prijavite se u Todoist, a zatim s Microsoftova računa na kojem se nalazi popis dopustite samo čitanje.",
+            "Odaberite jedan popis. Ako želite zadržati povijest izvršenih zadataka, ostavite ih označene i pokrenite uvoz."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Provjerite kopirane zadatke",
+          "paragraphs": [
+            "Usporedite jedan rok, jednu bilješku i jedan podzadatak s izvornicima. Nepodržani rasporedi ponavljanja mogu postati jednokratni zadaci. Dijeljeni popisi postaju osobni projekti. Provjerite pristup prije zajedničkog rada."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Hoće li se kasnije promjene u Microsoft To Do prikazati u Todoistu?",
+          "answer": "Alat izrađuje jednokratnu kopiju i zatim prekida vezu. Ako isti popis uvezete ponovno, mogu nastati duplikati."
+        }
+      ]
+    },
+    "sk": {
+      "title": "Ako importovať úlohy z Microsoft To Do do Todoistu",
+      "description": "Skopírujte zoznamy z Microsoft To Do do Todoistu a skontrolujte termíny, opakované úlohy a prístup k zdieľaným zoznamom.",
+      "intro": "Microsoft ukončí aplikácie To Do 30. júna 2027. Začnite zoznamom s úlohou s termínom a opakovanou úlohou.",
+      "answer": "V prehliadači otvorte nástroj Todoistu na import z Microsoft To Do, prihláste sa do oboch účtov a vyberte zoznam. Po skončení skontrolujte súhrnný e-mail.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Skopírujte jeden zoznam na skúšku",
+          "paragraphs": [],
+          "steps": [
+            "Otvorte nástroj Todoistu cez odkaz nižšie. Prihláste sa do Todoistu a z účtu Microsoft, v ktorom je zoznam, povoľte prístup iba na čítanie.",
+            "Vyberte jeden zoznam. Ak chcete zachovať históriu, nechajte dokončené úlohy označené a spustite import."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Skontrolujte skopírované úlohy",
+          "paragraphs": [
+            "Porovnajte termín, poznámku a podúlohu s originálmi. Nepodporované opakovania sa môžu zmeniť na jednorazové úlohy. Zdieľané zoznamy sa zmenia na osobné projekty. Pred spoluprácou skontrolujte prístup."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Zobrazia sa neskoršie zmeny z Microsoft To Do v Todoiste?",
+          "answer": "Nástroj vytvorí jednorazovú kópiu a potom sa odpojí. Opätovný import rovnakého zoznamu môže vytvoriť duplikáty."
+        }
+      ]
+    },
+    "sl": {
+      "title": "Kako uvoziti opravila iz Microsoft To Do v Todoist",
+      "description": "Kopirajte sezname iz Microsoft To Do v Todoist in preverite roke, ponavljajoča se opravila ter dostop do seznamov v skupni rabi.",
+      "intro": "Microsoft bo 30. junija 2027 ukinil aplikacije To Do. Začnite s seznamom, ki vsebuje opravilo z rokom in ponavljajoče se opravilo.",
+      "answer": "V brskalniku odprite Todoistovo orodje za uvoz iz Microsoft To Do, prijavite se v oba računa in izberite seznam. Po končanem uvozu preberite povzetek v e-pošti.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "Za preizkus kopirajte en seznam",
+          "paragraphs": [],
+          "steps": [
+            "Odprite Todoistovo orodje prek spodnje povezave. Prijavite se v Todoist, nato pa z Microsoftovim računom, v katerem je seznam, dovolite dostop samo za branje.",
+            "Izberite en seznam. Če želite ohraniti zgodovino opravljenih opravil, jih pustite označena in zaženite uvoz."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "Preverite kopirana opravila",
+          "paragraphs": [
+            "Primerjajte rok, opombo in podopravilo z izvirniki. Nepodprte ponovitve se lahko uvozijo kot enkratna opravila. Seznami v skupni rabi postanejo osebni projekti. Pred skupnim delom preverite dostop."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ali se bodo poznejše spremembe v Microsoft To Do prikazale v Todoistu?",
+          "answer": "Orodje naredi enkratno kopijo in nato prekine povezavo. Ob ponovnem uvozu istega seznama lahko nastanejo dvojniki."
+        }
+      ]
+    },
+    "gu": {
+      "title": "Microsoft To Doનાં કામ Todoistમાં કેવી રીતે આયાત કરવાં",
+      "description": "Microsoft To Doની યાદીઓ Todoistમાં કૉપી કરો અને અંતિમ તારીખો, વારંવાર થતાં કામ તથા શેરિંગની પરવાનગીઓ તપાસો.",
+      "intro": "Microsoft 30 જૂન 2027ના રોજ To Do ઍપ બંધ કરશે. અંતિમ તારીખવાળું એક કામ અને વારંવાર થતું એક કામ હોય એવી યાદીથી શરૂઆત કરો.",
+      "answer": "બ્રાઉઝરમાં Todoistનું Microsoft To Do આયાત સાધન ખોલો, બંને ખાતામાં સાઇન ઇન કરો અને યાદી પસંદ કરો. આયાત પૂરી થાય ત્યારે સારાંશનો ઈમેલ જુઓ.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "પરીક્ષણ માટે એક યાદી કૉપી કરો",
+          "paragraphs": [],
+          "steps": [
+            "નીચેની લિંકથી Todoistનું સાધન ખોલો. Todoistમાં સાઇન ઇન કરો અને યાદીવાળા Microsoft ખાતામાંથી ફક્ત વાંચવાની પરવાનગી આપો.",
+            "એક યાદી પસંદ કરો. પૂરાં કરેલાં કામનો ઇતિહાસ રાખવો હોય તો તે કામને પસંદ રાખીને આયાત શરૂ કરો."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "કૉપી થયેલાં કામ તપાસો",
+          "paragraphs": [
+            "એક અંતિમ તારીખ, એક નોંધ અને એક ઉપકાર્ય મૂળ સાથે સરખાવો. સમર્થન ન મળતા પુનરાવર્તનવાળાં કામ એક વખતનાં બની શકે છે. શેર કરેલી યાદીઓ વ્યક્તિગત પ્રોજેક્ટ બની જાય છે. ટીમ સાથે વાપરતાં પહેલાં પરવાનગી તપાસો."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "પછી Microsoft To Doમાં કરેલા ફેરફાર Todoistમાં દેખાશે?",
+          "answer": "સાધન એક વખત કૉપી કરે છે અને પૂરું થતાં જોડાણ તોડે છે. એ જ યાદી ફરી આયાત કરવાથી નકલો બની શકે છે."
+        }
+      ]
+    },
+    "kn": {
+      "title": "Microsoft To Do ಕೆಲಸಗಳನ್ನು Todoist ಗೆ ಆಮದು ಮಾಡುವುದು ಹೇಗೆ",
+      "description": "Microsoft To Do ಪಟ್ಟಿಗಳನ್ನು Todoist ಗೆ ನಕಲಿಸಿ, ಕೊನೆಯ ದಿನಾಂಕಗಳು, ಮರುಕಳಿಸುವ ಕೆಲಸಗಳು ಮತ್ತು ಹಂಚಿಕೆ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "intro": "Microsoft 2027ರ ಜೂನ್ 30ರಂದು To Do ಆ್ಯಪ್‌ಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಿದೆ. ಕೊನೆಯ ದಿನಾಂಕವಿರುವ ಒಂದು ಕೆಲಸ ಮತ್ತು ಮರುಕಳಿಸುವ ಒಂದು ಕೆಲಸ ಇರುವ ಪಟ್ಟಿಯಿಂದ ಆರಂಭಿಸಿ.",
+      "answer": "ಬ್ರೌಸರ್‌ನಲ್ಲಿ Todoist ನ Microsoft To Do ಆಮದು ಸಾಧನವನ್ನು ತೆರೆದು, ಎರಡೂ ಖಾತೆಗಳಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ ಪಟ್ಟಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಆಮದು ಮುಗಿದ ಬಳಿಕ ಸಾರಾಂಶದ ಇಮೇಲ್ ನೋಡಿ.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "ಪರೀಕ್ಷೆಗಾಗಿ ಒಂದು ಪಟ್ಟಿಯನ್ನು ನಕಲಿಸಿ",
+          "paragraphs": [],
+          "steps": [
+            "ಕೆಳಗಿನ ಲಿಂಕ್ ಮೂಲಕ Todoist ಸಾಧನವನ್ನು ತೆರೆಯಿರಿ. Todoist ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ಪಟ್ಟಿ ಇರುವ Microsoft ಖಾತೆಯಿಂದ ಓದಲು ಮಾತ್ರ ಅನುಮತಿ ನೀಡಿ.",
+            "ಒಂದು ಪಟ್ಟಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಪೂರ್ಣಗೊಂಡ ಕೆಲಸಗಳ ಇತಿಹಾಸ ಬೇಕಿದ್ದರೆ ಅವುಗಳನ್ನು ಆಯ್ಕೆಯಲ್ಲೇ ಉಳಿಸಿ, ಆಮದು ಆರಂಭಿಸಿ."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "ನಕಲಾದ ಕೆಲಸಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+          "paragraphs": [
+            "ಒಂದು ಕೊನೆಯ ದಿನಾಂಕ, ಟಿಪ್ಪಣಿ ಮತ್ತು ಉಪಕೆಲಸವನ್ನು ಮೂಲದೊಂದಿಗೆ ಹೋಲಿಸಿ. ಬೆಂಬಲಿಸದ ಮರುಕಳಿಕೆ ಒಮ್ಮೆ ಮಾತ್ರ ಮಾಡುವ ಕೆಲಸವಾಗಿ ಬದಲಾಗಬಹುದು. ಹಂಚಿದ ಪಟ್ಟಿಗಳು ವೈಯಕ್ತಿಕ ಯೋಜನೆಗಳಾಗುತ್ತವೆ. ತಂಡದೊಂದಿಗೆ ಬಳಸುವ ಮೊದಲು ಪ್ರವೇಶವನ್ನು ಪರಿಶೀಲಿಸಿ."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ನಂತರ Microsoft To Do ನಲ್ಲಿ ಮಾಡಿದ ಬದಲಾವಣೆಗಳು Todoist ನಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆಯೇ?",
+          "answer": "ಸಾಧನ ಒಮ್ಮೆ ನಕಲು ಮಾಡುತ್ತದೆ ಮತ್ತು ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ಸಂಪರ್ಕವನ್ನು ಕಡಿತಗೊಳಿಸುತ್ತದೆ. ಅದೇ ಪಟ್ಟಿಯನ್ನು ಮತ್ತೆ ಆಮದು ಮಾಡಿದರೆ ನಕಲುಗಳು ಸೃಷ್ಟಿಯಾಗಬಹುದು."
+        }
+      ]
+    },
+    "ml": {
+      "title": "Microsoft To Do-യിലെ ജോലികൾ Todoist-ലേക്ക് എങ്ങനെ ഇംപോർട്ട് ചെയ്യാം",
+      "description": "Microsoft To Do ലിസ്റ്റുകൾ Todoist-ലേക്ക് പകർത്തി അവസാന തീയതികളും ആവർത്തിക്കുന്ന ജോലികളും പങ്കിടൽ അനുമതികളും പരിശോധിക്കുക.",
+      "intro": "2027 ജൂൺ 30-ന് Microsoft To Do ആപ്പുകൾ നിർത്തലാക്കും. അവസാന തീയതിയുള്ള ഒരു ജോലിയും ആവർത്തിക്കുന്ന ഒരു ജോലിയും ഉൾപ്പെട്ട ലിസ്റ്റിൽനിന്ന് തുടങ്ങുക.",
+      "answer": "ബ്രൗസറിൽ Todoist-ന്റെ Microsoft To Do ഇംപോർട്ട് ഉപകരണം തുറന്ന് രണ്ട് അക്കൗണ്ടുകളിലും സൈൻ ഇൻ ചെയ്ത് ലിസ്റ്റ് തിരഞ്ഞെടുക്കുക. പൂർത്തിയായാൽ സംഗ്രഹ ഇമെയിൽ പരിശോധിക്കുക.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "പരീക്ഷണത്തിനായി ഒരു ലിസ്റ്റ് പകർത്തുക",
+          "paragraphs": [],
+          "steps": [
+            "താഴെയുള്ള ലിങ്കിൽനിന്ന് Todoist-ന്റെ ഉപകരണം തുറക്കുക. Todoist-ൽ സൈൻ ഇൻ ചെയ്ത ശേഷം ലിസ്റ്റുള്ള Microsoft അക്കൗണ്ട് ഉപയോഗിച്ച് വായനയ്ക്ക് മാത്രം അനുമതി നൽകുക.",
+            "ഒരു ലിസ്റ്റ് തിരഞ്ഞെടുക്കുക. പൂർത്തിയാക്കിയ ജോലികളുടെ ചരിത്രം സൂക്ഷിക്കണമെങ്കിൽ അവ തിരഞ്ഞെടുത്ത നിലയിൽ വെച്ച് ഇംപോർട്ട് തുടങ്ങുക."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "പകർത്തിയ ജോലികൾ പരിശോധിക്കുക",
+          "paragraphs": [
+            "ഒരു അവസാന തീയതി, ഒരു കുറിപ്പ്, ഒരു ഉപജോലി എന്നിവ ഒറിജിനലുമായി താരതമ്യം ചെയ്യുക. പിന്തുണയില്ലാത്ത ആവർത്തനക്രമങ്ങൾ ഒറ്റത്തവണ ജോലികളായി മാറാം. പങ്കിട്ട ലിസ്റ്റുകൾ സ്വകാര്യ പ്രോജക്റ്റുകളാകും. ടീമിനൊപ്പം ഉപയോഗിക്കുന്നതിന് മുമ്പ് പ്രവേശനാനുമതി പരിശോധിക്കുക."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "പിന്നീട് Microsoft To Do-യിൽ വരുത്തുന്ന മാറ്റങ്ങൾ Todoist-ൽ കാണുമോ?",
+          "answer": "ഉപകരണം ഒരുതവണ പകർത്തുകയും പൂർത്തിയായാൽ ബന്ധം വിച്ഛേദിക്കുകയും ചെയ്യും. അതേ ലിസ്റ്റ് വീണ്ടും ഇംപോർട്ട് ചെയ്താൽ തനിപ്പകർപ്പുകൾ ഉണ്ടായേക്കാം."
+        }
+      ]
+    },
+    "mr": {
+      "title": "Microsoft To Do मधील कामे Todoist मध्ये कशी आयात करायची",
+      "description": "Microsoft To Do याद्या Todoist मध्ये कॉपी करा आणि अंतिम तारखा, पुन्हा येणारी कामे व शेअरिंगच्या परवानग्या तपासा.",
+      "intro": "Microsoft ३० जून २०२७ रोजी To Do अ‍ॅप्स बंद करणार आहे. अंतिम तारीख असलेले एक काम आणि पुन्हा येणारे एक काम असलेल्या यादीपासून सुरुवात करा.",
+      "answer": "ब्राउझरमध्ये Todoist चे Microsoft To Do आयात साधन उघडा, दोन्ही खात्यांत साइन इन करा आणि यादी निवडा. आयात झाल्यावर सारांशाचा ईमेल पाहा.",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "चाचणीसाठी एक यादी कॉपी करा",
+          "paragraphs": [],
+          "steps": [
+            "खालील दुव्यावरून Todoist चे साधन उघडा. Todoist मध्ये साइन इन करा आणि यादी असलेल्या Microsoft खात्यातून फक्त वाचण्याची परवानगी द्या.",
+            "एक यादी निवडा. पूर्ण कामांचा इतिहास ठेवायचा असल्यास ती निवडलेली ठेवा आणि आयात सुरू करा."
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "कॉपी झालेली कामे तपासा",
+          "paragraphs": [
+            "एक अंतिम तारीख, एक नोंद आणि एक उपकाम मूळ यादीशी जुळवून पाहा. जुळत नसलेली पुनरावृत्ती एकदाच करायचे काम बनू शकते. शेअर केलेल्या याद्या वैयक्तिक प्रकल्प बनतात. टीमसोबत वापरण्यापूर्वी परवानगी तपासा."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Microsoft To Do मधील नंतरचे बदल Todoist मध्ये दिसतील का?",
+          "answer": "साधन एकदाच प्रत बनवते आणि काम संपल्यावर जोडणी तोडते. तीच यादी पुन्हा आयात केल्यास दुबार कामे तयार होऊ शकतात."
+        }
+      ]
+    },
+    "or": {
+      "title": "Microsoft To Doରୁ Todoistକୁ କାମ କିପରି ଆମଦାନି କରିବେ",
+      "description": "Microsoft To Do ତାଲିକାକୁ Todoistରେ କପି କରନ୍ତୁ ଏବଂ ଶେଷ ତାରିଖ, ପୁନରାବୃତ୍ତ କାମ ଓ ସେୟାର ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ।",
+      "intro": "Microsoft ୩୦ ଜୁନ ୨୦୨୭ରେ To Do ଆପ୍‌ଗୁଡ଼ିକୁ ବନ୍ଦ କରିବ। ଶେଷ ତାରିଖ ଥିବା ଗୋଟିଏ କାମ ଓ ପୁନରାବୃତ୍ତ ଗୋଟିଏ କାମ ଥିବା ତାଲିକାରୁ ଆରମ୍ଭ କରନ୍ତୁ।",
+      "answer": "ବ୍ରାଉଜରରେ Todoistର Microsoft To Do ଆମଦାନି ଟୁଲ୍ ଖୋଲନ୍ତୁ, ଦୁଇ ଆକାଉଣ୍ଟରେ ସାଇନ୍ ଇନ୍ କରି ତାଲିକା ବାଛନ୍ତୁ। ସରିଲେ ସାରାଂଶ ଇମେଲ୍ ଦେଖନ୍ତୁ।",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "ପରୀକ୍ଷା ପାଇଁ ଗୋଟିଏ ତାଲିକା କପି କରନ୍ତୁ",
+          "paragraphs": [],
+          "steps": [
+            "ନିମ୍ନ ଲିଙ୍କରୁ Todoistର ଟୁଲ୍ ଖୋଲନ୍ତୁ। Todoistରେ ସାଇନ୍ ଇନ୍ କରି ତାଲିକା ଥିବା Microsoft ଆକାଉଣ୍ଟରୁ କେବଳ ପଢ଼ିବା ଅନୁମତି ଦିଅନ୍ତୁ।",
+            "ଗୋଟିଏ ତାଲିକା ବାଛନ୍ତୁ। ସମାପ୍ତ କାମର ରେକର୍ଡ ରଖିବାକୁ ଚାହିଁଲେ ସେଗୁଡ଼ିକୁ ଚୟନ କରି ଆମଦାନି ଆରମ୍ଭ କରନ୍ତୁ।"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "କପି ହୋଇଥିବା କାମ ଯାଞ୍ଚ କରନ୍ତୁ",
+          "paragraphs": [
+            "ଗୋଟିଏ ଶେଷ ତାରିଖ, ଗୋଟିଏ ଟିପ୍ପଣୀ ଓ ଗୋଟିଏ ଉପକାମକୁ ମୂଳ ସହ ତୁଳନା କରନ୍ତୁ। ସମର୍ଥିତ ନ ଥିବା ପୁନରାବୃତ୍ତି ଥରେ କରିବା କାମ ହୋଇପାରେ। ସେୟାର ତାଲିକା ବ୍ୟକ୍ତିଗତ ପ୍ରୋଜେକ୍ଟ ହୋଇଯାଏ। ଦଳ ସହ ବ୍ୟବହାର କରିବା ଆଗରୁ ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Microsoft To Doରେ ପରେ କରାଯାଇଥିବା ପରିବର୍ତ୍ତନ Todoistରେ ଦେଖାଯିବ କି?",
+          "answer": "ଟୁଲ୍‌ଟି ଥରେ କପି କରେ ଓ ସରିଲେ ସଂଯୋଗ ବିଚ୍ଛିନ୍ନ କରେ। ସେହି ତାଲିକା ପୁଣି ଆମଦାନି କଲେ ନକଲ କାମ ତିଆରି ହୋଇପାରେ।"
+        }
+      ]
+    },
+    "pa": {
+      "title": "Microsoft To Do ਦੇ ਕੰਮ Todoist ਵਿੱਚ ਕਿਵੇਂ ਇੰਪੋਰਟ ਕਰੀਏ",
+      "description": "Microsoft To Do ਦੀਆਂ ਸੂਚੀਆਂ Todoist ਵਿੱਚ ਕਾਪੀ ਕਰੋ ਅਤੇ ਆਖ਼ਰੀ ਮਿਤੀਆਂ, ਦੁਹਰਾਏ ਜਾਣ ਵਾਲੇ ਕੰਮ ਅਤੇ ਸਾਂਝ ਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ।",
+      "intro": "Microsoft 30 ਜੂਨ 2027 ਨੂੰ To Do ਐਪਾਂ ਬੰਦ ਕਰੇਗਾ। ਉਸ ਸੂਚੀ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ ਜਿਸ ਵਿੱਚ ਇੱਕ ਆਖ਼ਰੀ ਮਿਤੀ ਵਾਲਾ ਕੰਮ ਅਤੇ ਇੱਕ ਦੁਹਰਾਇਆ ਜਾਣ ਵਾਲਾ ਕੰਮ ਹੋਵੇ।",
+      "answer": "ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ Todoist ਦਾ Microsoft To Do ਇੰਪੋਰਟ ਟੂਲ ਖੋਲ੍ਹੋ, ਦੋਵੇਂ ਖਾਤਿਆਂ ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ ਅਤੇ ਸੂਚੀ ਚੁਣੋ। ਪੂਰਾ ਹੋਣ ’ਤੇ ਸਾਰ ਵਾਲੀ ਈਮੇਲ ਵੇਖੋ।",
+      "sections": [
+        {
+          "id": "copy-one-list",
+          "heading": "ਜਾਂਚ ਲਈ ਇੱਕ ਸੂਚੀ ਕਾਪੀ ਕਰੋ",
+          "paragraphs": [],
+          "steps": [
+            "ਹੇਠਾਂ ਦਿੱਤੇ ਲਿੰਕ ਤੋਂ Todoist ਦਾ ਟੂਲ ਖੋਲ੍ਹੋ। Todoist ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ ਅਤੇ ਸੂਚੀ ਵਾਲੇ Microsoft ਖਾਤੇ ਤੋਂ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।",
+            "ਇੱਕ ਸੂਚੀ ਚੁਣੋ। ਜੇ ਪੂਰੇ ਹੋਏ ਕੰਮਾਂ ਦਾ ਰਿਕਾਰਡ ਰੱਖਣਾ ਹੈ, ਤਾਂ ਉਹਨਾਂ ਨੂੰ ਚੁਣਿਆ ਰਹਿਣ ਦਿਓ ਅਤੇ ਇੰਪੋਰਟ ਸ਼ੁਰੂ ਕਰੋ।"
+          ]
+        },
+        {
+          "id": "check-the-copy",
+          "heading": "ਕਾਪੀ ਹੋਏ ਕੰਮ ਜਾਂਚੋ",
+          "paragraphs": [
+            "ਇੱਕ ਆਖ਼ਰੀ ਮਿਤੀ, ਇੱਕ ਨੋਟ ਅਤੇ ਇੱਕ ਉਪ-ਕੰਮ ਨੂੰ ਅਸਲ ਨਾਲ ਮਿਲਾਓ। ਜੇ ਦੁਹਰਾਉਣ ਦਾ ਸਮਾਂ-ਕ੍ਰਮ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ ਤਾਂ ਕੰਮ ਇੱਕ ਵਾਰੀ ਵਾਲਾ ਬਣ ਸਕਦਾ ਹੈ। ਸਾਂਝੀਆਂ ਸੂਚੀਆਂ ਨਿੱਜੀ ਪ੍ਰੋਜੈਕਟ ਬਣ ਜਾਂਦੀਆਂ ਹਨ। ਟੀਮ ਨਾਲ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚ ਜਾਂਚੋ।"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "ਕੀ Microsoft To Do ਵਿੱਚ ਬਾਅਦ ਦੀਆਂ ਤਬਦੀਲੀਆਂ Todoist ਵਿੱਚ ਦਿਸਣਗੀਆਂ?",
+          "answer": "ਟੂਲ ਇੱਕ ਵਾਰ ਕਾਪੀ ਕਰਦਾ ਹੈ ਅਤੇ ਕੰਮ ਮੁਕਣ ’ਤੇ ਕਨੈਕਸ਼ਨ ਤੋੜ ਦਿੰਦਾ ਹੈ। ਉਹੀ ਸੂਚੀ ਮੁੜ ਇੰਪੋਰਟ ਕਰਨ ਨਾਲ ਇਕੋ ਕੰਮ ਦੀਆਂ ਕਈ ਕਾਪੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ।"
+        }
+      ]
+    }
+  }
+}

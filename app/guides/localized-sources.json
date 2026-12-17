@@ -950,5 +950,33 @@
       "url": "https://support.microsoft.com/ja-jp/planner/to-do-to-planner",
       "label": "Microsoft — To Do の提供終了と移行ガイド"
     }
+  },
+  "https://www.todoist.com/importer/microsoft-todo": {
+    "de": {
+      "url": "https://www.todoist.com/de/importer/microsoft-todo",
+      "label": "Importtool von Todoist für Microsoft To Do"
+    },
+    "es": {
+      "url": "https://www.todoist.com/es/importer/microsoft-todo",
+      "label": "Herramienta de Todoist para importar desde Microsoft To Do"
+    },
+    "fr": {
+      "url": "https://www.todoist.com/fr/importer/microsoft-todo",
+      "label": "Outil Todoist pour importer depuis Microsoft To Do"
+    }
+  },
+  "https://www.todoist.com/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO": {
+    "de": {
+      "url": "https://www.todoist.com/de/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoist-Hilfe zum Import von Aufgabendetails"
+    },
+    "fi": {
+      "url": "https://www.todoist.com/fi/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoistin ohje tehtävätietojen tuontiin"
+    },
+    "fr": {
+      "url": "https://www.todoist.com/fr/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Aide Todoist sur les détails de tâches importés"
+    }
   }
 }
