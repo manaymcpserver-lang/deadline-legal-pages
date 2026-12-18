@@ -963,6 +963,62 @@
     "fr": {
       "url": "https://www.todoist.com/fr/importer/microsoft-todo",
       "label": "Outil Todoist pour importer depuis Microsoft To Do"
+    },
+    "pt-BR": {
+      "url": "https://www.todoist.com/pt-BR/importer/microsoft-todo",
+      "label": "Importador do Todoist para Microsoft To Do"
+    },
+    "ja": {
+      "url": "https://www.todoist.com/ja/importer/microsoft-todo",
+      "label": "Todoist の Microsoft To Do インポートツール"
+    },
+    "it": {
+      "url": "https://www.todoist.com/it/importer/microsoft-todo",
+      "label": "Strumento Todoist per importare da Microsoft To Do"
+    },
+    "nl": {
+      "url": "https://www.todoist.com/nl/importer/microsoft-todo",
+      "label": "Todoist-importfunctie voor Microsoft To Do"
+    },
+    "ru": {
+      "url": "https://www.todoist.com/ru/importer/microsoft-todo",
+      "label": "Инструмент Todoist для импорта из Microsoft To Do"
+    },
+    "sv": {
+      "url": "https://www.todoist.com/sv/importer/microsoft-todo",
+      "label": "Todoists importverktyg för Microsoft To Do"
+    },
+    "da": {
+      "url": "https://www.todoist.com/da/importer/microsoft-todo",
+      "label": "Todoists importværktøj til Microsoft To Do"
+    },
+    "fi": {
+      "url": "https://www.todoist.com/fi/importer/microsoft-todo",
+      "label": "Todoistin Microsoft To Do -tuontityökalu"
+    },
+    "nb": {
+      "url": "https://www.todoist.com/nb/importer/microsoft-todo",
+      "label": "Todoists importverktøy for Microsoft To Do"
+    },
+    "pl": {
+      "url": "https://www.todoist.com/pl/importer/microsoft-todo",
+      "label": "Narzędzie Todoist do importu z Microsoft To Do"
+    },
+    "tr": {
+      "url": "https://www.todoist.com/tr/importer/microsoft-todo",
+      "label": "Todoist’in Microsoft To Do içe aktarma aracı"
+    },
+    "ko": {
+      "url": "https://www.todoist.com/ko/importer/microsoft-todo",
+      "label": "Todoist의 Microsoft To Do 가져오기 도구"
+    },
+    "zh-Hans": {
+      "url": "https://www.todoist.com/zh-CN/importer/microsoft-todo",
+      "label": "Todoist 的 Microsoft To Do 导入工具"
+    },
+    "zh-Hant": {
+      "url": "https://www.todoist.com/zh-TW/importer/microsoft-todo",
+      "label": "Todoist 的 Microsoft To Do 匯入工具"
     }
   },
   "https://www.todoist.com/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO": {
@@ -977,6 +1033,62 @@
     "fr": {
       "url": "https://www.todoist.com/fr/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
       "label": "Aide Todoist sur les détails de tâches importés"
+    },
+    "es": {
+      "url": "https://www.todoist.com/es/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Ayuda de Todoist sobre los datos que se importan"
+    },
+    "pt-BR": {
+      "url": "https://www.todoist.com/pt-BR/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Ajuda do Todoist sobre os dados incluídos na importação"
+    },
+    "ja": {
+      "url": "https://www.todoist.com/ja/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "インポートされる項目についての Todoist ヘルプ"
+    },
+    "it": {
+      "url": "https://www.todoist.com/it/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Guida di Todoist ai dati importati"
+    },
+    "nl": {
+      "url": "https://www.todoist.com/nl/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoist-hulp over welke gegevens worden geïmporteerd"
+    },
+    "ru": {
+      "url": "https://www.todoist.com/ru/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Справка Todoist о данных, которые переносятся"
+    },
+    "sv": {
+      "url": "https://www.todoist.com/sv/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoists hjälp om vilka uppgifter som följer med"
+    },
+    "da": {
+      "url": "https://www.todoist.com/da/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoists hjælp til, hvilke oplysninger der importeres"
+    },
+    "nb": {
+      "url": "https://www.todoist.com/nb/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoists hjelp om hvilke opplysninger som blir med"
+    },
+    "pl": {
+      "url": "https://www.todoist.com/pl/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Pomoc Todoist o tym, które dane są importowane"
+    },
+    "tr": {
+      "url": "https://www.todoist.com/tr/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Hangi verilerin aktarıldığı hakkında Todoist yardımı"
+    },
+    "ko": {
+      "url": "https://www.todoist.com/ko/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "가져오는 작업 정보에 관한 Todoist 도움말"
+    },
+    "zh-Hans": {
+      "url": "https://www.todoist.com/zh-CN/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoist 帮助：哪些任务信息可以导入"
+    },
+    "zh-Hant": {
+      "url": "https://www.todoist.com/zh-TW/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
+      "label": "Todoist 說明：可以匯入哪些工作資料"
     }
   }
 }

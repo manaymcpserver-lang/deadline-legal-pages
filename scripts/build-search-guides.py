@@ -150,7 +150,10 @@ def article_markup(guide, locale, guides_by_slug):
     updated = guide.get("updated", guide["published"])
     parts = [language_menu(guide, locale), f'<nav class="guide-breadcrumb" aria-label="{ui["guides"]}"><a href="{home}">{ui["home"]}</a><span aria-hidden="true">/</span><a href="{route(locale)}">{ui["guides"]}</a></nav>', '<article class="guide-article">', f'<header class="guides-heading"><p class="eyebrow">Nonlate · iPhone &amp; Android</p><h1>{esc(t["title"])}</h1><p>{esc(t["intro"])}</p><p class="guide-byline">Nonlate · <time datetime="{updated}">{updated}</time></p><p class="guide-disclosure">{esc(ui["disclosure"])}</p></header>', f'<section class="guide-answer" id="quick-answer"><h2>{ui["answer"]}</h2><p>{esc(t["answer"])}</p></section>', f'<nav class="guide-toc" aria-label="{ui["toc"]}"><h2>{ui["toc"]}</h2><ul>']
     parts.extend(f'<li><a href="#{s["id"]}">{esc(s["heading"])}</a></li>' for s in t["sections"])
-    parts.append(f'<li><a href="#questions">{ui["faq"]}</a></li></ul></nav>')
+    parts.append(f'<li><a href="#questions">{ui["faq"]}</a></li>')
+    if guide.get("sources"):
+        parts.append(f'<li><a href="#sources">{esc(ui["sources"])}</a></li>')
+    parts.append('</ul></nav>')
     for section in t["sections"]:
         parts.append(f'<section id="{section["id"]}"><h2>{esc(section["heading"])}</h2>')
         parts.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
@@ -174,7 +177,7 @@ def article_markup(guide, locale, guides_by_slug):
             ORIGIN + "/#integrations": {"url": ORIGIN + home + "#integrations", "label": strings["Integrations"]},
             ORIGIN + route("en", PILLAR): {"url": ORIGIN + route(locale, PILLAR), "label": pillar_title},
         }
-        parts.append(f'<section id="sources" class="guide-notes"><h2>{ui["sources"]}</h2><ul>')
+        parts.append(f'<section id="sources" class="guide-notes" tabindex="-1"><h2>{esc(ui["sources"])}</h2><ul>')
         for source in guide["sources"]:
             url = source["url"]
             localized = local_sources.get(url) or LOCALIZED_SOURCES.get(url, {}).get(locale)
