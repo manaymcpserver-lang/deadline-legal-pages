@@ -228,6 +228,23 @@ check("all homepages link to the three localized task integration guides", () =>
   }
 });
 
+check("search guide contents link to the localized sources section", () => {
+  for (const guide of searchGuides) {
+    for (const locale of Object.keys(guide.locales)) {
+      const route = searchGuidePath(locale, guide.slug);
+      const html = read(publicPages.get(route));
+      const toc = html.match(/<nav class="guide-toc"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "";
+      const link = toc.match(/<a href="#sources">([^<]+)<\/a>/)?.[1];
+      const heading = html.match(/<section id="sources"[^>]*><h2>([^<]+)<\/h2>/)?.[1];
+      if (guide.sources?.length) {
+        expect(link && heading && visibleText(link) === visibleText(heading), `missing or mismatched sources shortcut: ${route}`);
+      } else {
+        expect(!link && !heading, `unexpected sources shortcut: ${route}`);
+      }
+    }
+  }
+});
+
 check("homepage ships SoftwareApplication and FAQ structured data", () => {
   const html = read("index.html");
   const scripts = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
