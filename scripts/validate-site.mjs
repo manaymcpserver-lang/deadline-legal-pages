@@ -228,6 +228,23 @@ check("all homepages link to the three localized task integration guides", () =>
   }
 });
 
+check("all homepages link to the localized school and calendar guide topics", () => {
+  const topics = JSON.parse(readFileSync(join(repoRoot, "app/guides/topics.json"), "utf8"));
+  for (const locale of guideLocales) {
+    const home = read(locale === "en" ? "index.html" : `${locale}/index.html`);
+    const index = locale === "en" ? "/guides/" : `/guides/${locale}/`;
+    const destination = read(publicPages.get(index));
+
+    for (const [id, topic] of [["school-integration-guides", "school"], ["calendar-integration-guides", "school-calendars"]]) {
+      const nav = home.match(new RegExp(`<nav id="${id}"[^>]*>([\\s\\S]*?)</nav>`))?.[1] ?? "";
+      const label = nav.match(/<a href="([^"]+)">([^<]+)<\/a>/);
+      expect(label && label[1] === `${index}#${topic}`, `incorrect guide topic route: ${locale} ${topic}`);
+      expect(visibleText(label[2]) === topics.labels[locale][topic], `incorrect guide topic label: ${locale} ${topic}`);
+      expect(destination.includes(`<section id="${topic}"`), `missing guide topic: ${locale} ${topic}`);
+    }
+  }
+});
+
 check("search guide contents link to the localized sources section", () => {
   for (const guide of searchGuides) {
     for (const locale of Object.keys(guide.locales)) {
