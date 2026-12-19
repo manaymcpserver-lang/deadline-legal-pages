@@ -226,7 +226,9 @@ function getMotionPreference() {
 // The static page and its first client render agree. Films stay still until the
 // browser preference is known, including when opening a film section directly.
 const getServerMotionPreference = () => true;
-export default function Home({ taskGuides }: { taskGuides: { href: string; title: string }[] }) {
+type IntegrationGuides = Partial<Record<string, { id: string; links: { href: string; title: string }[] }>>;
+
+export default function Home({ integrationGuides }: { integrationGuides: IntegrationGuides }) {
     const { t, locale, localHref, screenshot } = useWebsiteLocale();
     const reducedMotion = useSyncExternalStore(subscribeMotionPreference, getMotionPreference, getServerMotionPreference);
     const [interceptOpen, setInterceptOpen] = useState(false);
@@ -504,20 +506,25 @@ export default function Home({ taskGuides }: { taskGuides: { href: string; title
             </div>
             </div>
             <div className="integration-grid">
-              {integrationGroups.map((group) => (<article className={`integration-group accent-${group.accent}`} key={group.title} data-reveal>
-                  <h3><span />{t(group.title)}</h3>
-                  <div>{t(group.items.map((item) => <SourcePill key={item.name} icon={item.icon} label={t(item.name)} note={t(item.platformNote)}/>))}</div>
-                  {group.title === "Tasks" && (
-                    <nav id="task-integration-guides" className="integration-guides" aria-labelledby="task-integration-guides-title">
-                      <h4 id="task-integration-guides-title">{t("Guides")}</h4>
-                      <ul>
-                        {taskGuides.map(({ href, title }) => (
-                          <li key={href}><a href={href}>{title}</a></li>
-                        ))}
-                      </ul>
-                    </nav>
-                  )}
-                </article>))}
+              {integrationGroups.map((group) => {
+                const guides = integrationGuides[group.title];
+                return (
+                  <article className={`integration-group accent-${group.accent}`} key={group.title} data-reveal>
+                    <h3><span />{t(group.title)}</h3>
+                    <div>{t(group.items.map((item) => <SourcePill key={item.name} icon={item.icon} label={t(item.name)} note={t(item.platformNote)}/>))}</div>
+                    {guides && (
+                      <nav id={guides.id} className="integration-guides" aria-labelledby={`${guides.id}-title`}>
+                        <h4 id={`${guides.id}-title`}>{t("Guides")}</h4>
+                        <ul>
+                          {guides.links.map(({ href, title }) => (
+                            <li key={href}><a href={href}>{title}</a></li>
+                          ))}
+                        </ul>
+                      </nav>
+                    )}
+                  </article>
+                );
+              })}
             </div>
             <p className="section-note">{t("Source availability, permissions, and sync speed vary by provider, platform, and plan. Imported calendar events appear in Schedule, but they are not due tasks and never trigger blocking.")}</p>
           </section>

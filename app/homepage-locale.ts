@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import locales from "./guides/locales.json";
+import guideTopics from "./guides/topics.json";
 import googleTasksGuide from "./guides/search-content/google-tasks.json";
 import todoistGuide from "./guides/search-content/todoist.json";
 import microsoftTodoGuide from "./guides/search-content/microsoft-todo.json";
@@ -26,13 +27,31 @@ export function homepageStrings(locale: string): WebsiteStrings {
   if (Object.keys(strings).length !== source.length) throw new Error(`Stale homepage translation keys: ${locale}`);
   return strings;
 }
-export function homepageTaskGuides(locale: string) {
+export function homepageIntegrationGuides(locale: string) {
   const base = locale === "en" ? "/guides/" : `/guides/${locale}/`;
-  return [googleTasksGuide, todoistGuide, microsoftTodoGuide].map(({ slug, locales }) => {
+  const labels = guideTopics.labels[locale as keyof typeof guideTopics.labels];
+  if (!labels) throw new Error(`Missing ${locale} guide topic labels`);
+
+  const taskGuides = [googleTasksGuide, todoistGuide, microsoftTodoGuide].map(({ slug, locales }) => {
     const copy = (locales as Record<string, { title: string }>)[locale];
     if (!copy) throw new Error(`Missing ${locale} title for task guide ${slug}`);
     return { href: `${base}${slug}/`, title: copy.title };
   });
+
+  return {
+    School: {
+      id: "school-integration-guides",
+      links: [{ href: `${base}#school`, title: labels.school }],
+    },
+    Calendars: {
+      id: "calendar-integration-guides",
+      links: [{ href: `${base}#school-calendars`, title: labels["school-calendars"] }],
+    },
+    Tasks: {
+      id: "task-integration-guides",
+      links: taskGuides,
+    },
+  };
 }
 
 export function homepageMetadata(locale: string): Metadata {
