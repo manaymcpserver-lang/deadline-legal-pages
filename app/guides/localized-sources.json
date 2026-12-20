@@ -1090,5 +1090,285 @@
       "url": "https://www.todoist.com/zh-TW/help/todoist/get-started/import-your-tasks-from-microsoft-to-do-to-todoist-X3sj3sRcO",
       "label": "Todoist 說明：可以匯入哪些工作資料"
     }
+  },
+  "https://support.apple.com/guide/iphone/set-schedules-and-time-allowances-iphb0c7313c9/ios": {
+    "es": {
+      "url": "https://support.apple.com/es-es/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Horarios y límites de Tiempo de uso"
+    },
+    "fr": {
+      "url": "https://support.apple.com/fr-fr/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Programmes et limites de Temps d’écran"
+    },
+    "ar": {
+      "url": "https://support.apple.com/ar-sa/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — جداول وحدود مدة استخدام الجهاز"
+    },
+    "zh-Hans": {
+      "url": "https://support.apple.com/zh-cn/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — 屏幕时间安排和限额"
+    },
+    "pt-BR": {
+      "url": "https://support.apple.com/pt-br/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Horários e limites no Tempo de Uso"
+    },
+    "pt-PT": {
+      "url": "https://support.apple.com/pt-pt/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Horários e limites no Tempo de ecrã"
+    },
+    "de": {
+      "url": "https://support.apple.com/de-de/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Zeitpläne und Limits in Bildschirmzeit"
+    },
+    "ja": {
+      "url": "https://support.apple.com/ja-jp/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — スクリーンタイムのスケジュールと制限"
+    },
+    "id": {
+      "url": "https://support.apple.com/id-id/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Jadwal dan batas Durasi Layar"
+    },
+    "ru": {
+      "url": "https://support.apple.com/ru-ru/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Расписания и лимиты экранного времени"
+    },
+    "ko": {
+      "url": "https://support.apple.com/ko-kr/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — 스크린 타임 일정 및 사용 시간 제한"
+    },
+    "it": {
+      "url": "https://support.apple.com/it-it/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Orari e limiti di Tempo di utilizzo"
+    },
+    "tr": {
+      "url": "https://support.apple.com/tr-tr/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Ekran Süresi zamanlamaları ve sınırları"
+    },
+    "vi": {
+      "url": "https://support.apple.com/vi-vn/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Lịch trình và giới hạn Thời gian sử dụng"
+    },
+    "pl": {
+      "url": "https://support.apple.com/pl-pl/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Harmonogramy i limity w funkcji Czas przed ekranem"
+    },
+    "th": {
+      "url": "https://support.apple.com/th-th/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — กำหนดเวลาและจำกัดเวลาหน้าจอ"
+    },
+    "nl": {
+      "url": "https://support.apple.com/nl-nl/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Schema’s en limieten voor Schermtijd"
+    },
+    "uk": {
+      "url": "https://support.apple.com/uk-ua/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Розклади й обмеження екранного часу"
+    },
+    "zh-Hant": {
+      "url": "https://support.apple.com/zh-tw/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — 螢幕使用時間排程和使用時限"
+    },
+    "cs": {
+      "url": "https://support.apple.com/cs-cz/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Rozvrhy a limity funkce Čas u obrazovky"
+    },
+    "sv": {
+      "url": "https://support.apple.com/sv-se/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Scheman och tidsgränser i Skärmtid"
+    },
+    "da": {
+      "url": "https://support.apple.com/da-dk/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Tidsplaner og tidsgrænser i Skærmtid"
+    },
+    "fi": {
+      "url": "https://support.apple.com/fi-fi/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Ruutuajan ajastukset ja aikarajat"
+    },
+    "el": {
+      "url": "https://support.apple.com/el-gr/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Προγράμματα και όρια στον Χρόνο επί οθόνης"
+    },
+    "hu": {
+      "url": "https://support.apple.com/hu-hu/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Képernyőidő-ütemezések és időkorlátok"
+    },
+    "nb": {
+      "url": "https://support.apple.com/no-no/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Planer og tidsgrenser i Skjermtid"
+    },
+    "ro": {
+      "url": "https://support.apple.com/ro-ro/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Programe și limite în Timp de utilizare"
+    },
+    "hr": {
+      "url": "https://support.apple.com/hr-hr/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Rasporedi i ograničenja u Vremenu uporabe zaslona"
+    },
+    "sk": {
+      "url": "https://support.apple.com/sk-sk/guide/iphone/iphb0c7313c9/ios",
+      "label": "Apple — Rozvrhy a limity vo funkcii Čas pred obrazovkou"
+    }
+  },
+  "https://support.google.com/android/answer/9346420?hl=en": {
+    "es": {
+      "url": "https://support.google.com/android/answer/9346420?hl=es",
+      "label": "Android — Bienestar digital y límites de uso"
+    },
+    "fr": {
+      "url": "https://support.google.com/android/answer/9346420?hl=fr",
+      "label": "Android — Bien-être numérique et limites d’utilisation"
+    },
+    "ar": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ar",
+      "label": "Android — الرفاهية الرقمية وحدود استخدام التطبيقات"
+    },
+    "zh-Hans": {
+      "url": "https://support.google.com/android/answer/9346420?hl=zh-Hans",
+      "label": "Android — 数字健康和应用使用时限"
+    },
+    "pt-BR": {
+      "url": "https://support.google.com/android/answer/9346420?hl=pt-BR",
+      "label": "Android — Bem-estar digital e limites de uso"
+    },
+    "pt-PT": {
+      "url": "https://support.google.com/android/answer/9346420?hl=pt-PT",
+      "label": "Android — Bem-estar digital e limites de utilização"
+    },
+    "de": {
+      "url": "https://support.google.com/android/answer/9346420?hl=de",
+      "label": "Android — Digital Wellbeing und App-Timer"
+    },
+    "ja": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ja",
+      "label": "Android — Digital Wellbeing とアプリのタイマー"
+    },
+    "id": {
+      "url": "https://support.google.com/android/answer/9346420?hl=id",
+      "label": "Android — Kesehatan Digital dan batas penggunaan aplikasi"
+    },
+    "ru": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ru",
+      "label": "Android — Цифровое благополучие и ограничения для приложений"
+    },
+    "ko": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ko",
+      "label": "Android — 디지털 웰빙과 앱 타이머"
+    },
+    "it": {
+      "url": "https://support.google.com/android/answer/9346420?hl=it",
+      "label": "Android — Benessere digitale e limiti per le app"
+    },
+    "tr": {
+      "url": "https://support.google.com/android/answer/9346420?hl=tr",
+      "label": "Android — Dijital Denge ve uygulama zamanlayıcıları"
+    },
+    "vi": {
+      "url": "https://support.google.com/android/answer/9346420?hl=vi",
+      "label": "Android — Digital Wellbeing và giới hạn sử dụng ứng dụng"
+    },
+    "pl": {
+      "url": "https://support.google.com/android/answer/9346420?hl=pl",
+      "label": "Android — Cyfrowa równowaga i limity aplikacji"
+    },
+    "th": {
+      "url": "https://support.google.com/android/answer/9346420?hl=th",
+      "label": "Android — ไลฟ์สไตล์ดิจิทัลและการจำกัดเวลาใช้แอป"
+    },
+    "nl": {
+      "url": "https://support.google.com/android/answer/9346420?hl=nl",
+      "label": "Android — Digitaal welzijn en app-timers"
+    },
+    "uk": {
+      "url": "https://support.google.com/android/answer/9346420?hl=uk",
+      "label": "Android — Цифровий добробут і таймери додатків"
+    },
+    "zh-Hant": {
+      "url": "https://support.google.com/android/answer/9346420?hl=zh-Hant",
+      "label": "Android — 數位健康和應用程式使用時間限制"
+    },
+    "he": {
+      "url": "https://support.google.com/android/answer/9346420?hl=iw",
+      "label": "Android — שימוש חכם בדיגיטל והגבלת זמן שימוש באפליקציות"
+    },
+    "cs": {
+      "url": "https://support.google.com/android/answer/9346420?hl=cs",
+      "label": "Android — Digitální rovnováha a časové limity aplikací"
+    },
+    "sv": {
+      "url": "https://support.google.com/android/answer/9346420?hl=sv",
+      "label": "Android — Digitalt välmående och apptimers"
+    },
+    "da": {
+      "url": "https://support.google.com/android/answer/9346420?hl=da",
+      "label": "Android — Digital balance og tidsgrænser for apps"
+    },
+    "fi": {
+      "url": "https://support.google.com/android/answer/9346420?hl=fi",
+      "label": "Android — Digitaalinen hyvinvointi ja sovellusten käyttörajat"
+    },
+    "el": {
+      "url": "https://support.google.com/android/answer/9346420?hl=el",
+      "label": "Android — Digital Wellbeing και χρονικά όρια εφαρμογών"
+    },
+    "hu": {
+      "url": "https://support.google.com/android/answer/9346420?hl=hu",
+      "label": "Android — Digitális jóllét és alkalmazásidőzítők"
+    },
+    "nb": {
+      "url": "https://support.google.com/android/answer/9346420?hl=no",
+      "label": "Android — Digital balanse og tidsgrenser for apper"
+    },
+    "ro": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ro",
+      "label": "Android — Bunăstare digitală și limite de utilizare a aplicațiilor"
+    },
+    "hr": {
+      "url": "https://support.google.com/android/answer/9346420?hl=hr",
+      "label": "Android — Digitalna ravnoteža i vremenska ograničenja za aplikacije"
+    },
+    "sk": {
+      "url": "https://support.google.com/android/answer/9346420?hl=sk",
+      "label": "Android — Digitálna rovnováha a časové limity aplikácií"
+    },
+    "hi": {
+      "url": "https://support.google.com/android/answer/9346420?hl=hi",
+      "label": "Android — डिजिटल वेलबीइंग और ऐप के इस्तेमाल की समय-सीमा"
+    },
+    "fa": {
+      "url": "https://support.google.com/android/answer/9346420?hl=fa",
+      "label": "Android — آسایش دیجیتالی و محدودیت زمانی برنامه‌ها"
+    },
+    "ca": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ca",
+      "label": "Android — Benestar digital i límits d’ús de les aplicacions"
+    },
+    "ms": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ms",
+      "label": "Android — Kesejahteraan Digital dan had penggunaan apl"
+    },
+    "bn": {
+      "url": "https://support.google.com/android/answer/9346420?hl=bn",
+      "label": "Android — Digital Wellbeing ও অ্যাপ ব্যবহারের সময়সীমা"
+    },
+    "ta": {
+      "url": "https://support.google.com/android/answer/9346420?hl=ta",
+      "label": "Android — டிஜிட்டல் வெல்பீயிங் மற்றும் ஆப்ஸ் பயன்பாட்டு நேர வரம்புகள்"
+    },
+    "te": {
+      "url": "https://support.google.com/android/answer/9346420?hl=te",
+      "label": "Android — Digital Wellbeing, యాప్ వినియోగ సమయ పరిమితులు"
+    },
+    "fil": {
+      "url": "https://support.google.com/android/answer/9346420?hl=fil",
+      "label": "Android — Digital Wellness at mga limitasyon sa oras ng paggamit ng app"
+    },
+    "sl": {
+      "url": "https://support.google.com/android/answer/9346420?hl=sl",
+      "label": "Android — Digitalna dobrobit in časovne omejitve aplikacij"
+    },
+    "mr": {
+      "url": "https://support.google.com/android/answer/9346420?hl=mr",
+      "label": "Android — डिजिटल संतुलन आणि अ‍ॅप वापराची वेळमर्यादा"
+    }
   }
 }

@@ -111,7 +111,7 @@
       ]
     },
     "study.json": {
-      "sha256": "f3c0e170362cc0dc436d41ef01cdb8db1d6fdda7bc8100ef6e7893da0c6317c8",
+      "sha256": "801c11ca80a3f43693d9765f839621da9e467d86908d9a792b25f4a9c1def397",
       "status": "reviewed",
       "locales": [
         "en",
@@ -327,7 +327,7 @@
       "method": "Complete AI-assisted translations with in-session semantic and structural review against the English guide; not native-speaker certification."
     },
     "blocker-2027.json": {
-      "sha256": "6c79f0be3dbb80712e2f857f63a72b518bdd0adc415fafea78daf428ab0cebc3",
+      "sha256": "911d4d119670cc125833587c9e057e415a3cfaa21eb379bae8e381e179e527eb",
       "status": "reviewed",
       "locales": [
         "en",
