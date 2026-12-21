@@ -1,13 +1,14 @@
 {
   "slug": "google-tasks-distraction-blocker",
   "published": "2026-10-27",
+  "updated": "2026-12-21",
   "related": [
     "todoist-distraction-blocker",
     "block-distracting-apps-until-tasks-are-done"
   ],
   "sources": [
     {
-      "label": "Google Tasks: task dates and API limitations",
+      "label": "Google Tasks API — Scheduled dates and deadlines",
       "url": "https://developers.google.com/workspace/tasks/reference/rest/v1/tasks"
     },
     {
@@ -34,7 +35,7 @@
           "id": "check-dates",
           "heading": "Check the imported date before trusting the blocker",
           "paragraphs": [
-            "A work session, a reminder and a real deadline are different. Google’s public Tasks API exposes a scheduled day, not the task’s deadline, and does not preserve the time of day. Do not assume a precise time or deadline shown in Google Calendar transfers unchanged. Check the real deadline separately and the date Nonlate actually displays. Test an ordinary task before depending on the connection for important work."
+            "The Google Tasks API exposes a scheduled day and a separate deadline date. The scheduled time of day is unavailable through the API. Compare the date shown in Nonlate with the date you need to work from. Test an ordinary task before relying on blocking for an important deadline."
           ]
         },
         {
@@ -83,7 +84,7 @@
           "id": "check-dates",
           "heading": "Revisa la fecha importada antes de confiar en el bloqueo",
           "paragraphs": [
-            "Una sesión de trabajo, un recordatorio y una fecha límite real son cosas distintas. La API pública de Google Tasks ofrece el día programado, no la fecha límite de la tarea, y no conserva la hora. No supongas que una hora o fecha límite de Google Calendar se transferirá intacta. Comprueba por separado el plazo real y la fecha que muestra Nonlate. Prueba una tarea normal antes de depender de la conexión para trabajo importante."
+            "La API de Google Tasks ofrece un día programado y una fecha límite por separado. La hora programada no está disponible en la API. Compara la fecha que muestra Nonlate con la que necesitas tener en cuenta. Haz una prueba con una tarea normal antes de depender del bloqueo para un plazo importante."
           ]
         },
         {
@@ -132,7 +133,7 @@
           "id": "check-dates",
           "heading": "Vérifiez la date importée avant de compter sur le blocage",
           "paragraphs": [
-            "Une séance de travail, un rappel et une véritable échéance sont différents. L’API publique de Google Tasks fournit le jour planifié, pas la date limite de la tâche, et ne conserve pas l’heure. Ne supposez pas qu’une heure précise ou une échéance de Google Calendar sera transférée telle quelle. Vérifiez séparément la véritable échéance et la date affichée dans Nonlate. Testez une tâche ordinaire avant de compter sur la connexion pour du travail important."
+            "L’API de Google Tasks fournit le jour prévu et une date limite distincte. L’heure prévue n’est pas disponible dans l’API. Comparez la date affichée dans Nonlate avec celle qui compte pour votre travail. Faites un essai avec une tâche ordinaire avant de compter sur le blocage pour une échéance importante."
           ]
         },
         {
@@ -181,7 +182,7 @@
           "id": "check-dates",
           "heading": "रोक पर भरोसा करने से पहले आयातित तारीख जाँचें",
           "paragraphs": [
-            "काम का सत्र, याद दिलाने वाली सूचना और असली अंतिम तारीख अलग बातें हैं। Google Tasks का सार्वजनिक API निर्धारित दिन देता है, काम की असली अंतिम तारीख नहीं, और दिन का समय सुरक्षित नहीं रखता। Google Calendar का सटीक समय या अंतिम तारीख ज्यों की त्यों आएगी, ऐसा न मानें। असली अंतिम तारीख अलग से जाँचें और Nonlate में दिखाई गई तारीख देखें। जरूरी काम के लिए भरोसा करने से पहले साधारण काम पर परीक्षण करें।"
+            "Google Tasks API तय किया गया दिन और उसकी अलग अंतिम तारीख उपलब्ध कराता है। तय किया गया समय API में उपलब्ध नहीं है। Nonlate में दिख रही तारीख की तुलना उस तारीख से करें जिसके हिसाब से आपको काम करना है। किसी अहम समय-सीमा के लिए ब्लॉकिंग पर भरोसा करने से पहले एक सामान्य काम पर इसे आज़माएँ।"
           ]
         },
         {
@@ -230,7 +231,7 @@
           "id": "check-dates",
           "heading": "راجع التاريخ المستورد قبل الاعتماد على الحظر",
           "paragraphs": [
-            "جلسة العمل والتذكير والموعد النهائي الحقيقي أشياء مختلفة. توفّر واجهة Google Tasks العامة اليوم المجدول، لا الموعد النهائي للمهمة، ولا تحتفظ بوقت اليوم. لا تفترض أن ساعة دقيقة أو موعداً نهائياً في Google Calendar سينتقل كما هو. تحقق من الموعد النهائي الحقيقي بشكل منفصل ومن التاريخ الذي يعرضه Nonlate فعلياً. اختبر مهمة عادية قبل الاعتماد على الاتصال لعمل مهم."
+            "توفّر واجهة Google Tasks البرمجية يومًا مجدولًا وتاريخًا منفصلًا للاستحقاق. وقت التنفيذ المجدول غير متاح عبر الواجهة. قارن التاريخ الذي يعرضه Nonlate بالتاريخ الذي تحتاج إلى العمل وفقه. جرّب الحظر على مهمة عادية قبل الاعتماد عليه لموعد مهم."
           ]
         },
         {
@@ -279,7 +280,7 @@
           "id": "check-dates",
           "heading": "依赖拦截前，先核对导入日期",
           "paragraphs": [
-            "工作时段、提醒和真正的截止日期并不相同。Google Tasks 的公开 API 提供的是安排执行的日期，而非任务的截止日期，也不保留具体时刻。不要假定 Google Calendar 显示的准确时间或截止日期会原样传入。请另行核对真正的截止日期，并检查 Nonlate 实际显示的日期。先用普通任务测试，再将连接用于重要工作。"
+            "Google Tasks API 会提供计划执行日期和单独的截止日期。API 不提供计划执行的具体时间。请核对 Nonlate 显示的日期是否符合你的安排。先用一项普通任务测试，再为重要截止日期启用并依赖应用拦截。"
           ]
         },
         {
@@ -328,7 +329,7 @@
           "id": "check-dates",
           "heading": "Confira a data importada antes de confiar no bloqueio",
           "paragraphs": [
-            "Uma sessão de trabalho, um lembrete e um prazo real são coisas diferentes. A API pública do Google Tasks fornece o dia agendado, não o prazo final da tarefa, e não preserva o horário. Não presuma que um horário ou prazo do Google Calendar será transferido sem alterações. Confira separadamente o prazo real e a data que o Nonlate exibe. Teste uma tarefa comum antes de depender da conexão para trabalho importante."
+            "A API do Google Tasks informa o dia programado e uma data de prazo separada. O horário programado não está disponível pela API. Compare a data exibida no Nonlate com a que você precisa seguir. Teste com uma tarefa comum antes de depender do bloqueio para um prazo importante."
           ]
         },
         {
@@ -377,7 +378,7 @@
           "id": "check-dates",
           "heading": "Confirme a data importada antes de confiar no bloqueio",
           "paragraphs": [
-            "Uma sessão de trabalho, um lembrete e um prazo real são coisas diferentes. A API pública do Google Tasks disponibiliza o dia agendado, não o prazo final da tarefa, e não preserva a hora. Não pressuponha que uma hora ou prazo do Google Calendar será transferido sem alterações. Confirme separadamente o prazo real e a data mostrada no Nonlate. Teste uma tarefa corrente antes de depender da ligação para trabalho importante."
+            "A API do Google Tasks fornece o dia agendado e uma data-limite separada. A hora agendada não está disponível na API. Compare a data apresentada no Nonlate com a data que precisa de seguir. Teste uma tarefa habitual antes de contar com o bloqueio para um prazo importante."
           ]
         },
         {
@@ -426,7 +427,7 @@
           "id": "check-dates",
           "heading": "Prüfe das importierte Datum, bevor du dich auf die Sperre verlässt",
           "paragraphs": [
-            "Eine Arbeitseinheit, eine Erinnerung und eine tatsächliche Frist sind verschieden. Die öffentliche Google-Tasks-API liefert den geplanten Tag, nicht die eigentliche Aufgabenfrist, und bewahrt keine Uhrzeit. Gehe nicht davon aus, dass eine genaue Zeit oder Frist aus Google Calendar unverändert übertragen wird. Prüfe die tatsächliche Frist separat und das in Nonlate angezeigte Datum. Teste eine gewöhnliche Aufgabe, bevor du die Verbindung für wichtige Arbeit nutzt."
+            "Die Google-Tasks-API liefert den geplanten Tag und ein separates Fristdatum. Die geplante Uhrzeit ist über die API nicht verfügbar. Vergleichen Sie das in Nonlate angezeigte Datum mit dem Datum, an dem Sie sich orientieren müssen. Testen Sie die Sperre mit einer gewöhnlichen Aufgabe, bevor Sie sich bei einer wichtigen Frist darauf verlassen."
           ]
         },
         {
@@ -475,7 +476,7 @@
           "id": "check-dates",
           "heading": "ブロックに頼る前に取り込んだ日付を確認",
           "paragraphs": [
-            "作業時間、通知、実際の締め切りは別の情報です。Google Tasksの公開APIが提供するのは実行予定日であり、タスクの締め切りではなく、時刻も保持されません。Google Calendarの正確な時刻や締め切りがそのまま移るとは考えないでください。実際の締め切りを別途確認し、Nonlateが表示する日付も確認します。重要な仕事に頼る前に通常のタスクで試しましょう。"
+            "Google Tasks API は予定日と、それとは別の締め切り日を提供します。予定時刻は API から取得できません。Nonlate に表示される日付を、作業の基準にしたい日付と照らし合わせてください。重要な締め切りでブロック機能を頼りにする前に、通常のタスクで試しましょう。"
           ]
         },
         {
@@ -524,7 +525,7 @@
           "id": "check-dates",
           "heading": "Periksa tanggal impor sebelum mengandalkan pemblokir",
           "paragraphs": [
-            "Sesi kerja, pengingat dan tenggat sebenarnya berbeda. API publik Google Tasks menyediakan hari terjadwal, bukan tenggat tugas, dan tidak mempertahankan jamnya. Jangan anggap jam tepat atau tenggat di Google Calendar berpindah tanpa perubahan. Periksa tenggat sebenarnya secara terpisah dan tanggal yang ditampilkan Nonlate. Uji tugas biasa sebelum mengandalkan koneksi untuk pekerjaan penting."
+            "API Google Tasks menyediakan tanggal terjadwal dan tanggal tenggat yang terpisah. Jam yang dijadwalkan tidak tersedia melalui API. Bandingkan tanggal yang ditampilkan Nonlate dengan tanggal yang perlu Anda jadikan acuan. Uji satu tugas biasa sebelum mengandalkan pemblokiran untuk tenggat penting."
           ]
         },
         {
@@ -573,7 +574,7 @@
           "id": "check-dates",
           "heading": "Проверьте импортированную дату, прежде чем полагаться на блокировку",
           "paragraphs": [
-            "Рабочий сеанс, напоминание и реальный крайний срок — разные данные. Публичный API Google Tasks передаёт запланированный день, а не крайний срок задачи, и не сохраняет время суток. Не ожидайте точного переноса времени или крайнего срока из Google Calendar. Отдельно проверьте реальный срок и дату, показанную в Nonlate. Испытайте обычную задачу, прежде чем полагаться на подключение для важной работы."
+            "API Google Tasks передаёт запланированный день и отдельно дату крайнего срока. Запланированное время суток через API недоступно. Сравните дату в Nonlate с той, на которую нужно ориентироваться. Проверьте блокировку на обычной задаче, прежде чем полагаться на неё для важного срока."
           ]
         },
         {
@@ -622,7 +623,7 @@
           "id": "check-dates",
           "heading": "차단에 의존하기 전에 가져온 날짜 확인하기",
           "paragraphs": [
-            "작업 시간, 알림, 실제 마감일은 서로 다릅니다. Google Tasks 공개 API는 작업의 실제 마감일이 아닌 예정된 날짜를 제공하며 시각도 보존하지 않습니다. Google Calendar의 정확한 시간이나 마감일이 그대로 전달된다고 가정하지 마세요. 실제 마감일을 따로 확인하고 Nonlate가 표시하는 날짜도 살펴보세요. 중요한 업무에 의존하기 전에 일반 작업으로 테스트하세요."
+            "Google Tasks API는 예정일과 별도의 마감일을 제공합니다. 예정된 시각은 API로 확인할 수 없습니다. Nonlate에 표시되는 날짜를 실제 기준으로 삼아야 할 날짜와 비교하세요. 중요한 마감에 차단 기능을 사용하기 전에 일반 작업으로 먼저 테스트하세요."
           ]
         },
         {
@@ -671,7 +672,7 @@
           "id": "check-dates",
           "heading": "Controlla la data importata prima di affidarti al blocco",
           "paragraphs": [
-            "Una sessione di lavoro, un promemoria e una scadenza reale sono cose diverse. L’API pubblica di Google Tasks fornisce il giorno pianificato, non la scadenza effettiva dell’attività, e non conserva l’ora. Non presumere che un orario o una scadenza di Google Calendar passi senza modifiche. Controlla separatamente la scadenza reale e la data mostrata da Nonlate. Prova un’attività normale prima di affidarti al collegamento per lavoro importante."
+            "L’API di Google Tasks espone il giorno pianificato e una data di scadenza separata. L’orario pianificato non è disponibile tramite l’API. Confronta la data mostrata in Nonlate con quella che devi seguire. Fai una prova con un’attività ordinaria prima di affidarti al blocco per una scadenza importante."
           ]
         },
         {
@@ -720,7 +721,7 @@
           "id": "check-dates",
           "heading": "Engellemeye güvenmeden önce aktarılan tarihi kontrol edin",
           "paragraphs": [
-            "Çalışma oturumu, hatırlatıcı ve gerçek son tarih farklıdır. Google Tasks’ın herkese açık API’si görevin gerçek son tarihini değil planlanan günü sunar ve gün içindeki saati korumaz. Google Calendar’daki kesin saatin veya son tarihin aynen aktarılacağını varsaymayın. Gerçek son tarihi ayrı, Nonlate’in gösterdiği tarihi de ayrıca kontrol edin. Önemli işlerde bağlantıya güvenmeden önce sıradan bir görevle deneyin."
+            "Google Tasks API'si planlanan günü ve ayrı bir son tarihi sunar. Planlanan saat API üzerinden alınamaz. Nonlate'te görünen tarihi esas almanız gereken tarihle karşılaştırın. Önemli bir son tarih için engellemeye güvenmeden önce sıradan bir görevle deneyin."
           ]
         },
         {
@@ -769,7 +770,7 @@
           "id": "check-dates",
           "heading": "Kiểm tra ngày đã nhập trước khi dựa vào bộ chặn",
           "paragraphs": [
-            "Buổi làm việc, lời nhắc và hạn chót thực sự là những thông tin khác nhau. API công khai của Google Tasks cung cấp ngày dự kiến làm, không phải hạn chót của nhiệm vụ, và không giữ giờ trong ngày. Đừng cho rằng giờ chính xác hay hạn chót trong Google Calendar sẽ chuyển nguyên vẹn. Kiểm tra hạn chót thật riêng biệt và ngày Nonlate hiển thị. Thử việc thông thường trước khi dựa vào kết nối cho công việc quan trọng."
+            "API Google Tasks cung cấp ngày dự kiến thực hiện và một ngày hạn chót riêng. Giờ dự kiến không có trong API. Hãy đối chiếu ngày hiển thị trong Nonlate với ngày bạn cần lấy làm mốc. Thử tính năng chặn với một việc thông thường trước khi dựa vào tính năng này cho hạn chót quan trọng."
           ]
         },
         {
@@ -818,7 +819,7 @@
           "id": "check-dates",
           "heading": "Sprawdź importowaną datę, zanim zaufasz blokadzie",
           "paragraphs": [
-            "Sesja pracy, przypomnienie i rzeczywisty termin końcowy to różne dane. Publiczne API Google Tasks przekazuje zaplanowany dzień, a nie ostateczny termin zadania, i nie zachowuje godziny. Nie zakładaj, że dokładna godzina lub termin z Google Calendar przeniesie się bez zmian. Osobno sprawdź rzeczywisty termin i datę wyświetlaną w Nonlate. Przetestuj zwykłe zadanie przed wykorzystaniem połączenia do ważnej pracy."
+            "Interfejs API Google Tasks udostępnia zaplanowany dzień i oddzielną datę terminu wykonania. Zaplanowana godzina nie jest dostępna przez API. Porównaj datę wyświetlaną w Nonlate z datą, którą musisz uwzględnić. Wypróbuj blokowanie na zwykłym zadaniu, zanim oprzesz na nim pracę nad czymś z ważnym terminem."
           ]
         },
         {
@@ -867,7 +868,7 @@
           "id": "check-dates",
           "heading": "پیش از اتکا به مسدودسازی، تاریخ واردشده را بررسی کنید",
           "paragraphs": [
-            "جلسه کار، یادآور و مهلت واقعی متفاوت‌اند. API عمومی Google Tasks روز برنامه‌ریزی‌شده را ارائه می‌کند، نه مهلت نهایی کار، و ساعت را حفظ نمی‌کند. فرض نکنید ساعت دقیق یا مهلت Google Calendar بی‌تغییر منتقل می‌شود. مهلت واقعی را جداگانه و تاریخ نمایش‌داده‌شده در Nonlate را نیز بررسی کنید. پیش از اتکا به اتصال برای کار مهم، یک کار معمولی را آزمایش کنید."
+            "رابط برنامه‌نویسی Google Tasks روز برنامه‌ریزی‌شده و یک تاریخ سررسید جداگانه را ارائه می‌کند. ساعت برنامه‌ریزی‌شده از طریق این رابط در دسترس نیست. تاریخ نمایش‌داده‌شده در Nonlate را با تاریخی که باید بر اساس آن کار کنید مقایسه کنید. پیش از اتکا به مسدودسازی برای یک سررسید مهم، آن را با یک کار عادی امتحان کنید."
           ]
         },
         {
@@ -916,7 +917,7 @@
           "id": "check-dates",
           "heading": "ตรวจวันที่นำเข้าก่อนพึ่งพาตัวบล็อก",
           "paragraphs": [
-            "ช่วงทำงาน การเตือน และกำหนดส่งจริงเป็นคนละอย่าง API สาธารณะของ Google Tasks ให้วันที่วางแผนจะทำ ไม่ใช่กำหนดส่งของงาน และไม่เก็บเวลาในวันนั้น อย่าคิดว่าเวลาที่แน่นอนหรือกำหนดส่งใน Google Calendar จะส่งต่อมาเหมือนเดิม ตรวจสอบกำหนดส่งจริงแยกต่างหากและวันที่ Nonlate แสดง ทดสอบกับงานทั่วไปก่อนพึ่งพาการเชื่อมต่อสำหรับงานสำคัญ"
+            "API ของ Google Tasks แสดงวันที่วางแผนทำงานและวันครบกำหนดแยกกัน แต่ไม่มีเวลาในวันนั้นที่ตั้งไว้ ให้เทียบวันที่ที่ Nonlate แสดงกับวันที่ที่คุณต้องใช้เป็นหลัก ลองทดสอบกับงานทั่วไปก่อนพึ่งการบล็อกสำหรับงานที่มีกำหนดส่งสำคัญ"
           ]
         },
         {
@@ -965,7 +966,7 @@
           "id": "check-dates",
           "heading": "Controleer de geïmporteerde datum voordat je op de blokkering vertrouwt",
           "paragraphs": [
-            "Een werksessie, herinnering en werkelijke deadline zijn verschillend. De openbare Google Tasks-API geeft de geplande dag, niet de echte taakdeadline, en bewaart geen tijdstip. Verwacht niet dat een exacte tijd of deadline uit Google Calendar ongewijzigd overkomt. Controleer de echte deadline apart en bekijk de datum die Nonlate toont. Test een gewone taak voordat je de koppeling voor belangrijk werk gebruikt."
+            "De Google Tasks-API geeft de geplande dag en een aparte deadline door. Het geplande tijdstip is niet beschikbaar via de API. Vergelijk de datum in Nonlate met de datum waarop je je werk moet afstemmen. Test de blokkering met een gewone taak voordat je erop vertrouwt voor een belangrijke deadline."
           ]
         },
         {
@@ -1014,7 +1015,7 @@
           "id": "check-dates",
           "heading": "Перевірте імпортовану дату, перш ніж покладатися на блокування",
           "paragraphs": [
-            "Робочий сеанс, нагадування та справжній кінцевий строк — різні дані. Публічний API Google Tasks передає запланований день, а не кінцевий строк завдання, і не зберігає час доби. Не очікуйте незмінного перенесення точного часу чи строку з Google Calendar. Окремо перевірте справжній строк і дату, показану в Nonlate. Протестуйте звичайне завдання перед використанням підключення для важливої роботи."
+            "API Google Tasks надає запланований день і окрему дату кінцевого терміну. Запланований час доби через API недоступний. Порівняйте дату в Nonlate з датою, на яку потрібно орієнтуватися. Перевірте блокування на звичайному завданні, перш ніж покладатися на нього для важливого терміну."
           ]
         },
         {
@@ -1063,7 +1064,7 @@
           "id": "check-dates",
           "heading": "বাধার ওপর নির্ভর করার আগে আমদানি করা তারিখ যাচাই করুন",
           "paragraphs": [
-            "কাজের সেশন, স্মারক ও প্রকৃত শেষ সময় আলাদা। Google Tasks-এর প্রকাশ্য API নির্ধারিত কাজের দিন দেয়, কাজের প্রকৃত শেষ তারিখ নয়, এবং দিনের সময় রাখে না। Google Calendar-এর সঠিক সময় বা শেষ তারিখ অপরিবর্তিত আসবে ধরে নেবেন না। প্রকৃত শেষ সময় আলাদা করে যাচাই করুন এবং Nonlate-এ দেখানো তারিখ দেখুন। গুরুত্বপূর্ণ কাজে নির্ভর করার আগে সাধারণ কাজ দিয়ে পরীক্ষা করুন।"
+            "Google Tasks API কাজের নির্ধারিত দিন ও আলাদা সময়সীমার তারিখ দেয়। দিনের নির্ধারিত সময় API থেকে পাওয়া যায় না। Nonlate-এ দেখানো তারিখের সঙ্গে যে তারিখ ধরে কাজ করতে হবে, সেটি মিলিয়ে দেখুন। গুরুত্বপূর্ণ সময়সীমার জন্য ব্লকিংয়ের ওপর নির্ভর করার আগে একটি সাধারণ কাজ দিয়ে পরীক্ষা করুন।"
           ]
         },
         {
@@ -1112,7 +1113,7 @@
           "id": "check-dates",
           "heading": "پابندی پر بھروسا کرنے سے پہلے درآمد شدہ تاریخ جانچیں",
           "paragraphs": [
-            "کام کا سیشن، یاد دہانی اور حقیقی آخری تاریخ الگ باتیں ہیں۔ Google Tasks کا عوامی API کام کا طے شدہ دن دیتا ہے، حقیقی آخری تاریخ نہیں، اور دن کا وقت محفوظ نہیں رکھتا۔ Google Calendar کا درست وقت یا آخری تاریخ جوں کی توں منتقل ہونا فرض نہ کریں۔ اصل آخری تاریخ الگ جانچیں اور Nonlate کی دکھائی تاریخ بھی دیکھیں۔ اہم کام میں بھروسا کرنے سے پہلے عام کام آزمائیں۔"
+            "Google Tasks API طے شدہ دن اور الگ آخری تاریخ فراہم کرتا ہے۔ دن کا طے شدہ وقت API کے ذریعے دستیاب نہیں ہے۔ Nonlate میں دکھائی گئی تاریخ کو اس تاریخ سے ملائیں جس کے مطابق آپ کو کام کرنا ہے۔ اہم آخری تاریخ کے لیے بلاکنگ پر بھروسا کرنے سے پہلے کسی عام کام پر اسے آزمائیں۔"
           ]
         },
         {
@@ -1161,7 +1162,7 @@
           "id": "check-dates",
           "heading": "தடுப்பை நம்புவதற்கு முன் இறக்குமதி தேதியைச் சரிபார்க்கவும்",
           "paragraphs": [
-            "வேலை நேரம், நினைவூட்டல், உண்மையான இறுதிக்கெடு வெவ்வேறானவை. Google Tasks பொது API திட்டமிட்ட செயல் நாளைத் தருகிறது; பணியின் இறுதிக்கெடுவை அல்ல. நாளின் நேரத்தையும் பாதுகாக்காது. Google Calendar நேரமோ கெடுவோ மாறாமல் வரும் எனக் கருத வேண்டாம். உண்மையான கெடுவைத் தனியாகச் சரிபார்த்து, Nonlate காட்டும் தேதியையும் பார்க்கவும். முக்கிய வேலைக்கு நம்பும் முன் சாதாரண பணியில் சோதிக்கவும்."
+            "Google Tasks API திட்டமிட்ட நாளையும் தனியான காலக்கெடு தேதியையும் வழங்குகிறது. திட்டமிட்ட நேரம் API வழியாகக் கிடைக்காது. Nonlate காட்டும் தேதியை நீங்கள் பின்பற்ற வேண்டிய தேதியுடன் ஒப்பிடுங்கள். முக்கியமான காலக்கெடுவுக்குத் தடுப்பை நம்புவதற்கு முன், சாதாரணப் பணி ஒன்றில் சோதித்துப் பாருங்கள்."
           ]
         },
         {
@@ -1210,7 +1211,7 @@
           "id": "check-dates",
           "heading": "నిరోధంపై ఆధారపడే ముందు దిగుమతి తేదీ తనిఖీ చేయండి",
           "paragraphs": [
-            "పని సెషన్, గుర్తింపు, అసలు చివరి గడువు వేర్వేరు. Google Tasks పబ్లిక్ API పని చేయడానికి ప్రణాళిక చేసిన రోజును ఇస్తుంది, పని చివరి గడువును కాదు; సమయాన్నీ నిలుపుకోదు. Google Calendarలోని ఖచ్చిత సమయం లేదా గడువు యథాతథంగా వస్తుందని అనుకోకండి. అసలు గడువును విడిగా తనిఖీ చేసి Nonlate చూపే తేదీనీ చూడండి. ముఖ్య పనికి ఆధారపడే ముందు సాధారణ పనితో పరీక్షించండి."
+            "Google Tasks API షెడ్యూల్ చేసిన రోజును, విడిగా గడువు తేదీని అందిస్తుంది. షెడ్యూల్ చేసిన సమయం API ద్వారా అందుబాటులో ఉండదు. Nonlateలో కనిపించే తేదీని మీరు పాటించాల్సిన తేదీతో పోల్చండి. ముఖ్యమైన గడువుకు బ్లాకింగ్‌పై ఆధారపడే ముందు ఒక సాధారణ పనితో పరీక్షించండి."
           ]
         },
         {
@@ -1259,7 +1260,7 @@
           "id": "check-dates",
           "heading": "依賴封鎖之前，先核對匯入日期",
           "paragraphs": [
-            "工作時段、提醒與真正的截止日期並不相同。Google Tasks 的公開 API 提供的是安排執行的日期，而非任務的截止日期，也不保留確切時刻。不要假定 Google Calendar 顯示的準確時間或期限會原樣傳入。請另行核對真正的截止日期，並檢查 Nonlate 實際顯示的日期。先以普通任務測試，再將連接用於重要工作。"
+            "Google Tasks API 會提供預定執行日期及另外的到期日。API 無法取得預定執行的具體時間。請核對 Nonlate 顯示的日期與你需要依循的日期。先用一項一般工作測試，再依賴封鎖功能來應付重要期限。"
           ]
         },
         {
@@ -1308,7 +1309,7 @@
           "id": "check-dates",
           "heading": "בדקו את התאריך שיובא לפני שמסתמכים על החסימה",
           "paragraphs": [
-            "זמן עבודה, תזכורת ומועד אחרון אמיתי הם נתונים שונים. ה־API הציבורי של Google Tasks מספק יום מתוכנן, לא את המועד האחרון של המשימה, ואינו משמר שעה ביום. אל תניחו ששעה מדויקת או מועד אחרון ב־Google Calendar יועברו ללא שינוי. בדקו בנפרד את המועד האמיתי ואת התאריך שמציג Nonlate. נסו משימה רגילה לפני הסתמכות על החיבור לעבודה חשובה."
+            "ממשק ה־API של Google Tasks מספק יום מתוכנן ותאריך יעד נפרד. השעה המתוכננת אינה זמינה דרך ה־API. השוו את התאריך שמוצג ב־Nonlate לתאריך שלפיו צריך לעבוד. בדקו את החסימה עם משימה רגילה לפני שתסתמכו עליה לקראת מועד חשוב."
           ]
         },
         {
@@ -1357,7 +1358,7 @@
           "id": "check-dates",
           "heading": "Suriin ang na-import na petsa bago umasa sa pagharang",
           "paragraphs": [
-            "Magkaiba ang oras ng trabaho, paalala at tunay na deadline. Ang pampublikong API ng Google Tasks ay nagbibigay ng araw na nakaiskedyul, hindi ng deadline ng gawain, at hindi pinapanatili ang oras. Huwag ipagpalagay na eksaktong lilipat ang oras o deadline mula sa Google Calendar. Suriin nang hiwalay ang tunay na deadline at ang petsang ipinapakita ng Nonlate. Subukan muna ang ordinaryong gawain bago umasa sa koneksiyon para sa mahalagang trabaho."
+            "Ibinibigay ng Google Tasks API ang nakaiskedyul na araw at hiwalay na petsa ng deadline. Hindi makukuha sa API ang nakaiskedyul na oras. Ihambing ang petsang ipinapakita ng Nonlate sa petsang susundin mo sa paggawa. Subukan muna ang pag-block sa isang karaniwang gawain bago ito asahan para sa isang mahalagang deadline."
           ]
         },
         {
@@ -1406,7 +1407,7 @@
           "id": "check-dates",
           "heading": "Než se na blokování spolehnete, ověřte importované datum",
           "paragraphs": [
-            "Pracovní blok, připomenutí a skutečný konečný termín jsou různé údaje. Veřejné API Google Tasks poskytuje naplánovaný den, nikoli skutečný termín úkolu, a nezachovává čas. Nepředpokládejte přesný přenos hodiny či termínu z Google Calendar. Zvlášť ověřte skutečný termín a datum zobrazené v Nonlate. Vyzkoušejte běžný úkol, než propojení využijete pro důležitou práci."
+            "Rozhraní API služby Google Tasks poskytuje naplánovaný den a samostatné datum termínu. Naplánovaný čas během dne přes API dostupný není. Porovnejte datum v Nonlate s datem, kterým se potřebujete řídit. Než se spolehnete na blokování u důležitého termínu, vyzkoušejte ho s běžným úkolem."
           ]
         },
         {
@@ -1455,7 +1456,7 @@
           "id": "check-dates",
           "heading": "Kontrollera det importerade datumet innan du litar på blockeringen",
           "paragraphs": [
-            "Ett arbetspass, en påminnelse och en verklig tidsfrist är olika saker. Google Tasks offentliga API ger den planerade dagen, inte uppgiftens faktiska tidsfrist, och bevarar inte klockslaget. Utgå inte från att exakt tid eller tidsfrist i Google Calendar överförs oförändrad. Kontrollera den verkliga tidsfristen separat och datumet som Nonlate visar. Testa en vanlig uppgift innan du använder anslutningen för viktigt arbete."
+            "Google Tasks API visar den schemalagda dagen och ett separat förfallodatum. Det schemalagda klockslaget är inte tillgängligt via API:t. Jämför datumet i Nonlate med det datum du behöver utgå från. Testa blockeringen med en vanlig uppgift innan du förlitar dig på den inför en viktig deadline."
           ]
         },
         {
@@ -1504,7 +1505,7 @@
           "id": "check-dates",
           "heading": "Comprova la data importada abans de confiar en el bloqueig",
           "paragraphs": [
-            "Una sessió de feina, un recordatori i un termini real són diferents. L’API pública de Google Tasks ofereix el dia programat, no el termini final de la tasca, i no conserva l’hora. No pressuposis que una hora o termini de Google Calendar passarà intacte. Comprova separadament el termini real i la data que mostra Nonlate. Prova una tasca normal abans de dependre de la connexió per a feina important."
+            "L’API de Google Tasks ofereix el dia programat i una data de venciment separada. L’hora programada no està disponible a través de l’API. Compara la data que mostra Nonlate amb la que has de seguir. Prova el bloqueig amb una tasca habitual abans de comptar-hi per a un venciment important."
           ]
         },
         {
@@ -1553,7 +1554,7 @@
           "id": "check-dates",
           "heading": "Tjek den importerede dato, før du stoler på blokeringen",
           "paragraphs": [
-            "Et arbejdsforløb, en påmindelse og en faktisk frist er forskellige ting. Google Tasks’ offentlige API giver den planlagte dag, ikke opgavens egentlige frist, og bevarer ikke klokkeslættet. Antag ikke, at præcis tid eller frist fra Google Calendar overføres uændret. Kontrollér den reelle frist særskilt og datoen i Nonlate. Afprøv en almindelig opgave, før du bruger forbindelsen til vigtigt arbejde."
+            "Google Tasks-API’et giver adgang til den planlagte dag og en separat fristdato. Det planlagte klokkeslæt er ikke tilgængeligt via API’et. Sammenlign datoen i Nonlate med den dato, du skal arbejde efter. Afprøv blokeringen med en almindelig opgave, før du stoler på den til en vigtig frist."
           ]
         },
         {
@@ -1602,7 +1603,7 @@
           "id": "check-dates",
           "heading": "Tarkista tuotu päivämäärä ennen estoon luottamista",
           "paragraphs": [
-            "Työjakso, muistutus ja todellinen määräaika ovat eri asioita. Google Tasksin julkinen API antaa suunnitellun päivän, ei tehtävän todellista määräaikaa, eikä säilytä kellonaikaa. Älä oleta Google Calendarin tarkan ajan tai määräajan siirtyvän muuttumattomana. Tarkista todellinen määräaika erikseen ja Nonlaten näyttämä päivämäärä. Kokeile tavallista tehtävää ennen yhteyden käyttöä tärkeään työhön."
+            "Google Tasksin API tarjoaa suunnitellun päivän ja erillisen määräpäivän. Suunniteltua kellonaikaa ei saa API:n kautta. Vertaa Nonlaten näyttämää päivämäärää siihen, jonka mukaan sinun pitää toimia. Testaa estoa tavallisella tehtävällä ennen kuin luotat siihen tärkeän määräajan kanssa."
           ]
         },
         {
@@ -1651,7 +1652,7 @@
           "id": "check-dates",
           "heading": "Ελέγξτε την εισαγόμενη ημερομηνία πριν βασιστείτε στον αποκλεισμό",
           "paragraphs": [
-            "Μια περίοδος εργασίας, μια υπενθύμιση και η πραγματική προθεσμία διαφέρουν. Το δημόσιο API του Google Tasks δίνει την προγραμματισμένη ημέρα, όχι την προθεσμία της εργασίας, και δεν διατηρεί την ώρα. Μην υποθέτετε αμετάβλητη μεταφορά ακριβούς ώρας ή προθεσμίας από το Google Calendar. Ελέγξτε χωριστά την πραγματική προθεσμία και την ημερομηνία στο Nonlate. Δοκιμάστε μια απλή εργασία πριν βασιστείτε στη σύνδεση για σημαντική δουλειά."
+            "Το API του Google Tasks παρέχει την προγραμματισμένη ημέρα και ξεχωριστή ημερομηνία προθεσμίας. Η προγραμματισμένη ώρα δεν διατίθεται μέσω του API. Συγκρίνετε την ημερομηνία στο Nonlate με εκείνη που πρέπει να ακολουθήσετε. Δοκιμάστε τον αποκλεισμό με μια συνηθισμένη εργασία πριν τον χρησιμοποιήσετε για μια σημαντική προθεσμία."
           ]
         },
         {
@@ -1700,7 +1701,7 @@
           "id": "check-dates",
           "heading": "Ellenőrizd az importált dátumot, mielőtt a blokkolásra hagyatkozol",
           "paragraphs": [
-            "A munkaszakasz, emlékeztető és tényleges határidő különböző adat. A Google Tasks nyilvános API-ja a tervezett napot adja meg, nem a feladat valódi határidejét, és az időpontot sem őrzi meg. Ne feltételezd a Google Calendar pontos idejének vagy határidejének változatlan átvitelét. Ellenőrizd külön a valódi határidőt és a Nonlate dátumát. Próbálj ki egy egyszerű feladatot, mielőtt fontos munkában hagyatkozol a kapcsolatra."
+            "A Google Tasks API megadja az ütemezett napot és külön a határidő dátumát. A tervezett napszak nem érhető el az API-n keresztül. Vesd össze a Nonlate-ben megjelenő dátumot azzal, amelyhez igazodnod kell. Egy hétköznapi feladattal próbáld ki a blokkolást, mielőtt fontos határidőnél támaszkodsz rá."
           ]
         },
         {
@@ -1749,7 +1750,7 @@
           "id": "check-dates",
           "heading": "Semak tarikh import sebelum bergantung pada sekatan",
           "paragraphs": [
-            "Sesi kerja, peringatan dan tarikh akhir sebenar berbeza. API awam Google Tasks memberikan hari yang dijadualkan, bukan tarikh akhir tugas, dan tidak mengekalkan waktu. Jangan anggap waktu tepat atau tarikh akhir dalam Google Calendar dipindahkan tanpa perubahan. Semak tarikh akhir sebenar secara berasingan dan tarikh yang Nonlate paparkan. Uji tugas biasa sebelum bergantung pada sambungan untuk kerja penting."
+            "API Google Tasks menyediakan hari yang dijadualkan dan tarikh akhir yang berasingan. Waktu yang dijadualkan tidak tersedia melalui API. Bandingkan tarikh yang dipaparkan dalam Nonlate dengan tarikh yang perlu anda ikuti. Uji penyekatan dengan satu tugasan biasa sebelum bergantung padanya untuk tarikh akhir yang penting."
           ]
         },
         {
@@ -1798,7 +1799,7 @@
           "id": "check-dates",
           "heading": "Kontroller importert dato før du stoler på blokkeringen",
           "paragraphs": [
-            "En arbeidsøkt, en påminnelse og en faktisk frist er ulike ting. Google Tasks’ offentlige API gir den planlagte dagen, ikke oppgavens egentlige frist, og bevarer ikke klokkeslettet. Ikke anta at nøyaktig tid eller frist fra Google Calendar overføres uendret. Kontroller den reelle fristen separat og datoen i Nonlate. Test en vanlig oppgave før du bruker forbindelsen til viktig arbeid."
+            "Google Tasks-API-et oppgir den planlagte dagen og en egen fristdato. Det planlagte klokkeslettet er ikke tilgjengelig via API-et. Sammenlign datoen i Nonlate med datoen du må jobbe etter. Prøv blokkeringen med en vanlig oppgave før du stoler på den ved en viktig frist."
           ]
         },
         {
@@ -1847,7 +1848,7 @@
           "id": "check-dates",
           "heading": "Verifică data importată înainte să te bazezi pe blocare",
           "paragraphs": [
-            "O sesiune de lucru, un memento și termenul real sunt informații diferite. API-ul public Google Tasks oferă ziua planificată, nu termenul final al sarcinii, și nu păstrează ora. Nu presupune că ora exactă sau termenul din Google Calendar se transferă neschimbat. Verifică separat termenul real și data afișată în Nonlate. Testează o sarcină obișnuită înainte să folosești conexiunea pentru muncă importantă."
+            "API-ul Google Tasks oferă ziua programată și o dată separată pentru termenul-limită. Ora programată nu este disponibilă prin API. Compară data afișată în Nonlate cu data după care trebuie să te ghidezi. Încearcă blocarea cu o sarcină obișnuită înainte de a te baza pe ea pentru un termen important."
           ]
         },
         {
@@ -1896,7 +1897,7 @@
           "id": "check-dates",
           "heading": "Provjerite uvezeni datum prije oslanjanja na blokiranje",
           "paragraphs": [
-            "Radni termin, podsjetnik i stvarni krajnji rok različiti su podaci. Javni API Google Tasksa daje planirani dan, a ne krajnji rok zadatka, i ne čuva sat. Ne pretpostavljajte neizmijenjen prijenos točnog vremena ili roka iz Google Calendara. Zasebno provjerite stvarni rok i datum koji Nonlate prikazuje. Isprobajte običan zadatak prije oslanjanja na vezu za važan posao."
+            "API Google Tasksa daje zakazani dan i zaseban datum roka. Zakazano doba dana nije dostupno putem API-ja. Usporedite datum prikazan u Nonlateu s datumom prema kojem trebate raditi. Isprobajte blokiranje na običnom zadatku prije nego što se na njega oslonite za važan rok."
           ]
         },
         {
@@ -1945,7 +1946,7 @@
           "id": "check-dates",
           "heading": "Pred spoľahnutím sa na blokovanie overte importovaný dátum",
           "paragraphs": [
-            "Pracovný blok, pripomenutie a skutočný konečný termín sú rôzne údaje. Verejné API Google Tasks poskytuje naplánovaný deň, nie skutočný termín úlohy, a nezachováva čas. Nepredpokladajte presný prenos hodiny či termínu z Google Calendar. Osobitne overte skutočný termín a dátum v Nonlate. Vyskúšajte bežnú úlohu pred použitím prepojenia na dôležitú prácu."
+            "Rozhranie API služby Google Tasks poskytuje naplánovaný deň a samostatný dátum termínu. Naplánovaná hodina nie je cez API dostupná. Porovnajte dátum v Nonlate s dátumom, ktorým sa potrebujete riadiť. Vyskúšajte blokovanie na bežnej úlohe, skôr než sa naň spoľahnete pri dôležitom termíne."
           ]
         },
         {
@@ -1994,7 +1995,7 @@
           "id": "check-dates",
           "heading": "Preverite uvoženi datum, preden se zanesete na blokiranje",
           "paragraphs": [
-            "Delovni termin, opomnik in dejanski končni rok so različni podatki. Javni API Google Tasks poda načrtovani dan, ne dejanskega roka naloge, in ne ohrani ure. Ne predpostavljajte nespremenjenega prenosa točne ure ali roka iz Google Calendar. Ločeno preverite dejanski rok in datum v Nonlate. Preizkusite navadno nalogo pred uporabo povezave za pomembno delo."
+            "API za Google Tasks posreduje načrtovani dan in ločen datum roka. Načrtovani čas v dnevu prek API-ja ni dostopen. Primerjajte datum, prikazan v Nonlate, z datumom, po katerem se morate ravnati. Preizkusite blokiranje pri običajnem opravilu, preden se nanj zanesete pri pomembnem roku."
           ]
         },
         {
@@ -2043,7 +2044,7 @@
           "id": "check-dates",
           "heading": "અવરોધ પર ભરોસો કરતાં પહેલાં આયાતની તારીખ તપાસો",
           "paragraphs": [
-            "કાર્યસત્ર, યાદ અપાવતી સૂચના અને સાચી અંતિમ મુદત અલગ છે. Google Tasksનું જાહેર API કામ માટે ગોઠવેલો દિવસ આપે છે, કામની અંતિમ મુદત નહીં, અને દિવસનો સમય સાચવતું નથી. Google Calendarનો ચોક્કસ સમય કે મુદત બદલાયા વગર આવશે એવું ન માનો. સાચી મુદત અલગથી અને Nonlateની તારીખ પણ તપાસો. મહત્વના કામ માટે જોડાણ પર ભરોસો કરતાં પહેલાં સામાન્ય કામ અજમાવો."
+            "Google Tasks API નિર્ધારિત દિવસ અને અલગ અંતિમ તારીખ આપે છે. દિવસનો નિર્ધારિત સમય API મારફતે મળતો નથી. Nonlateમાં દેખાતી તારીખને તમારે જે તારીખ પ્રમાણે કામ કરવાનું છે તેની સાથે સરખાવો. મહત્વની અંતિમ તારીખ માટે બ્લૉકિંગ પર નિર્ભર રહેતાં પહેલાં કોઈ સામાન્ય કામથી તેની ચકાસણી કરો."
           ]
         },
         {
@@ -2092,7 +2093,7 @@
           "id": "check-dates",
           "heading": "ತಡೆಯನ್ನು ನಂಬುವ ಮೊದಲು ಆಮದು ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ",
           "paragraphs": [
-            "ಕೆಲಸದ ಅವಧಿ, ಜ್ಞಾಪನೆ ಮತ್ತು ನಿಜವಾದ ಕೊನೆಯ ಗಡುವು ಬೇರೆ. Google Tasks ಸಾರ್ವಜನಿಕ API ಯೋಜಿಸಿದ ದಿನ ನೀಡುತ್ತದೆ, ಕೆಲಸದ ಕೊನೆಯ ಗಡುವನ್ನಲ್ಲ; ದಿನದ ಸಮಯವನ್ನೂ ಉಳಿಸುವುದಿಲ್ಲ. Google Calendarನ ನಿಖರ ಸಮಯ ಅಥವಾ ಗಡುವು ಬದಲಾವಣೆಯಿಲ್ಲದೆ ಬರುತ್ತದೆ ಎಂದು ಊಹಿಸಬೇಡಿ. ನಿಜವಾದ ಗಡುವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಮತ್ತು Nonlate ತೋರಿಸುವ ದಿನಾಂಕವನ್ನೂ ಪರಿಶೀಲಿಸಿ. ಮುಖ್ಯ ಕೆಲಸಕ್ಕೆ ಸಂಪರ್ಕ ನಂಬುವ ಮೊದಲು ಸಾಮಾನ್ಯ ಕೆಲಸದಿಂದ ಪರೀಕ್ಷಿಸಿ."
+            "Google Tasks API ನಿಗದಿಪಡಿಸಿದ ದಿನ ಮತ್ತು ಪ್ರತ್ಯೇಕ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಒದಗಿಸುತ್ತದೆ. ನಿಗದಿಪಡಿಸಿದ ಸಮಯ API ಮೂಲಕ ಲಭ್ಯವಿಲ್ಲ. Nonlate ತೋರಿಸುವ ದಿನಾಂಕವನ್ನು ನೀವು ಅನುಸರಿಸಬೇಕಾದ ದಿನಾಂಕದೊಂದಿಗೆ ಹೋಲಿಸಿ. ಮುಖ್ಯ ಗಡುವಿಗೆ ತಡೆಯುವಿಕೆಯ ಮೇಲೆ ಅವಲಂಬಿಸುವ ಮೊದಲು ಸಾಮಾನ್ಯ ಕೆಲಸದೊಂದಿಗೆ ಪರೀಕ್ಷಿಸಿ."
           ]
         },
         {
@@ -2141,7 +2142,7 @@
           "id": "check-dates",
           "heading": "തടയലിനെ ആശ്രയിക്കും മുമ്പ് ഇറക്കുമതി തീയതി പരിശോധിക്കുക",
           "paragraphs": [
-            "ജോലിസമയം, ഓർമ്മപ്പെടുത്തൽ, യഥാർത്ഥ അവസാന തീയതി എന്നിവ വ്യത്യസ്തമാണ്. Google Tasks പൊതു API ആസൂത്രണം ചെയ്ത ദിവസം നൽകുന്നു, ജോലിയുടെ അവസാന തീയതിയല്ല; ദിവസത്തിലെ സമയവും നിലനിർത്തില്ല. Google Calendarലെ കൃത്യ സമയമോ അവസാന തീയതിയോ മാറ്റമില്ലാതെ വരുമെന്ന് കരുതരുത്. യഥാർത്ഥ അവസാന തീയതി വേറെയും Nonlate കാണിക്കുന്ന തീയതിയും പരിശോധിക്കുക. പ്രധാന ജോലിക്ക് ബന്ധിപ്പിക്കലിനെ ആശ്രയിക്കും മുമ്പ് സാധാരണ ജോലിയിൽ പരീക്ഷിക്കുക."
+            "Google Tasks API നിശ്ചയിച്ച ദിവസവും വേറിട്ട അവസാന തീയതിയും നൽകുന്നു. നിശ്ചയിച്ച സമയം API വഴി ലഭ്യമല്ല. Nonlate കാണിക്കുന്ന തീയതിയും നിങ്ങൾ പാലിക്കേണ്ട തീയതിയും താരതമ്യം ചെയ്യുക. പ്രധാന സമയപരിധിക്കായി തടയലിനെ ആശ്രയിക്കുന്നതിന് മുമ്പ് ഒരു സാധാരണ ജോലി ഉപയോഗിച്ച് അത് പരീക്ഷിക്കുക."
           ]
         },
         {
@@ -2190,7 +2191,7 @@
           "id": "check-dates",
           "heading": "अडथळ्यावर विश्वास ठेवण्याआधी आयात तारीख तपासा",
           "paragraphs": [
-            "कामाचे सत्र, स्मरणपत्र आणि खरी अंतिम मुदत वेगवेगळी आहेत. Google Tasks चे सार्वजनिक API नियोजित दिवस देते, कामाची अंतिम मुदत नव्हे, आणि दिवसातील वेळ जपत नाही. Google Calendar मधील अचूक वेळ किंवा मुदत तशीच येईल असे मानू नका. खरी मुदत स्वतंत्रपणे आणि Nonlate मधील तारीखही तपासा. महत्त्वाच्या कामासाठी जोडणीवर अवलंबून राहण्याआधी सामान्य काम तपासा."
+            "Google Tasks API नियोजित दिवस आणि स्वतंत्र अंतिम तारीख उपलब्ध करून देते. नियोजित वेळ API मधून मिळत नाही. Nonlate मध्ये दिसणारी तारीख आणि तुम्हाला ज्या तारखेनुसार काम करायचे आहे ती तारीख जुळवून पाहा. महत्त्वाच्या अंतिम तारखेसाठी ब्लॉकिंगवर अवलंबून राहण्यापूर्वी एखाद्या साध्या कामावर ते तपासा."
           ]
         },
         {
@@ -2239,7 +2240,7 @@
           "id": "check-dates",
           "heading": "ଅବରୋଧକୁ ଭରସା କରିବା ପୂର୍ବରୁ ଆମଦାନି ତାରିଖ ଯାଞ୍ଚ କରନ୍ତୁ",
           "paragraphs": [
-            "କାମର ସମୟ, ସ୍ମାରକ ଓ ପ୍ରକୃତ ଶେଷ ସମୟସୀମା ଭିନ୍ନ। Google Tasksର ସାର୍ବଜନୀନ API ଯୋଜନା କରା ଦିନ ଦିଏ, କାମର ଶେଷ ସମୟସୀମା ନୁହେଁ, ଏବଂ ଦିନର ସମୟ ରଖେନାହିଁ। Google Calendarର ସଠିକ୍ ସମୟ କିମ୍ବା ସମୟସୀମା ଅପରିବର୍ତ୍ତିତ ଆସିବ ବୋଲି ଭାବନ୍ତୁ ନାହିଁ। ପ୍ରକୃତ ସମୟସୀମା ଅଲଗା ଓ Nonlateର ତାରିଖ ମଧ୍ୟ ଯାଞ୍ଚ କରନ୍ତୁ। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କାମ ପୂର୍ବରୁ ସାଧାରଣ କାମରେ ପରୀକ୍ଷା କରନ୍ତୁ।"
+            "Google Tasks API ନିର୍ଦ୍ଧାରିତ ଦିନ ଓ ଅଲଗା ଶେଷ ତାରିଖ ପ୍ରଦାନ କରେ। ଦିନର ନିର୍ଦ୍ଧାରିତ ସମୟ API ମାଧ୍ୟମରେ ମିଳେ ନାହିଁ। Nonlate ଦେଖାଉଥିବା ତାରିଖକୁ ଆପଣ ଯେଉଁ ତାରିଖ ଅନୁସାରେ କାମ କରିବେ ତାହା ସହ ମେଳାନ୍ତୁ। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଶେଷ ତାରିଖ ପାଇଁ ବ୍ଲକିଂ ଉପରେ ଭରସା କରିବା ପୂର୍ବରୁ ସାଧାରଣ କାମରେ ପରୀକ୍ଷା କରନ୍ତୁ।"
           ]
         },
         {
@@ -2288,7 +2289,7 @@
           "id": "check-dates",
           "heading": "ਰੋਕ ਉੱਤੇ ਭਰੋਸਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਯਾਤ ਤਾਰੀਖ ਜਾਂਚੋ",
           "paragraphs": [
-            "ਕੰਮ ਦਾ ਸੈਸ਼ਨ, ਯਾਦ-ਸੂਚਨਾ ਅਤੇ ਅਸਲ ਆਖ਼ਰੀ ਮਿਆਦ ਵੱਖ ਹਨ। Google Tasks ਦਾ ਜਨਤਕ API ਤੈਅ ਕੀਤਾ ਦਿਨ ਦਿੰਦਾ ਹੈ, ਕੰਮ ਦੀ ਆਖ਼ਰੀ ਮਿਆਦ ਨਹੀਂ, ਅਤੇ ਦਿਨ ਦਾ ਸਮਾਂ ਨਹੀਂ ਰੱਖਦਾ। Google Calendar ਦਾ ਸਹੀ ਸਮਾਂ ਜਾਂ ਮਿਆਦ ਜਿਉਂ ਦੀ ਤਿਉਂ ਆਵੇਗੀ, ਇਹ ਨਾ ਮੰਨੋ। ਅਸਲ ਮਿਆਦ ਵੱਖਰੀ ਅਤੇ Nonlate ਦੀ ਦਿਖਾਈ ਤਾਰੀਖ ਵੀ ਜਾਂਚੋ। ਜ਼ਰੂਰੀ ਕੰਮ ਲਈ ਜੋੜ ਉੱਤੇ ਭਰੋਸੇ ਤੋਂ ਪਹਿਲਾਂ ਆਮ ਕੰਮ ਪਰਖੋ।"
+            "Google Tasks API ਨਿਯਤ ਦਿਨ ਅਤੇ ਇੱਕ ਵੱਖਰੀ ਆਖ਼ਰੀ ਮਿਤੀ ਦਿੰਦਾ ਹੈ। ਦਿਨ ਦਾ ਨਿਯਤ ਸਮਾਂ API ਰਾਹੀਂ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। Nonlate ਵਿੱਚ ਦਿਖਾਈ ਮਿਤੀ ਨੂੰ ਉਸ ਮਿਤੀ ਨਾਲ ਮਿਲਾਓ ਜਿਸ ਮੁਤਾਬਕ ਤੁਸੀਂ ਕੰਮ ਕਰਨਾ ਹੈ। ਕਿਸੇ ਅਹਿਮ ਆਖ਼ਰੀ ਮਿਤੀ ਲਈ ਬਲੌਕਿੰਗ ’ਤੇ ਭਰੋਸਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸਨੂੰ ਕਿਸੇ ਆਮ ਕੰਮ ’ਤੇ ਪਰਖੋ।"
           ]
         },
         {

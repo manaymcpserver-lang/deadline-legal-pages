@@ -217,7 +217,7 @@
       ]
     },
     "google-tasks.json": {
-      "sha256": "d5b6454683413e8a9dc7ec714b8530e994bc1817b1f14482c4c601c8b7081b1d",
+      "sha256": "fe66cc361788e82681c94d5a7d3bfcdafc554b137e548ae269e06a9441ea7890",
       "status": "reviewed",
       "locales": [
         "en",
@@ -268,8 +268,8 @@
         "or",
         "pa"
       ],
-      "reviewedOn": "2026-10-27",
-      "method": "Complete AI-assisted translations, author and independent in-session review. All47 date paragraphs clarified against current official API: scheduled day is not the real deadline and omits time of day. Not native-speaker certification."
+      "reviewedOn": "2026-12-21",
+      "method": "AI-assisted translations reviewed against the Google Tasks API reference and Workspace release notes. All 47 versions distinguish the scheduled day from the separate deadline date and advise readers to verify the date displayed in Nonlate."
     },
     "microsoft-todo.json": {
       "sha256": "c8bd2bf60846d4d7d0599f6d775be180918cbcc9da6c088b894b8e0e315c46f7",
