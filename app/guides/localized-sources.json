@@ -1370,5 +1370,297 @@
       "url": "https://support.google.com/android/answer/9346420?hl=mr",
       "label": "Android — डिजिटल संतुलन आणि अ‍ॅप वापराची वेळमर्यादा"
     }
+  },
+  "https://support.google.com/tasks/answer/12132599?hl=en": {
+    "es": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=es",
+      "label": "Gestionar tareas que se repiten en Google Tasks y Google Calendar"
+    },
+    "fr": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=fr",
+      "label": "Gérer les tâches récurrentes dans Google Tasks et Google Agenda"
+    },
+    "hi": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=hi",
+      "label": "Google Tasks और Google Calendar में, बार-बार होने वाले टास्क मैनेज करना"
+    },
+    "ar": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=ar",
+      "label": "إدارة المهام المتكرّرة في \"مهام Google\" و\"تقويم Google\""
+    },
+    "zh-Hans": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=zh-Hans",
+      "label": "在 Google Tasks 和 Google 日历中管理重复性任务"
+    },
+    "pt-BR": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=pt-BR",
+      "label": "Gerenciar tarefas recorrentes no Google Tarefas e no Google Agenda"
+    },
+    "pt-PT": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=pt-PT",
+      "label": "Gerir tarefas recorrentes no Google Tasks e no Calendário Google"
+    },
+    "de": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=de",
+      "label": "Wiederkehrende Aufgaben in Google Tasks und Google Kalender verwalten"
+    },
+    "ja": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=ja",
+      "label": "Google ToDo リストと Google カレンダーで繰り返すタスクを管理する"
+    },
+    "id": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=id",
+      "label": "Mengelola tugas berulang di Google Tasks & Google Kalender"
+    },
+    "ru": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=ru",
+      "label": "Как работать с повторяющимися задачами в Google Задачах и Календаре"
+    },
+    "ko": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=ko",
+      "label": "Google Tasks 및 Google Calendar에서 반복되는 할 일 관리하기"
+    },
+    "it": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=it",
+      "label": "Gestire attività ricorrenti in Google Tasks e Google Calendar"
+    },
+    "tr": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=tr",
+      "label": "Tekrarlanan görevleri Google Görevler ve Google Takvim'de yönetme"
+    },
+    "vi": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=vi",
+      "label": "Quản lý việc cần làm định kỳ trong Google Tasks và Lịch Google"
+    },
+    "pl": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=pl",
+      "label": "Zarządzanie zadaniami cyklicznymi na Liście zadań Google i w Kalendarzu Google"
+    },
+    "fa": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=fa",
+      "label": "مدیریت تکالیف تناوبی در Google Tasks و «تقویم Google»"
+    },
+    "th": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=th",
+      "label": "จัดการงานที่ทําซ้ําใน Google Tasks และ Google ปฏิทิน"
+    },
+    "nl": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=nl",
+      "label": "Herhaalde taken beheren in Google Tasks en Google Agenda"
+    },
+    "uk": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=uk",
+      "label": "Як керувати повторюваними завданнями в Google Календарі та Google Завданнях"
+    },
+    "te": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=te",
+      "label": "Google Tasks, Google Calendarలలో రిపీట్ టాస్క్‌లను మేనేజ్ చేయండి"
+    },
+    "zh-Hant": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=zh-Hant",
+      "label": "在 Google Tasks 和 Google 日曆中管理週期性工作"
+    },
+    "he": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=iw",
+      "label": "ניהול משימות חוזרות ב-Google Tasks וביומן Google"
+    },
+    "fil": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=fil",
+      "label": "Pamahalaan ang mga umuulit na gawain sa Google Tasks at Google Calendar"
+    },
+    "cs": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=cs",
+      "label": "Správa opakujících se úkolů v Úkolech a v Kalendáři Google"
+    },
+    "sv": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=sv",
+      "label": "Hantera återkommande uppgifter i Google Tasks och Google Kalender"
+    },
+    "ca": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=ca",
+      "label": "Gestionar tasques que es repeteixen a Google Tasks i Google Calendar"
+    },
+    "da": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=da",
+      "label": "Administrer gentagne opgaver i Google Huskeliste og Google Kalender"
+    },
+    "fi": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=fi",
+      "label": "Toistuvat tehtävät Google Tasksissa ja Google Kalenterissa"
+    },
+    "el": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=el",
+      "label": "Διαχείριση επαναλαμβανόμενων εργασιών στο Google Tasks και στο Ημερολόγιο Google"
+    },
+    "hu": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=hu",
+      "label": "Ismétlődő feladatok kezelése a Google Tasks és a Google Naptár szolgáltatásban"
+    },
+    "nb": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=no",
+      "label": "Administrer gjentakende gjøremål i Google Huskeliste og Google Kalender"
+    },
+    "ro": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=ro",
+      "label": "Gestionați sarcinile recurente din Google Tasks și Google Calendar"
+    },
+    "hr": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=hr",
+      "label": "Upravljanje ponavljajućim zadacima u Google Tasksu i Google kalendaru"
+    },
+    "sk": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=sk",
+      "label": "Správa opakovaných úloh v Úlohách Google a Kalendári Google"
+    },
+    "sl": {
+      "url": "https://support.google.com/tasks/answer/12132599?hl=sl",
+      "label": "Upravljanje ponavljajočih se opravil v Google Opravilih in Google Koledarju"
+    }
+  },
+  "https://support.google.com/calendar/answer/9901136?hl=en": {
+    "es": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=es",
+      "label": "Crear y gestionar tareas en Google Calendar"
+    },
+    "fr": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=fr",
+      "label": "Créer et gérer des tâches dans Google Agenda"
+    },
+    "hi": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=hi",
+      "label": "Google Calendar में टास्क बनाना और उन्हें मैनेज करना"
+    },
+    "ar": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=ar",
+      "label": "إنشاء المهام وإدارتها في \"تقويم Google\""
+    },
+    "zh-Hans": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=zh-Hans",
+      "label": "在 Google 日历中创建和管理任务"
+    },
+    "pt-BR": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=pt-BR",
+      "label": "Criar e gerenciar tarefas no Google Agenda"
+    },
+    "pt-PT": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=pt-PT",
+      "label": "Criar e gerir tarefas no Calendário Google"
+    },
+    "de": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=de",
+      "label": "Aufgaben in Google Kalender erstellen und verwalten"
+    },
+    "ja": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=ja",
+      "label": "Google カレンダーでタスクを作成、管理する"
+    },
+    "id": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=id",
+      "label": "Membuat & mengelola tugas di Google Kalender"
+    },
+    "ru": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=ru",
+      "label": "Как создавать задачи в Google Календаре и управлять ими"
+    },
+    "ko": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=ko",
+      "label": "Google Calendar에서 할 일 만들기 및 관리하기"
+    },
+    "it": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=it",
+      "label": "Crea e gestisci attività in Google Calendar"
+    },
+    "tr": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=tr",
+      "label": "Google Takvim'de görev oluşturma ve yönetme"
+    },
+    "vi": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=vi",
+      "label": "Tạo và quản lý việc cần làm trong Lịch Google"
+    },
+    "pl": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=pl",
+      "label": "Tworzenie zadań w Kalendarzu Google i zarządzanie nimi"
+    },
+    "fa": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=fa",
+      "label": "ایجاد و مدیریت تکلیف در «تقویم Google»"
+    },
+    "th": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=th",
+      "label": "สร้างและจัดการงานใน Google ปฏิทิน"
+    },
+    "nl": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=nl",
+      "label": "Taken maken en beheren in Google Agenda"
+    },
+    "uk": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=uk",
+      "label": "Як створювати завдання й керувати ними в Google Календарі"
+    },
+    "te": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=te",
+      "label": "Google Calendarలో టాస్క్‌లను క్రియేట్ చేయండి, అలాగే మేనేజ్ చేయండి"
+    },
+    "zh-Hant": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=zh-Hant",
+      "label": "在 Google 日曆中建立及管理工作"
+    },
+    "he": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=iw",
+      "label": "איך יוצרים ומנהלים משימות ביומן Google"
+    },
+    "fil": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=fil",
+      "label": "Gumawa at mamahala ng mga gawain sa Google Calendar"
+    },
+    "cs": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=cs",
+      "label": "Vytváření a správa úkolů v Kalendáři Google"
+    },
+    "sv": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=sv",
+      "label": "Skapa och hantera uppgifter i Google Kalender"
+    },
+    "ca": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=ca",
+      "label": "Crear i gestionar tasques a Google Calendar"
+    },
+    "da": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=da",
+      "label": "Opret og administrer opgaver i Google Kalender"
+    },
+    "fi": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=fi",
+      "label": "Tehtävien luominen ja ylläpito Google Kalenterissa"
+    },
+    "el": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=el",
+      "label": "Δημιουργία και διαχείριση εργασιών στο Ημερολόγιο Google"
+    },
+    "hu": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=hu",
+      "label": "Feladatok létrehozása és kezelése a Google Naptárban"
+    },
+    "nb": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=no",
+      "label": "Opprett og administrer gjøremål i Google Kalender"
+    },
+    "ro": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=ro",
+      "label": "Creează și gestionează sarcini în Google Calendar"
+    },
+    "hr": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=hr",
+      "label": "Izrada zadataka i upravljanje zadacima u Google kalendaru"
+    },
+    "sk": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=sk",
+      "label": "Vytváranie a správa úloh v Kalendári Google"
+    },
+    "sl": {
+      "url": "https://support.google.com/tasks/answer/9901136?hl=sl",
+      "label": "Ustvarjanje in upravljanje Opravil v Google Koledarju"
+    }
   }
 }
