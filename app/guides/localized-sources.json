@@ -949,6 +949,98 @@
     "ja": {
       "url": "https://support.microsoft.com/ja-jp/planner/to-do-to-planner",
       "label": "Microsoft — To Do の提供終了と移行ガイド"
+    },
+    "ar": {
+      "url": "https://support.microsoft.com/ar-sa/planner/to-do-to-planner",
+      "label": "Microsoft — إيقاف تطبيقات To Do وإرشادات الانتقال"
+    },
+    "zh-Hans": {
+      "url": "https://support.microsoft.com/zh-cn/planner/to-do-to-planner",
+      "label": "Microsoft — 微软待办停用与过渡指南"
+    },
+    "pt-BR": {
+      "url": "https://support.microsoft.com/pt-br/planner/to-do-to-planner",
+      "label": "Microsoft — Encerramento do To Do e orientações para a transição"
+    },
+    "pt-PT": {
+      "url": "https://support.microsoft.com/pt-pt/planner/to-do-to-planner",
+      "label": "Microsoft — Descontinuação do To Do e orientações para a transição"
+    },
+    "ru": {
+      "url": "https://support.microsoft.com/ru-ru/planner/to-do-to-planner",
+      "label": "Microsoft — Прекращение работы To Do и рекомендации по переходу"
+    },
+    "ko": {
+      "url": "https://support.microsoft.com/ko-kr/planner/to-do-to-planner",
+      "label": "Microsoft — To Do 앱 지원 종료 및 전환 안내"
+    },
+    "it": {
+      "url": "https://support.microsoft.com/it-it/planner/to-do-to-planner",
+      "label": "Microsoft — Ritiro di To Do e istruzioni per la transizione"
+    },
+    "tr": {
+      "url": "https://support.microsoft.com/tr-tr/planner/to-do-to-planner",
+      "label": "Microsoft — To Do'nun kullanımdan kaldırılması ve geçiş kılavuzu"
+    },
+    "pl": {
+      "url": "https://support.microsoft.com/pl-pl/planner/to-do-to-planner",
+      "label": "Microsoft — Wycofanie aplikacji To Do i wskazówki dotyczące przejścia"
+    },
+    "nl": {
+      "url": "https://support.microsoft.com/nl-nl/planner/to-do-to-planner",
+      "label": "Microsoft — Stopzetting van To Do en hulp bij de overstap"
+    },
+    "uk": {
+      "url": "https://support.microsoft.com/uk-ua/planner/to-do-to-planner",
+      "label": "Microsoft — Припинення роботи To Do та рекомендації щодо переходу"
+    },
+    "zh-Hant": {
+      "url": "https://support.microsoft.com/zh-tw/planner/to-do-to-planner",
+      "label": "Microsoft — 待辦事項應用程式停止提供與轉換指引"
+    },
+    "he": {
+      "url": "https://support.microsoft.com/he-il/planner/to-do-to-planner",
+      "label": "Microsoft — סיום הפעילות של To Do והנחיות למעבר"
+    },
+    "cs": {
+      "url": "https://support.microsoft.com/cs-cz/planner/to-do-to-planner",
+      "label": "Microsoft — Ukončení aplikace To Do a pokyny k přechodu"
+    },
+    "sv": {
+      "url": "https://support.microsoft.com/sv-se/planner/to-do-to-planner",
+      "label": "Microsoft — Avveckling av To Do och vägledning för övergången"
+    },
+    "da": {
+      "url": "https://support.microsoft.com/da-dk/planner/to-do-to-planner",
+      "label": "Microsoft — Udfasning af To Do og vejledning til overgangen"
+    },
+    "fi": {
+      "url": "https://support.microsoft.com/fi-fi/planner/to-do-to-planner",
+      "label": "Microsoft — To Do -sovellusten lopettaminen ja siirtymäohjeet"
+    },
+    "el": {
+      "url": "https://support.microsoft.com/el-gr/planner/to-do-to-planner",
+      "label": "Microsoft — Απόσυρση του To Do και οδηγίες μετάβασης"
+    },
+    "hu": {
+      "url": "https://support.microsoft.com/hu-hu/planner/to-do-to-planner",
+      "label": "Microsoft — A To Do kivezetése és átállási útmutató"
+    },
+    "nb": {
+      "url": "https://support.microsoft.com/nb-no/planner/to-do-to-planner",
+      "label": "Microsoft — Avvikling av To Do og veiledning for overgangen"
+    },
+    "ro": {
+      "url": "https://support.microsoft.com/ro-ro/planner/to-do-to-planner",
+      "label": "Microsoft — Retragerea aplicațiilor To Do și recomandări pentru tranziție"
+    },
+    "sk": {
+      "url": "https://support.microsoft.com/sk-sk/planner/to-do-to-planner",
+      "label": "Microsoft — Ukončenie aplikácie To Do a pokyny na prechod"
+    },
+    "sl": {
+      "url": "https://support.microsoft.com/sl-si/planner/to-do-to-planner",
+      "label": "Microsoft — Ukinitev aplikacij To Do in navodila za prehod"
     }
   },
   "https://www.todoist.com/importer/microsoft-todo": {
