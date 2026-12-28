@@ -1754,5 +1754,123 @@
       "url": "https://support.google.com/tasks/answer/9901136?hl=sl",
       "label": "Ustvarjanje in upravljanje Opravil v Google Koledarju"
     }
+  },
+  "https://support.google.com/edu/classroom/answer/6020284?hl=en": {
+    "es": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=es",
+      "label": "Encontrar tu trabajo de clase"
+    },
+    "fr": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=fr",
+      "label": "Rechercher vos travaux et devoirs"
+    },
+    "hi": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=hi",
+      "label": "अपना क्लासवर्क ढूंढना"
+    },
+    "ar": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=ar",
+      "label": "الاطّلاع على الواجب الدراسي"
+    },
+    "zh-Hans": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=zh-Hans",
+      "label": "查找您的课业"
+    },
+    "pt-BR": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=pt-BR",
+      "label": "Encontrar suas atividades"
+    },
+    "pt-PT": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=pt-PT",
+      "label": "Encontrar os trabalhos da turma"
+    },
+    "de": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=de",
+      "label": "Kursaufgaben aufrufen"
+    },
+    "ja": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=ja",
+      "label": "授業を確認する"
+    },
+    "id": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=id",
+      "label": "Menemukan Tugas Kelas"
+    },
+    "ru": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=ru",
+      "label": "Как найти свои задания"
+    },
+    "ko": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=ko",
+      "label": "수업 과제 찾기"
+    },
+    "it": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=it",
+      "label": "Trova i lavori del corso"
+    },
+    "tr": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=tr",
+      "label": "Sınıf çalışmalarınızı bulma"
+    },
+    "vi": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=vi",
+      "label": "Tìm bài tập trên lớp"
+    },
+    "pl": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=pl",
+      "label": "Wyszukiwanie zadań"
+    },
+    "th": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=th",
+      "label": "ค้นหางานของชั้นเรียน"
+    },
+    "nl": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=nl",
+      "label": "Je schoolwerk vinden"
+    },
+    "uk": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=uk",
+      "label": "Як знайти завдання"
+    },
+    "ur": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=ur",
+      "label": "اپنا کلاس ورک تلاش کریں"
+    },
+    "zh-Hant": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=zh-Hant",
+      "label": "尋找課堂作業"
+    },
+    "he": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=iw",
+      "label": "איך מאתרים את העבודה שלכם"
+    },
+    "fil": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=fil",
+      "label": "Hanapin ang iyong Classwork"
+    },
+    "cs": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=cs",
+      "label": "Vyhledání práce v kurzu"
+    },
+    "sv": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=sv",
+      "label": "Hitta klassuppgifter"
+    },
+    "da": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=da",
+      "label": "Find dine opgaver"
+    },
+    "fi": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=fi",
+      "label": "Tehtävien löytäminen"
+    },
+    "ms": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=ms",
+      "label": "Cari Kerja kelas anda"
+    },
+    "nb": {
+      "url": "https://support.google.com/edu/classroom/answer/6020284?hl=no",
+      "label": "Finn kursarbeid"
+    }
   }
 }
