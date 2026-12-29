@@ -1872,5 +1872,35 @@
       "url": "https://support.google.com/edu/classroom/answer/6020284?hl=no",
       "label": "Finn kursarbeid"
     }
+  },
+  "https://activelearning.uga.edu/student-engagement/explore-student-resources/time-management/": {
+    "de": {
+      "url": "https://studieren.univie.ac.at/studieren-und-lernen/unterstuetzung-im-studium/resource-pool-fuer-studierende/zeitmanagement-und-selbstorganisation/zeitmanagement",
+      "label": "Universität Wien — Zeitplanung und Prioritäten im Studium"
+    },
+    "es": {
+      "url": "https://comunicacionacademica.uc.cl/images/recursos/espanol/escritura/recurso_en_pdf_extenso/12_Organizarse__para_trabajar.pdf#page=1",
+      "label": "Pontificia Universidad Católica de Chile — Cómo organizar el trabajo académico (PDF)"
+    },
+    "fr": {
+      "url": "https://kiosque.ulaval.ca/espace-etudiant/services-et-ressources/la-gestion-du-temps",
+      "label": "Université Laval — Organiser son temps et ses travaux universitaires"
+    },
+    "ja": {
+      "url": "https://web.cshe.nagoya-u.ac.jp/support/teacher/tipsteacher/student/index_5.html",
+      "label": "名古屋大学 — 学習時間の使い方と課題の計画"
+    },
+    "nl": {
+      "url": "https://student.uva.nl/informatie/een-planning-maken",
+      "label": "Universiteit van Amsterdam — Een studieplanning maken"
+    },
+    "pt-BR": {
+      "url": "https://portal.bu.ufsc.br/servicos/fala-biblioteca/prepare-se-para-estudar/",
+      "label": "Universidade Federal de Santa Catarina — Cronograma semanal de estudos"
+    },
+    "pt-PT": {
+      "url": "https://tecnico.ulisboa.pt/files/2015/11/guia-apoio-estudante-s.pdf#page=33",
+      "label": "Instituto Superior Técnico — Gestão do tempo de estudo (PDF)"
+    }
   }
 }
