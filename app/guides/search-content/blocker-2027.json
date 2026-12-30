@@ -5,6 +5,12 @@
     "block-apps-while-studying",
     "block-distracting-apps-until-tasks-are-done"
   ],
+  "sectionLinks": {
+    "check-integrations-and-cost": [
+      "google-tasks-distraction-blocker",
+      "todoist-distraction-blocker"
+    ]
+  },
   "sources": [
     {
       "label": "Apple: Screen Time schedules and allowances",

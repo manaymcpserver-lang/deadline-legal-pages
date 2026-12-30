@@ -154,6 +154,25 @@ test("search-guide alternates, menus and sitemap reference only available same-p
   }
 });
 
+test("section links use the localized guide title and URL", async () => {
+  for (const guide of searchGuides.filter(item => item.sectionLinks)) {
+    for (const locale of Object.keys(guide.locales)) {
+      const route = searchGuidePath(locale, guide.slug);
+      const html = visible(await read(`out${route}index.html`));
+      for (const [sectionId, targets] of Object.entries(guide.sectionLinks)) {
+        const section = html.split(`<section id="${sectionId}">`)[1]?.split("</section>")[0];
+        assert.ok(section, `${route}#${sectionId}`);
+        const rendered = [...section.matchAll(/<a href="([^"]+)" hreflang="([^"]+)">(.*?)<\/a>/g)];
+        const expected = targets.map((target) => {
+          const destination = searchGuides.find(item => item.slug === target);
+          return [searchGuidePath(locale, target), hreflang(locale), escaped(destination.locales[locale].title)];
+        });
+        assert.deepEqual(rendered.map(([, ...link]) => link), expected, `${route}#${sectionId}`);
+      }
+    }
+  }
+});
+
 test("original guides and Support link to related articles in every available language", async () => {
   const links = JSON.parse(await read("app/guides/related-links.json"));
   const ui = JSON.parse(await read("app/guides/search-ui.json"));

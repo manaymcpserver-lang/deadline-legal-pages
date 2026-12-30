@@ -327,7 +327,7 @@
       "method": "Complete AI-assisted translations with in-session semantic and structural review against the English guide; not native-speaker certification."
     },
     "blocker-2027.json": {
-      "sha256": "911d4d119670cc125833587c9e057e415a3cfaa21eb379bae8e381e179e527eb",
+      "sha256": "ad6e2e007ecce8637c738465548840c3d3edb038754ee47d14b31d92b60e56c3",
       "status": "reviewed",
       "locales": [
         "en",
