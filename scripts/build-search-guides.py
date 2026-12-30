@@ -139,6 +139,11 @@ def load_guides():
         if (not related or len(set(related)) != len(related) or guide["slug"] in related
                 or set(related) - (slugs | {PILLAR})):
             raise ValueError(f'Invalid related guides: {guide["slug"]}')
+        section_ids = {section["id"] for section in guide["locales"]["en"]["sections"]}
+        for section_id, targets in guide.get("sectionLinks", {}).items():
+            if (section_id not in section_ids or not targets or len(set(targets)) != len(targets)
+                    or set(targets) - (slugs - {guide["slug"]})):
+                raise ValueError(f'Invalid links in {guide["slug"]} section {section_id}')
     return guides
 
 
@@ -159,6 +164,13 @@ def article_markup(guide, locale, guides_by_slug):
         parts.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
         if section.get("steps"):
             parts.append('<ol class="guide-steps">' + ''.join(f'<li>{esc(step)}</li>' for step in section["steps"]) + '</ol>')
+        targets = guide.get("sectionLinks", {}).get(section["id"], [])
+        if targets:
+            parts.append('<ul>')
+            for target in targets:
+                title = guides_by_slug[target]["locales"][locale]["title"]
+                parts.append(f'<li><a href="{route(locale, target)}" hreflang="{hreflang(locale)}">{esc(title)}</a></li>')
+            parts.append('</ul>')
         parts.append('</section>')
     parts.append(f'<section id="questions"><h2>{ui["faq"]}</h2>')
     parts.extend(f'<h3>{esc(item["question"])}</h3><p>{esc(item["answer"])}</p>' for item in t["faq"])
